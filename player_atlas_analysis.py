@@ -1,13 +1,16 @@
+"""Summarise the 17 player roles: size, trait profile, position mix, output."""
+
 from pathlib import Path
 
 import pandas as pd
 
 
-DATA_DIR = Path("data")
-OUT_DIR = Path("analysis/output")
+ROOT = Path(__file__).resolve().parent
+DATA_DIR = ROOT / "data"
+OUT_DIR = ROOT / "output"
 
-PLAYERS = DATA_DIR / "wc26_player_atlas_120min_FINAL_BACKEND_GEMINI_AUDITED_606.csv"
-NEIGHBORS = DATA_DIR / "wc26_player_similarity_120min_606_neighbors.csv"
+PLAYERS = DATA_DIR / "wc26_player_atlas.csv"
+NEIGHBORS = DATA_DIR / "wc26_player_similarity.csv"
 
 PROFILE_VARS = [
     "distribution_pct",

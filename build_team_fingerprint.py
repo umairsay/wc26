@@ -1,14 +1,22 @@
+"""Score all 48 teams on six tactical facets, with a leave-one-match-out check.
+
+Input:  data/team_matches_clean.csv
+Output: output/ (the published copies live in data/)
+"""
+
 import numpy as np
 import pandas as pd
 from pathlib import Path
 
-DATA_DIR = Path("data")
+ROOT = Path(__file__).resolve().parent
+DATA_DIR = ROOT / "data"
+OUT_DIR = ROOT / "output"
 INPUT = DATA_DIR / "team_matches_clean.csv"
 
-OUT_FINGERPRINT = DATA_DIR / "wc26_final_team_fingerprint_handoff.csv"
-OUT_DEFINITIONS = DATA_DIR / "wc26_final_facet_definitions.csv"
-OUT_STABILITY = DATA_DIR / "wc26_final_stability_summary.csv"
-OUT_LOO = DATA_DIR / "wc26_final_leave_one_match_out.csv"
+OUT_FINGERPRINT = OUT_DIR / "wc26_final_team_fingerprint_handoff.csv"
+OUT_DEFINITIONS = OUT_DIR / "wc26_final_facet_definitions.csv"
+OUT_STABILITY = OUT_DIR / "wc26_final_stability_summary.csv"
+OUT_LOO = OUT_DIR / "wc26_final_leave_one_match_out.csv"
 
 FACETS = [
     "Control",
@@ -31,7 +39,8 @@ def build_match_level_facets(df):
     opp_passes = df[["match_id", "team", "passes"]].rename(
         columns={"team": "opponent", "passes": "opp_passes"}
     )
-    m = df.merge(opp_passes, on=["match_id", "opponent"], how="left")
+    # copy() defragments the wide merged frame before columns are added
+    m = df.merge(opp_passes, on=["match_id", "opponent"], how="left").copy()
 
     m["z_possession"] = zscore(m["possession_pct"])
     m["z_pass_completion"] = zscore(m["pass_completion_pct"])
@@ -249,6 +258,7 @@ def write_definitions():
 
 
 def main():
+    OUT_DIR.mkdir(exist_ok=True)
     raw = pd.read_csv(INPUT)
 
     match_facets = build_match_level_facets(raw)
@@ -262,10 +272,10 @@ def main():
     loo.to_csv(OUT_LOO, index=False)
     write_definitions()
 
-    print(f"Wrote {OUT_FINGERPRINT}")
-    print(f"Wrote {OUT_DEFINITIONS}")
-    print(f"Wrote {OUT_STABILITY}")
-    print(f"Wrote {OUT_LOO}")
+    print(f"Wrote {OUT_FINGERPRINT.relative_to(ROOT)}")
+    print(f"Wrote {OUT_DEFINITIONS.relative_to(ROOT)}")
+    print(f"Wrote {OUT_STABILITY.relative_to(ROOT)}")
+    print(f"Wrote {OUT_LOO.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
