@@ -279,6 +279,26 @@ Grain: one row per shot.
 - `delivery_type`: How the ball arrived at the shooter, e.g. Pass, Cross, Corner, Freekick, Loose Ball, Ball Progression, Penalty, Tackle, Interception, Other. Free-text, not a closed vocabulary.
 - **Note**: Row count per (match_id, team) matches team_matches.shots exactly for all 208 team-match rows. Goals here (outcome contains "Goal") are attributed to the shooting player and therefore also EXCLUDE own goals, same caveat as player_matches.goals.
 
+## Location tables
+Read from the pitch maps by extract_locations.py. Positions are in metres on a 105 x 68 pitch: `x` from the team's own goal line (0) to the goal it attacks (105), `y` from its left touchline (0) to its right (68). Except for shots, the maps do not say which player it was.
+
+**attempts_at_goal.csv** (added columns)
+- `shot_number`: Order within the team's shot table.
+- `x`, `y`: Where the shot was taken from.
+- `goal_y`, `goal_z`: Where it crossed the goal line, in metres from the centre of the goal and above the ground. The posts are at -3.66 and 3.66 and the bar at 2.44. Null for the 611 shots FIFA does not place on the goal, mostly blocked. Shots that missed by a lot are drawn at the edge of the map (about 10.4 wide, 5.2 high).
+
+**pressures.csv** (54437 rows): one row per defensive pressure. The counts match def_pressures in every match.
+- `direction`: Which way the arrow points, in degrees. 0 is towards the opponent's goal, 90 towards the right touchline.
+- `type`: shown_outside, shown_inside, neutral or from_behind.
+
+**ball_wins.csv** (20169 rows): one row per forced_turnover or regain. Forced turnovers match the team total in 206 of 208 rows. The regains map has about 11 more dots per team than possession_regained_total; the gap tracks duels won, so it probably includes those.
+
+**crosses.csv** (2622 rows): one row per open-play cross, with start (`x`, `y`), end (`end_x`, `end_y`) and `completed`. Within 1 or 2 of the printed total where they differ (24 of 208 rows).
+
+**goalkeeper_passes.csv** (6936 rows): one row per goalkeeper distribution. `type` is kick_from_feet, kick_from_hands or throw.
+
+**final_third_by_minute.csv** (21720 rows): final-third distributions by each team in each minute, stoppage time included. `minute` 48 in `period` 1 is 45+3; period 2 starts again at 46. Periods 3 and 4 are extra time.
+
 ## match_events.csv
 Grain: one row per event on the page-2 team sheet (2591 rows).
 

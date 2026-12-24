@@ -58,6 +58,7 @@ python -m pytest
 | `build_player_atlas.py` | The full player table |
 | `player_atlas_analysis.py` | Role summaries |
 | `plot_style_map.py` | The chart above |
+| `extract_locations.py` | Shot, pressure, turnover and cross locations, read from the pitch maps in the PDFs |
 | `check_against_reports.py` | Checks the match tables against FIFA's PDFs (downloads about 600 MB) |
 
 The tests rebuild the published team, trait and similarity scores from match-level data and check that they agree.
@@ -68,7 +69,12 @@ The tests rebuild the published team, trait and similarity scores from match-lev
 |---|---|---|
 | `team_matches_clean.csv` | team per match | 208 |
 | `player_matches_clean.csv` | player per match | 5,392 |
-| `attempts_at_goal.csv` | shot | 2,571 |
+| `attempts_at_goal.csv` | shot, with location | 2,571 |
+| `pressures.csv` | defensive pressure, with location and direction | 54,437 |
+| `ball_wins.csv` | forced turnover or regain, with location | 20,169 |
+| `crosses.csv` | open-play cross, start and end | 2,622 |
+| `goalkeeper_passes.csv` | goalkeeper pass, start and end | 6,936 |
+| `final_third_by_minute.csv` | team per minute | 21,720 |
 | `passing_network.csv` | passer and receiver pair per match | see [dictionary](data/COLUMNS.md) |
 | `match_events.csv` | goal, card or substitution | 2,591 |
 | `player_roles.csv` | player (role and how it was assigned) | 606 |

@@ -74,3 +74,28 @@ def test_possession_adds_up():
     matches = pd.read_csv(INPUT).groupby("match_id")
     total = matches["possession_pct"].sum() + matches["contested_possession_pct"].first()
     assert total.between(99.8, 100.2).all()
+
+
+def test_pressures_match_the_totals():
+    keys = ["match_id", "team"]
+    teams = pd.read_csv(INPUT).set_index(keys)
+    pressures = pd.read_csv(DATA / "pressures.csv")
+    count = pressures.groupby(keys + ["type"]).size().unstack(fill_value=0).loc[teams.index]
+    assert (count.sum(axis=1) == teams["def_pressures"]).all()
+    assert (count["shown_inside"] == teams["pressing_direction_inside"]).all()
+    assert (count["shown_outside"] == teams["pressing_direction_outside"]).all()
+
+
+def test_shots_land_where_the_outcome_says():
+    shots = pd.read_csv(SHOTS).dropna(subset=["goal_y"])
+    in_goal = shots["goal_y"].abs().le(3.8) & shots["goal_z"].le(2.6)
+    assert in_goal[shots["outcome"].isin(["On Target - Goal", "On Target - Saved"])].all()
+    # a ball just past the post can sit within a few centimetres of it
+    well_inside = shots["goal_y"].abs().lt(3.5) & shots["goal_z"].lt(2.3)
+    assert not well_inside[shots["outcome"] == "Off Target"].any()
+
+
+def test_penalties_are_taken_from_the_spot():
+    shots = pd.read_csv(SHOTS)
+    penalties = shots[shots["delivery_type"] == "Penalty"]
+    assert penalties["x"].between(93, 95).all() and penalties["y"].between(32, 36).all()
