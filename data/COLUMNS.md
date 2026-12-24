@@ -8,6 +8,8 @@ Grain: one row per team per match (208 rows).
 - `match_id`: Unique match identifier (from the report cover page / filename). Grain: one row per team per match.
 - `round`: Competition stage label as printed on the cover page (e.g. "Group A", "Round of 16", "Final").
 - `date`: Match date as printed on the report header.
+- `venue`: Stadium, as printed on the cover page.
+- `kick_off`: Kick-off time as printed on the cover page (local time).
 - `team`: Team name for this row.
 - `opponent`: The other team in this match.
 - `is_home`: True if this team is the left/red side in the report layout. Not necessarily the tournament host.
@@ -252,8 +254,8 @@ Grain: one row per rostered player per match (5392 rows; includes unused substit
 - `ac_delivery_lofted`: Pages 36-37. ICC(1)=0.28 (k=51 players, n=201 player-match observations, minutes_played>0, >=2 appearances).
 - `ac_delivery_cutback`: Pages 36-37. ICC(1)=-0.06 (k=51 players, n=201 player-match observations, minutes_played>0, >=2 appearances).
 - `ac_delivery_push`: Pages 36-37. ICC(1)=0.19 (k=51 players, n=201 player-match observations, minutes_played>0, >=2 appearances).
-- `fx`: Corrected tactical-diagram x-position, 0-1 scale, home-team coordinate space. Away-team rows are mirrored (x'=0.975-x) so both teams share one coordinate system. Starters only; null otherwise. See fy for the y counterpart and the formation-correction assertions in prep_data.py for validation. ICC(1)=0.96 (k=609 players, n=2116 player-match observations, minutes_played>0, >=2 appearances).
-- `fy`: Corrected tactical-diagram y-position, 0-1 scale (y'=0.937-y for away rows). Starters only. GK fy is 0.468 or 0.469 for all 208 starting keepers after correction -- use this as a sanity check if re-deriving. ICC(1)=0.74 (k=609 players, n=2116 player-match observations, minutes_played>0, >=2 appearances).
+- `fx`: Where the player starts on the formation diagram, from his own goal (0) to the other goal (1). Read from the diagram and turned round for away teams, so all teams face the same way. Starters only; null otherwise. ICC(1)=0.96 (k=609 players, n=2116 player-match observations, minutes_played>0, >=2 appearances).
+- `fy`: The same from the left touchline (0) to the right (1). Every goalkeeper is at 0.5. Starters only. ICC(1)=0.74 (k=609 players, n=2116 player-match observations, minutes_played>0, >=2 appearances).
 
 ## passing_network.csv
 Grain: one row per (match, team, passer, receiver) pair.
@@ -264,7 +266,7 @@ Grain: one row per (match, team, passer, receiver) pair.
 - `passer_name`: Passer name.
 - `receiver_number`: Receiver's shirt number, looked up from the roster by name.
 - `receiver_name`: Receiver name.
-- `passes`: Count of COMPLETED passes from passer to receiver, pages 12-13. Grain: one row per (match, team, passer, receiver) pair, including 0-count pairs, for a complete adjacency matrix per team-match. Caveat: per-team sums run a bit below team_matches/player_matches.passes_completed (e.g. 442 vs 465 for one spot-checked match) -- traced to the raw source table itself, not a parsing bug; the network most likely excludes crosses and/or set-piece deliveries that the aggregate pass totals count as completed passes.
+- `passes`: Count of COMPLETED passes from passer to receiver, pages 12-13, including 0-count pairs, so each team-match is a complete matrix. Team sums run below team_matches.passes_completed by about one pass per throw-in (18 a match on average), so throw-ins look to be left out here. Full-backs lose the most.
 
 ## attempts_at_goal.csv
 Grain: one row per shot.
@@ -277,6 +279,8 @@ Grain: one row per shot.
 - `outcome`: Free-text outcome, e.g. "On Target - Goal", "Incomplete - Blocked", "Off Target". Not a closed vocabulary -- treat as categorical text, not an enum.
 - `body_part`: One of: Left Foot, Right Foot, Head, Chest, Upper Body, Lower Body, Other.
 - `delivery_type`: How the ball arrived at the shooter, e.g. Pass, Cross, Corner, Freekick, Loose Ball, Ball Progression, Penalty, Tackle, Interception, Other. Free-text, not a closed vocabulary.
+- **Shot minutes count from zero.** A shot after 8 minutes 40 seconds is minute 8 here, but minute 9 in match_events.csv and on the scoreboard. The second half starts at 45, extra time at 90 and 105. That leaves about 250 shots whose half is unclear: 46 can be 45+2 or the first minutes after half-time.
+- **Five goals have no row here**, because FIFA's shot table leaves them out: Kamada (matches 11 and 36), Cunha (29), Yilmaz (59) and Diarra (62). One Haaland goal (match 18, minute 42) is listed as "Goal Prevented". Use match_events.csv to count goals.
 - **Note**: Row count per (match_id, team) matches team_matches.shots exactly for all 208 team-match rows. Goals here (outcome contains "Goal") are attributed to the shooting player and therefore also EXCLUDE own goals, same caveat as player_matches.goals.
 
 ## Location tables

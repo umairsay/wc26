@@ -49,8 +49,10 @@ def aggregate_players(matches):
         position=("position", "first"),
         minutes=("minutes_played", "sum"),
         fx=("fx", "mean"),
-        fy=("fy", "mean"),
     )
+    # measured match by match, so a winger who switches sides does not average out as central
+    distance_from_middle = (matches["fy"] - 0.5).abs()
+    players["width"] = distance_from_middle.groupby([matches[key] for key in KEYS]).mean()
     totals = grouped[actions].sum()
     keep = (players["minutes"] >= MIN_MINUTES) & (players["position"] != "GK")
     players, totals = players[keep], totals[keep]
@@ -60,7 +62,7 @@ def aggregate_players(matches):
     for col in ("offer_in_behind", "offer_in_front"):
         rates[f"{col}_share"] = totals[col] / totals["total_offers"]
     rates["advanced"] = players["fx"]
-    rates["width"] = (players["fy"] - 0.5).abs()
+    rates["width"] = players["width"]
     return players, rates
 
 

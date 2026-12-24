@@ -99,3 +99,13 @@ def test_penalties_are_taken_from_the_spot():
     shots = pd.read_csv(SHOTS)
     penalties = shots[shots["delivery_type"] == "Penalty"]
     assert penalties["x"].between(93, 95).all() and penalties["y"].between(32, 36).all()
+
+
+def test_pitch_positions_are_centred():
+    """A keeper stands in the middle, and left and right come out equally wide."""
+    starters = pd.read_csv(MATCHES).dropna(subset=["fy"])
+    keepers = starters[starters["position"] == "GK"]
+    assert keepers["fy"].between(0.49, 0.51).all()
+    left = (0.5 - starters.loc[starters["fy"] < 0.4, "fy"]).mean()
+    right = (starters.loc[starters["fy"] > 0.6, "fy"] - 0.5).mean()
+    assert abs(left - right) < 0.02

@@ -2,7 +2,8 @@
 
 Reads all 104 PDFs from the FIFA Training Centre and pulls out the things that
 are drawn as icons or split across a page: goals, own goals, cards,
-substitutions and the three-way possession figure.
+substitutions, the three-way possession figure, formations and where each
+starter is placed on the formation diagram. Also the stadium and kick-off time.
 
 Usage:  python check_against_reports.py            report any differences
         python check_against_reports.py --write    also correct the tables
@@ -94,23 +95,49 @@ def read_events(page):
     return events
 
 
+def read_positions(page):
+    """Where each starter stands on the formation diagram.
+
+    fx runs from a team's own goal (0) to the other goal (1), fy from its left
+    touchline (0) to its right (1). The home team is drawn on the left.
+    """
+    pitch = next(s["rect"] for s in page.get_drawings()
+                 if 280 < s["rect"].width < 287 and 195 < s["rect"].height < 202)
+    positions = []
+    for x0, y0, x1, y1, text, *_ in page.get_text("words"):
+        x, y = (x0 + x1) / 2, (y0 + y1) / 2
+        if text.isdigit() and pitch.x0 < x < pitch.x1 and pitch.y0 < y < pitch.y1:
+            fx, fy = (x - pitch.x0) / pitch.width, (y - pitch.y0) / pitch.height
+            home = fx < 0.5
+            if not home:
+                fx, fy = 1 - fx, 1 - fy
+            positions.append((home, int(text), round(fx, 3), round(fy, 3)))
+    return positions
+
+
 def read_reports(teams):
     import pymupdf  # only needed here, not to run the analysis
 
     sides = teams.set_index(["match_id", "is_home"])["team"]
-    events, possession = [], []
+    events, positions, matches = [], [], []
     for match_id in sorted(teams["match_id"].unique()):
         with pymupdf.open(REPORTS / f"{match_id}.pdf") as pdf:
-            for home, shirt, kind, minute, added in read_events(pdf[1]):
-                events.append((match_id, sides[match_id, home], shirt, kind, minute, added))
-            text = pdf[2].get_text()
-        home, contested, away = map(float, re.findall(r"([\d.]+)%", text)[:3])
-        possession += [(match_id, sides[match_id, True], home, contested),
-                       (match_id, sides[match_id, False], away, contested)]
+            cover = pdf[0].get_text().split("\n")
+            for home, *event in read_events(pdf[1]):
+                events.append((match_id, sides[match_id, home], *event))
+            for home, *position in read_positions(pdf[1]):
+                positions.append((match_id, sides[match_id, home], *position))
+            formations = re.findall(r"FORMATION ([\d-]+)", pdf[1].get_text())
+            home, contested, away = map(float, re.findall(r"([\d.]+)%", pdf[2].get_text())[:3])
+        venue, kick_off = cover[4], cover[3].removesuffix(" Kick Off")
+        for is_home, formation, possession in zip((True, False), formations, (home, away)):
+            matches.append((match_id, sides[match_id, is_home], venue, kick_off, formation,
+                            possession, contested))
     return (
         pd.DataFrame(events, columns=KEYS + ["event", "minute", "added_time"]),
-        pd.DataFrame(possession, columns=["match_id", "team", "possession_pct",
-                                          "contested_possession_pct"]),
+        pd.DataFrame(positions, columns=KEYS + ["fx", "fy"]),
+        pd.DataFrame(matches, columns=["match_id", "team", "venue", "kick_off", "formation",
+                                       "possession_pct", "contested_possession_pct"]),
     )
 
 
@@ -155,8 +182,11 @@ def update(path, columns, after, write):
     table = pd.read_csv(path, dtype=str, keep_default_na=False)
     for name, new in columns.items():
         if name in table:
-            old = pd.to_numeric(table[name]).to_numpy(dtype=float)
-            differs = ~np.isclose(old, new.to_numpy(dtype=float), equal_nan=True)
+            if pd.api.types.is_numeric_dtype(new):
+                old = pd.to_numeric(table[name]).to_numpy(dtype=float)
+                differs = ~np.isclose(old, new.to_numpy(dtype=float), equal_nan=True)
+            else:
+                differs = table[name].to_numpy() != new.to_numpy()
             print(f"{path.name}: {name}: {differs.sum()} of {len(table)} rows differ")
         else:
             print(f"{path.name}: {name}: missing")
@@ -170,12 +200,13 @@ def main():
     write = "--write" in sys.argv
     teams, players = pd.read_csv(TEAMS), pd.read_csv(PLAYERS)
     download_reports()
-    events, possession = read_reports(teams)
+    events, positions, matches = read_reports(teams)
 
-    possession = teams[["match_id", "team"]].merge(possession, how="left")
-    update(TEAMS, possession[["possession_pct", "contested_possession_pct"]],
-           {"contested_possession_pct": "possession_pct"}, write)
-    update(PLAYERS, player_columns(players, events),
+    matches = teams[["match_id", "team"]].merge(matches, how="left")
+    update(TEAMS, matches.drop(columns=["match_id", "team"]),
+           {"venue": "date", "kick_off": "venue", "contested_possession_pct": "possession_pct"}, write)
+    positions = players[KEYS].merge(positions, how="left", validate="1:1")
+    update(PLAYERS, player_columns(players, events).join(positions[["fx", "fy"]]),
            {"own_goal_minute": "red_card_minute"}, write)
     if write:
         events.to_csv(EVENTS, index=False)

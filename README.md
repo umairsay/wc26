@@ -14,12 +14,12 @@ Tactical profiles of all 48 teams and 597 players, built from FIFA's official ma
 
 ```console
 $ python player_similarity.py pedri
-player_name  team    match_type      similar_player similar_team  similarity_rank  cosine_similarity
-      PEDRI Spain same-position       MARAWAN ATTIA        Egypt                1              0.883
-      PEDRI Spain same-position Aleksandar PAVLOVIC      Germany                2              0.759
-      PEDRI Spain same-position       LUCAS PAQUETA       Brazil                3              0.758
+player_name  team    match_type      similar_player similar_team similar_position  similarity_rank  cosine_similarity
+      PEDRI Spain same-position       MARAWAN ATTIA        Egypt               MF                1              0.852
+      PEDRI Spain same-position       LUCAS PAQUETA       Brazil               MF                2              0.746
+      PEDRI Spain same-position Aleksandar PAVLOVIC      Germany               MF                3              0.734
       ...
-      PEDRI Spain     role-twin           Dani OLMO        Spain                1              0.811
+      PEDRI Spain     role-twin           Dani OLMO        Spain               FW                1              0.803
 ```
 
 ## Findings

@@ -31,7 +31,7 @@ DEFENDING = ["front_foot_defending", "pressing_activity", "deep_defending", "aer
 def add_totals_and_rates(atlas, matches):
     grouped = matches.groupby(KEYS)
     total = grouped.sum(numeric_only=True).reindex(atlas.index)
-    atlas["matches"] = grouped.size()  # squads named in, including unused substitutes
+    atlas["matches"] = matches[matches["minutes_played"] > 0].groupby(KEYS).size()
     atlas["starts"] = grouped["started"].sum()
     atlas["goals"] = total["goals"].astype(int)
 
