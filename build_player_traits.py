@@ -1,6 +1,6 @@
 """Build the player trait scores from match-level data.
 
-Method, for the 606 outfield players with at least 120 minutes:
+Method, for the 597 outfield players with at least 120 minutes:
   1. Sum each action across matches and convert to a per-90 rate.
   2. Within position group (DF / MF / FW), clip each rate at its 2.5th and
      97.5th percentiles, then z-score it.

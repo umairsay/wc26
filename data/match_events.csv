@@ -1,0 +1,2592 @@
+match_id,team,player_number,event,minute,added_time
+1,Mexico,3,red,92,0
+1,Mexico,6,sub_off,76,0
+1,Mexico,8,sub_off,66,0
+1,Mexico,9,goal,67,0
+1,Mexico,9,sub_off,76,0
+1,Mexico,16,goal,9,0
+1,Mexico,16,sub_off,79,0
+1,Mexico,26,yellow,23,0
+1,Mexico,26,sub_off,66,0
+1,Mexico,4,sub_on,76,0
+1,Mexico,10,sub_on,79,0
+1,Mexico,14,sub_on,76,0
+1,Mexico,19,sub_on,66,0
+1,Mexico,24,sub_on,66,0
+1,South Africa,4,yellow,17,0
+1,South Africa,6,sub_off,77,0
+1,South Africa,9,sub_off,56,0
+1,South Africa,13,red,49,0
+1,South Africa,15,sub_off,76,0
+1,South Africa,19,yellow,74,0
+1,South Africa,23,sub_off,62,0
+1,South Africa,5,sub_on,56,0
+1,South Africa,7,sub_on,77,0
+1,South Africa,11,red,81,0
+1,South Africa,11,sub_on,62,0
+1,South Africa,17,sub_on,76,0
+2,Korea Republic,3,yellow,96,0
+2,Korea Republic,6,goal,67,0
+2,Korea Republic,6,sub_off,84,0
+2,Korea Republic,7,sub_off,69,0
+2,Korea Republic,8,sub_off,84,0
+2,Korea Republic,10,sub_off,62,0
+2,Korea Republic,13,sub_off,69,0
+2,Korea Republic,11,sub_on,62,0
+2,Korea Republic,16,sub_on,84,0
+2,Korea Republic,18,sub_on,69,0
+2,Korea Republic,18,goal,80,0
+2,Korea Republic,24,sub_on,84,0
+2,Korea Republic,25,sub_on,69,0
+2,Czechia,7,goal,59,0
+2,Czechia,10,sub_off,64,0
+2,Czechia,15,sub_off,64,0
+2,Czechia,17,sub_off,64,0
+2,Czechia,24,sub_off,85,0
+2,Czechia,9,sub_on,64,0
+2,Czechia,13,sub_on,85,0
+2,Czechia,18,sub_on,64,0
+2,Czechia,19,sub_on,64,0
+3,Canada,2,yellow,11,0
+3,Canada,4,yellow,53,0
+3,Canada,7,sub_off,90,1
+3,Canada,10,sub_off,61,0
+3,Canada,11,sub_off,61,0
+3,Canada,12,sub_off,76,0
+3,Canada,17,sub_off,61,0
+3,Canada,9,sub_on,76,0
+3,Canada,9,goal,79,0
+3,Canada,14,sub_on,61,0
+3,Canada,20,sub_on,61,0
+3,Canada,21,sub_on,90,1
+3,Canada,24,sub_on,61,0
+3,Bosnia and Herzegovina,5,sub_off,84,0
+3,Bosnia and Herzegovina,10,yellow,44,0
+3,Bosnia and Herzegovina,13,sub_off,62,0
+3,Bosnia and Herzegovina,15,sub_off,74,0
+3,Bosnia and Herzegovina,18,yellow,93,0
+3,Bosnia and Herzegovina,20,sub_off,74,0
+3,Bosnia and Herzegovina,25,sub_off,62,0
+3,Bosnia and Herzegovina,25,yellow,46,0
+3,Bosnia and Herzegovina,25,goal,21,0
+3,Bosnia and Herzegovina,8,sub_on,62,0
+3,Bosnia and Herzegovina,9,sub_on,62,0
+3,Bosnia and Herzegovina,14,sub_on,74,0
+3,Bosnia and Herzegovina,17,sub_on,84,0
+3,Bosnia and Herzegovina,19,sub_on,74,0
+4,USA,2,sub_off,72,0
+4,USA,4,yellow,59,0
+4,USA,10,sub_off,45,0
+4,USA,17,sub_off,82,0
+4,USA,20,goal,31,0
+4,USA,20,goal,45,5
+4,USA,20,sub_off,72,0
+4,USA,7,sub_on,82,0
+4,USA,7,goal,90,8
+4,USA,9,sub_on,72,0
+4,USA,14,sub_on,45,0
+4,USA,21,sub_on,72,0
+4,Paraguay,4,sub_off,80,0
+4,Paraguay,4,yellow,9,0
+4,Paraguay,6,yellow,93,0
+4,Paraguay,8,sub_off,80,0
+4,Paraguay,8,yellow,79,0
+4,Paraguay,9,sub_off,62,0
+4,Paraguay,10,sub_off,79,0
+4,Paraguay,10,yellow,50,0
+4,Paraguay,16,sub_off,45,0
+4,Paraguay,16,own_goal,7,0
+4,Paraguay,2,sub_on,80,0
+4,Paraguay,7,sub_on,79,0
+4,Paraguay,11,goal,73,0
+4,Paraguay,11,sub_on,45,0
+4,Paraguay,17,sub_on,80,0
+4,Paraguay,18,yellow,88,0
+4,Paraguay,18,sub_on,62,0
+5,Haiti,10,yellow,39,0
+5,Haiti,11,sub_off,61,0
+5,Haiti,15,sub_off,85,0
+5,Haiti,18,sub_off,76,0
+5,Haiti,16,sub_on,76,0
+5,Haiti,19,sub_on,85,0
+5,Haiti,21,sub_on,61,0
+5,Scotland,2,sub_off,75,0
+5,Scotland,2,yellow,46,0
+5,Scotland,7,sub_off,83,0
+5,Scotland,7,goal,28,0
+5,Scotland,10,sub_off,75,0
+5,Scotland,17,sub_off,75,0
+5,Scotland,20,sub_off,83,0
+5,Scotland,9,sub_on,75,0
+5,Scotland,11,sub_on,75,0
+5,Scotland,22,sub_on,75,0
+5,Scotland,23,yellow,95,0
+5,Scotland,23,sub_on,83,0
+5,Scotland,25,yellow,91,0
+5,Scotland,25,sub_on,83,0
+6,Australia,4,sub_off,74,0
+6,Australia,5,sub_off,84,0
+6,Australia,8,goal,75,0
+6,Australia,9,sub_off,74,0
+6,Australia,17,goal,27,0
+6,Australia,17,sub_off,61,0
+6,Australia,24,sub_off,84,0
+6,Australia,6,sub_on,74,0
+6,Australia,16,sub_on,84,0
+6,Australia,22,sub_on,84,0
+6,Australia,23,sub_on,61,0
+6,Australia,26,sub_on,74,0
+6,Türkiye,2,sub_off,81,0
+6,Türkiye,6,sub_off,62,0
+6,Türkiye,7,sub_off,85,0
+6,Türkiye,16,sub_off,81,0
+6,Türkiye,21,sub_off,45,0
+6,Türkiye,5,sub_on,81,0
+6,Türkiye,9,sub_on,85,0
+6,Türkiye,11,sub_on,45,0
+6,Türkiye,18,sub_on,81,0
+6,Türkiye,19,yellow,86,0
+6,Türkiye,19,sub_on,62,0
+7,Brazil,5,yellow,37,0
+7,Brazil,5,sub_off,45,0
+7,Brazil,7,goal,32,0
+7,Brazil,8,sub_off,80,0
+7,Brazil,20,sub_off,61,0
+7,Brazil,24,yellow,43,0
+7,Brazil,24,sub_off,45,0
+7,Brazil,25,sub_off,62,0
+7,Brazil,9,sub_on,61,0
+7,Brazil,13,sub_on,45,0
+7,Brazil,17,sub_on,45,0
+7,Brazil,18,sub_on,80,0
+7,Brazil,21,sub_on,62,0
+7,Morocco,3,sub_off,80,0
+7,Morocco,8,sub_off,65,0
+7,Morocco,10,sub_off,65,0
+7,Morocco,11,sub_off,89,0
+7,Morocco,11,goal,21,0
+7,Morocco,23,sub_off,80,0
+7,Morocco,7,sub_on,65,0
+7,Morocco,9,sub_on,89,0
+7,Morocco,15,sub_on,65,0
+7,Morocco,21,sub_on,80,0
+7,Morocco,26,sub_on,80,0
+8,Qatar,1,yellow,14,0
+8,Qatar,5,yellow,22,0
+8,Qatar,5,sub_off,60,0
+8,Qatar,8,sub_off,89,0
+8,Qatar,13,sub_off,60,0
+8,Qatar,15,sub_off,60,0
+8,Qatar,23,sub_off,79,0
+8,Qatar,7,sub_on,60,0
+8,Qatar,10,sub_on,89,0
+8,Qatar,12,sub_on,60,0
+8,Qatar,20,sub_on,60,0
+8,Qatar,26,sub_on,79,0
+8,Switzerland,6,yellow,42,0
+8,Switzerland,7,goal,17,0
+8,Switzerland,8,sub_off,89,0
+8,Switzerland,11,sub_off,66,0
+8,Switzerland,13,sub_off,89,0
+8,Switzerland,17,sub_off,79,0
+8,Switzerland,20,sub_off,66,0
+8,Switzerland,2,own_goal,90,5
+8,Switzerland,2,sub_on,89,0
+8,Switzerland,9,sub_on,66,0
+8,Switzerland,14,sub_on,89,0
+8,Switzerland,22,sub_on,66,0
+8,Switzerland,23,sub_on,79,0
+9,Côte d'Ivoire,6,yellow,28,0
+9,Côte d'Ivoire,6,sub_off,77,0
+9,Côte d'Ivoire,8,yellow,38,0
+9,Côte d'Ivoire,12,sub_off,56,0
+9,Côte d'Ivoire,17,yellow,40,0
+9,Côte d'Ivoire,17,sub_off,89,0
+9,Côte d'Ivoire,19,sub_off,77,0
+9,Côte d'Ivoire,24,sub_off,56,0
+9,Côte d'Ivoire,7,sub_on,89,0
+9,Côte d'Ivoire,9,sub_on,56,0
+9,Côte d'Ivoire,15,sub_on,56,0
+9,Côte d'Ivoire,15,goal,90,0
+9,Côte d'Ivoire,18,sub_on,77,0
+9,Côte d'Ivoire,26,sub_on,77,0
+9,Ecuador,9,sub_off,62,0
+9,Ecuador,13,sub_off,77,0
+9,Ecuador,14,sub_off,56,0
+9,Ecuador,21,sub_off,62,0
+9,Ecuador,11,sub_on,77,0
+9,Ecuador,17,sub_on,62,0
+9,Ecuador,20,sub_on,56,0
+9,Ecuador,25,yellow,73,0
+9,Ecuador,25,sub_on,62,0
+10,Germany,4,sub_off,73,0
+10,Germany,6,sub_off,83,0
+10,Germany,7,goal,45,5
+10,Germany,7,goal,88,0
+10,Germany,10,goal,47,0
+10,Germany,10,sub_off,64,0
+10,Germany,15,goal,38,0
+10,Germany,18,goal,68,0
+10,Germany,18,sub_off,73,0
+10,Germany,23,goal,6,0
+10,Germany,23,sub_off,73,0
+10,Germany,2,sub_on,73,0
+10,Germany,3,sub_on,83,0
+10,Germany,8,sub_on,73,0
+10,Germany,22,sub_on,73,0
+10,Germany,26,sub_on,64,0
+10,Germany,26,goal,78,0
+10,Curaçao,8,goal,21,0
+10,Curaçao,9,sub_off,65,0
+10,Curaçao,12,sub_off,45,0
+10,Curaçao,21,sub_off,83,0
+10,Curaçao,11,sub_on,45,0
+10,Curaçao,16,sub_on,65,0
+10,Curaçao,19,sub_on,83,0
+11,Netherlands,4,goal,51,0
+11,Netherlands,8,sub_off,81,0
+11,Netherlands,11,sub_off,84,0
+11,Netherlands,14,sub_off,71,0
+11,Netherlands,15,yellow,91,0
+11,Netherlands,18,sub_off,70,0
+11,Netherlands,24,yellow,61,0
+11,Netherlands,24,goal,64,0
+11,Netherlands,24,sub_off,70,0
+11,Netherlands,5,sub_on,81,0
+11,Netherlands,10,sub_on,70,0
+11,Netherlands,10,yellow,83,0
+11,Netherlands,19,sub_on,84,0
+11,Netherlands,20,sub_on,70,0
+11,Netherlands,26,sub_on,71,0
+11,Japan,8,sub_off,75,0
+11,Japan,10,sub_off,75,0
+11,Japan,11,sub_off,66,0
+11,Japan,13,goal,57,0
+11,Japan,15,goal,89,0
+11,Japan,16,sub_off,75,0
+11,Japan,18,sub_off,84,0
+11,Japan,2,sub_on,75,0
+11,Japan,14,sub_on,66,0
+11,Japan,19,sub_on,75,0
+11,Japan,22,sub_on,75,0
+11,Japan,26,sub_on,84,0
+12,Sweden,5,sub_off,65,0
+12,Sweden,9,goal,30,0
+12,Sweden,9,sub_off,90,0
+12,Sweden,10,sub_off,64,0
+12,Sweden,16,sub_off,84,0
+12,Sweden,17,goal,60,0
+12,Sweden,18,goal,7,0
+12,Sweden,18,goal,90,6
+12,Sweden,21,sub_off,90,0
+12,Sweden,7,sub_on,64,0
+12,Sweden,8,sub_on,90,0
+12,Sweden,11,sub_on,90,0
+12,Sweden,19,sub_on,84,0
+12,Sweden,19,goal,84,0
+12,Sweden,24,sub_on,65,0
+12,Tunisia,4,goal,43,0
+12,Tunisia,8,sub_off,72,0
+12,Tunisia,13,sub_off,83,0
+12,Tunisia,13,yellow,54,0
+12,Tunisia,17,sub_off,72,0
+12,Tunisia,20,sub_off,72,0
+12,Tunisia,25,sub_off,84,0
+12,Tunisia,7,sub_on,72,0
+12,Tunisia,11,sub_on,83,0
+12,Tunisia,15,sub_on,72,0
+12,Tunisia,19,sub_on,84,0
+12,Tunisia,26,sub_on,72,0
+13,Saudi Arabia,4,goal,41,0
+13,Saudi Arabia,4,yellow,44,0
+13,Saudi Arabia,7,sub_off,63,0
+13,Saudi Arabia,9,sub_off,90,3
+13,Saudi Arabia,12,sub_off,90,3
+13,Saudi Arabia,24,sub_off,90,3
+13,Saudi Arabia,26,sub_off,81,0
+13,Saudi Arabia,3,sub_on,90,3
+13,Saudi Arabia,6,sub_on,63,0
+13,Saudi Arabia,13,sub_on,81,0
+13,Saudi Arabia,18,sub_on,90,3
+13,Saudi Arabia,19,sub_on,90,3
+13,Uruguay,5,sub_off,72,0
+13,Uruguay,9,sub_off,45,0
+13,Uruguay,17,sub_off,45,0
+13,Uruguay,20,sub_off,81,0
+13,Uruguay,20,goal,80,0
+13,Uruguay,21,sub_off,90,0
+13,Uruguay,7,sub_on,72,0
+13,Uruguay,14,sub_on,45,0
+13,Uruguay,18,sub_on,81,0
+13,Uruguay,19,sub_on,90,0
+13,Uruguay,25,sub_on,45,0
+14,Spain,7,sub_off,81,0
+14,Spain,8,sub_off,71,0
+14,Spain,9,sub_off,71,0
+14,Spain,16,sub_off,87,0
+14,Spain,20,yellow,93,0
+14,Spain,6,sub_on,71,0
+14,Spain,10,sub_on,81,0
+14,Spain,17,sub_on,87,0
+14,Spain,19,sub_on,71,0
+14,Cabo Verde,7,sub_off,61,0
+14,Cabo Verde,10,sub_off,79,0
+14,Cabo Verde,13,sub_off,76,0
+14,Cabo Verde,13,yellow,16,0
+14,Cabo Verde,15,sub_off,61,0
+14,Cabo Verde,19,sub_off,61,0
+14,Cabo Verde,8,sub_on,76,0
+14,Cabo Verde,14,sub_on,61,0
+14,Cabo Verde,17,sub_on,61,0
+14,Cabo Verde,18,sub_on,79,0
+14,Cabo Verde,21,sub_on,61,0
+15,IR Iran,8,goal,64,0
+15,IR Iran,9,sub_off,80,0
+15,IR Iran,14,sub_off,65,0
+15,IR Iran,17,sub_off,45,0
+15,IR Iran,20,sub_off,53,0
+15,IR Iran,23,goal,32,0
+15,IR Iran,3,sub_on,65,0
+15,IR Iran,3,yellow,89,0
+15,IR Iran,10,sub_on,45,0
+15,IR Iran,11,sub_on,53,0
+15,IR Iran,18,sub_on,80,0
+15,New Zealand,2,sub_off,78,0
+15,New Zealand,8,sub_off,90,2
+15,New Zealand,10,sub_off,90,2
+15,New Zealand,11,goal,55,0
+15,New Zealand,11,goal,7,0
+15,New Zealand,13,sub_off,68,0
+15,New Zealand,20,sub_off,68,0
+15,New Zealand,4,sub_on,90,2
+15,New Zealand,19,sub_on,68,0
+15,New Zealand,21,sub_on,90,2
+15,New Zealand,23,sub_on,68,0
+15,New Zealand,24,sub_on,78,0
+16,Belgium,7,sub_off,86,0
+16,Belgium,11,sub_off,86,0
+16,Belgium,17,sub_off,66,0
+16,Belgium,21,yellow,14,0
+16,Belgium,21,sub_off,56,0
+16,Belgium,24,sub_off,56,0
+16,Belgium,5,sub_on,56,0
+16,Belgium,5,yellow,75,0
+16,Belgium,9,sub_on,66,0
+16,Belgium,20,sub_on,86,0
+16,Belgium,23,sub_on,56,0
+16,Belgium,26,sub_on,86,0
+16,Egypt,3,own_goal,66,0
+16,Egypt,8,sub_off,71,0
+16,Egypt,8,goal,20,0
+16,Egypt,10,sub_off,76,0
+16,Egypt,11,sub_off,76,0
+16,Egypt,13,sub_off,88,0
+16,Egypt,13,yellow,34,0
+16,Egypt,14,sub_off,89,0
+16,Egypt,19,yellow,13,0
+16,Egypt,5,sub_on,71,0
+16,Egypt,9,sub_on,76,0
+16,Egypt,15,sub_on,88,0
+16,Egypt,20,sub_on,89,0
+16,Egypt,25,sub_on,76,0
+17,France,7,sub_off,80,0
+17,France,10,goal,66,0
+17,France,10,goal,90,6
+17,France,20,sub_off,87,0
+17,France,12,sub_on,80,0
+17,France,12,goal,82,0
+17,France,24,sub_on,87,0
+17,Senegal,5,sub_off,88,0
+17,Senegal,8,sub_off,76,0
+17,Senegal,11,sub_off,83,0
+17,Senegal,18,sub_off,76,0
+17,Senegal,26,sub_off,83,0
+17,Senegal,6,sub_on,88,0
+17,Senegal,9,sub_on,83,0
+17,Senegal,13,sub_on,83,0
+17,Senegal,20,goal,90,5
+17,Senegal,20,sub_on,76,0
+17,Senegal,21,sub_on,76,0
+18,Iraq,3,sub_off,73,0
+18,Iraq,4,yellow,86,0
+18,Iraq,8,sub_off,78,0
+18,Iraq,9,sub_off,59,0
+18,Iraq,17,sub_off,73,0
+18,Iraq,18,goal,39,0
+18,Iraq,18,own_goal,90,7
+18,Iraq,24,sub_off,59,0
+18,Iraq,10,sub_on,78,0
+18,Iraq,11,sub_on,73,0
+18,Iraq,14,sub_on,59,0
+18,Iraq,21,sub_on,59,0
+18,Iraq,25,sub_on,73,0
+18,Norway,5,sub_off,73,0
+18,Norway,7,sub_off,73,0
+18,Norway,9,goal,43,0
+18,Norway,9,goal,29,0
+18,Norway,10,sub_off,81,0
+18,Norway,14,sub_off,73,0
+18,Norway,20,sub_off,73,0
+18,Norway,4,goal,76,0
+18,Norway,4,sub_on,73,0
+18,Norway,6,sub_on,81,0
+18,Norway,18,sub_on,73,0
+18,Norway,21,sub_on,73,0
+18,Norway,22,sub_on,73,0
+19,Argentina,4,sub_off,45,0
+19,Argentina,10,goal,17,0
+19,Argentina,10,goal,60,0
+19,Argentina,10,goal,76,0
+19,Argentina,10,sub_off,80,0
+19,Argentina,13,sub_off,80,0
+19,Argentina,16,sub_off,55,0
+19,Argentina,22,sub_off,55,0
+19,Argentina,9,sub_on,55,0
+19,Argentina,15,sub_on,55,0
+19,Argentina,18,sub_on,80,0
+19,Argentina,19,sub_on,80,0
+19,Argentina,26,sub_on,45,0
+19,Algeria,9,sub_off,64,0
+19,Algeria,11,sub_off,64,0
+19,Algeria,14,sub_off,64,0
+19,Algeria,19,sub_off,82,0
+19,Algeria,22,sub_off,82,0
+19,Algeria,6,sub_on,82,0
+19,Algeria,7,sub_on,64,0
+19,Algeria,8,sub_on,64,0
+19,Algeria,18,sub_on,64,0
+19,Algeria,20,sub_on,82,0
+20,Austria,4,sub_off,59,0
+20,Austria,8,sub_off,59,0
+20,Austria,9,yellow,77,0
+20,Austria,14,sub_off,45,0
+20,Austria,16,sub_off,59,0
+20,Austria,18,goal,21,0
+20,Austria,18,sub_off,83,0
+20,Austria,3,sub_on,59,0
+20,Austria,7,sub_on,45,0
+20,Austria,7,goal,90,12
+20,Austria,17,sub_on,59,0
+20,Austria,21,sub_on,83,0
+20,Austria,24,sub_on,59,0
+20,Jordan,3,sub_off,81,0
+20,Jordan,5,own_goal,76,0
+20,Jordan,9,goal,50,0
+20,Jordan,10,sub_off,88,0
+20,Jordan,11,sub_off,89,0
+20,Jordan,16,sub_off,72,0
+20,Jordan,23,sub_off,82,0
+20,Jordan,13,sub_on,82,0
+20,Jordan,17,sub_on,72,0
+20,Jordan,19,sub_on,81,0
+20,Jordan,24,sub_on,89,0
+20,Jordan,25,sub_on,88,0
+21,Ghana,1,sub_off,45,0
+21,Ghana,3,yellow,16,0
+21,Ghana,3,goal,90,5
+21,Ghana,9,sub_off,87,0
+21,Ghana,15,sub_off,78,0
+21,Ghana,22,sub_off,58,0
+21,Ghana,24,sub_off,58,0
+21,Ghana,16,sub_on,45,0
+21,Ghana,7,sub_on,58,0
+21,Ghana,8,sub_on,78,0
+21,Ghana,10,sub_on,58,0
+21,Ghana,25,sub_on,87,0
+21,Panama,2,sub_off,90,0
+21,Panama,2,yellow,72,0
+21,Panama,6,sub_off,63,0
+21,Panama,7,sub_off,74,0
+21,Panama,14,yellow,99,0
+21,Panama,18,sub_off,63,0
+21,Panama,10,sub_on,74,0
+21,Panama,17,sub_on,63,0
+21,Panama,20,sub_on,90,0
+21,Panama,24,sub_on,63,0
+22,England,4,sub_off,72,0
+22,England,5,sub_off,87,0
+22,England,9,goal,12,0
+22,England,9,goal,42,0
+22,England,10,goal,47,0
+22,England,10,sub_off,80,0
+22,England,18,sub_off,72,0
+22,England,20,sub_off,72,0
+22,England,6,sub_on,87,0
+22,England,7,sub_on,72,0
+22,England,11,sub_on,72,0
+22,England,11,goal,85,0
+22,England,17,sub_on,72,0
+22,England,25,sub_on,80,0
+22,Croatia,10,sub_off,58,0
+22,Croatia,15,sub_off,78,0
+22,Croatia,16,sub_off,78,0
+22,Croatia,16,goal,36,0
+22,Croatia,22,sub_off,66,0
+22,Croatia,26,sub_off,66,0
+22,Croatia,26,goal,45,5
+22,Croatia,8,sub_on,58,0
+22,Croatia,9,sub_on,78,0
+22,Croatia,13,sub_on,78,0
+22,Croatia,20,sub_on,66,0
+22,Croatia,24,sub_on,66,0
+23,Portugal,4,yellow,92,0
+23,Portugal,10,yellow,13,0
+23,Portugal,10,sub_off,45,0
+23,Portugal,15,goal,6,0
+23,Portugal,18,sub_off,72,0
+23,Portugal,23,sub_off,83,0
+23,Portugal,25,sub_off,72,0
+23,Portugal,2,sub_on,72,0
+23,Portugal,2,yellow,88,0
+23,Portugal,9,sub_on,83,0
+23,Portugal,17,sub_on,72,0
+23,Portugal,26,sub_on,45,0
+23,Congo DR,2,sub_off,85,0
+23,Congo DR,6,sub_off,57,0
+23,Congo DR,17,sub_off,85,0
+23,Congo DR,20,goal,45,5
+23,Congo DR,22,yellow,32,0
+23,Congo DR,25,sub_off,75,0
+23,Congo DR,26,sub_off,75,0
+23,Congo DR,12,sub_on,75,0
+23,Congo DR,14,sub_on,57,0
+23,Congo DR,18,sub_on,75,0
+23,Congo DR,23,sub_on,85,0
+23,Congo DR,24,sub_on,85,0
+24,Uzbekistan,2,yellow,34,0
+24,Uzbekistan,5,sub_off,77,0
+24,Uzbekistan,11,sub_off,45,0
+24,Uzbekistan,13,sub_off,45,0
+24,Uzbekistan,14,sub_off,90,3
+24,Uzbekistan,22,goal,60,0
+24,Uzbekistan,22,sub_off,77,0
+24,Uzbekistan,4,sub_on,45,0
+24,Uzbekistan,17,sub_on,45,0
+24,Uzbekistan,20,sub_on,77,0
+24,Uzbekistan,21,sub_on,90,3
+24,Uzbekistan,26,sub_on,77,0
+24,Colombia,2,goal,41,0
+24,Colombia,7,sub_off,90,3
+24,Colombia,7,goal,65,0
+24,Colombia,10,sub_off,72,0
+24,Colombia,11,sub_off,90,3
+24,Colombia,14,sub_off,80,0
+24,Colombia,17,yellow,7,0
+24,Colombia,25,sub_off,80,0
+24,Colombia,5,sub_on,90,3
+24,Colombia,6,sub_on,80,0
+24,Colombia,19,sub_on,80,0
+24,Colombia,21,goal,90,9
+24,Colombia,21,sub_on,72,0
+24,Colombia,26,sub_on,90,3
+25,Czechia,7,yellow,75,0
+25,Czechia,8,sub_off,55,0
+25,Czechia,9,sub_off,67,0
+25,Czechia,12,sub_off,78,0
+25,Czechia,18,goal,6,0
+25,Czechia,18,sub_off,67,0
+25,Czechia,24,sub_off,55,0
+25,Czechia,2,sub_on,78,0
+25,Czechia,15,sub_on,55,0
+25,Czechia,17,sub_on,67,0
+25,Czechia,20,sub_on,55,0
+25,Czechia,22,sub_on,67,0
+25,South Africa,4,goal,83,0
+25,South Africa,4,yellow,33,0
+25,South Africa,5,yellow,40,0
+25,South Africa,12,sub_off,84,0
+25,South Africa,15,sub_off,66,0
+25,South Africa,23,sub_off,45,0
+25,South Africa,10,sub_on,45,0
+25,South Africa,17,sub_on,66,0
+25,South Africa,25,sub_on,84,0
+26,Switzerland,3,sub_off,86,0
+26,Switzerland,4,yellow,65,0
+26,Switzerland,7,sub_off,89,0
+26,Switzerland,10,goal,90,7
+26,Switzerland,11,sub_off,71,0
+26,Switzerland,20,sub_off,71,0
+26,Switzerland,22,sub_off,71,0
+26,Switzerland,9,sub_on,71,0
+26,Switzerland,9,goal,74,0
+26,Switzerland,9,goal,90,0
+26,Switzerland,15,sub_on,71,0
+26,Switzerland,17,sub_on,71,0
+26,Switzerland,17,goal,84,0
+26,Switzerland,25,sub_on,86,0
+26,Switzerland,26,sub_on,89,0
+26,Bosnia and Herzegovina,4,red,80,0
+26,Bosnia and Herzegovina,6,sub_off,63,0
+26,Bosnia and Herzegovina,7,yellow,59,0
+26,Bosnia and Herzegovina,10,sub_off,85,0
+26,Bosnia and Herzegovina,11,sub_off,64,0
+26,Bosnia and Herzegovina,11,yellow,61,0
+26,Bosnia and Herzegovina,14,sub_off,85,0
+26,Bosnia and Herzegovina,19,sub_off,90,1
+26,Bosnia and Herzegovina,13,sub_on,63,0
+26,Bosnia and Herzegovina,16,sub_on,85,0
+26,Bosnia and Herzegovina,20,sub_on,64,0
+26,Bosnia and Herzegovina,25,sub_on,85,0
+26,Bosnia and Herzegovina,26,goal,90,3
+26,Bosnia and Herzegovina,26,sub_on,90,1
+27,Canada,4,sub_off,71,0
+27,Canada,8,sub_off,55,0
+27,Canada,9,goal,16,0
+27,Canada,10,goal,29,0
+27,Canada,10,goal,45,3
+27,Canada,10,goal,90,2
+27,Canada,13,yellow,9,0
+27,Canada,13,sub_off,45,0
+27,Canada,17,sub_off,83,0
+27,Canada,20,sub_off,71,0
+27,Canada,12,sub_on,71,0
+27,Canada,14,sub_on,71,0
+27,Canada,15,sub_on,45,0
+27,Canada,23,sub_on,83,0
+27,Canada,25,sub_on,55,0
+27,Canada,25,goal,64,0
+27,Qatar,5,sub_off,45,0
+27,Qatar,8,sub_off,45,0
+27,Qatar,11,sub_off,59,0
+27,Qatar,14,red,31,0
+27,Qatar,15,sub_off,40,0
+27,Qatar,23,red,51,0
+27,Qatar,3,sub_on,87,0
+27,Qatar,18,sub_on,40,0
+27,Qatar,20,sub_off,87,0
+27,Qatar,20,yellow,62,0
+27,Qatar,20,sub_on,45,0
+27,Qatar,25,sub_on,59,0
+27,Qatar,26,own_goal,75,0
+27,Qatar,26,sub_on,45,0
+28,Mexico,7,goal,50,0
+28,Mexico,7,sub_off,71,0
+28,Mexico,9,sub_off,80,0
+28,Mexico,16,sub_off,84,0
+28,Mexico,25,sub_off,80,0
+28,Mexico,26,sub_off,71,0
+28,Mexico,11,sub_on,80,0
+28,Mexico,15,sub_on,80,0
+28,Mexico,17,sub_on,71,0
+28,Mexico,18,sub_on,71,0
+28,Mexico,21,sub_on,84,0
+28,Korea Republic,7,sub_off,57,0
+28,Korea Republic,8,sub_off,77,0
+28,Korea Republic,8,yellow,58,0
+28,Korea Republic,10,sub_off,57,0
+28,Korea Republic,15,sub_off,71,0
+28,Korea Republic,19,yellow,4,0
+28,Korea Republic,22,sub_off,71,0
+28,Korea Republic,9,sub_on,77,0
+28,Korea Republic,11,sub_on,57,0
+28,Korea Republic,18,sub_on,57,0
+28,Korea Republic,20,sub_on,71,0
+28,Korea Republic,25,sub_on,71,0
+29,Brazil,7,goal,45,3
+29,Brazil,7,sub_off,81,0
+29,Brazil,8,sub_off,81,0
+29,Brazil,9,goal,23,0
+29,Brazil,9,goal,36,0
+29,Brazil,9,sub_off,64,0
+29,Brazil,11,sub_off,40,0
+29,Brazil,16,yellow,65,0
+29,Brazil,20,sub_off,64,0
+29,Brazil,2,sub_on,81,0
+29,Brazil,18,sub_on,81,0
+29,Brazil,19,sub_on,64,0
+29,Brazil,22,sub_on,64,0
+29,Brazil,26,sub_on,40,0
+29,Haiti,2,sub_off,45,0
+29,Haiti,2,yellow,4,0
+29,Haiti,10,sub_off,81,0
+29,Haiti,15,sub_off,71,0
+29,Haiti,17,yellow,72,0
+29,Haiti,20,yellow,49,0
+29,Haiti,20,sub_off,45,0
+29,Haiti,21,sub_off,63,0
+29,Haiti,7,sub_on,81,0
+29,Haiti,11,sub_on,63,0
+29,Haiti,16,sub_on,71,0
+29,Haiti,18,sub_on,45,0
+29,Haiti,25,sub_on,45,0
+30,Scotland,3,yellow,65,0
+30,Scotland,6,sub_off,60,0
+30,Scotland,7,sub_off,89,0
+30,Scotland,10,sub_off,71,0
+30,Scotland,11,sub_off,71,0
+30,Scotland,22,sub_off,89,0
+30,Scotland,9,sub_on,71,0
+30,Scotland,14,sub_on,89,0
+30,Scotland,17,sub_on,60,0
+30,Scotland,23,sub_on,71,0
+30,Scotland,24,sub_on,89,0
+30,Morocco,8,sub_off,90,0
+30,Morocco,10,sub_off,84,0
+30,Morocco,11,sub_off,84,0
+30,Morocco,11,goal,2,0
+30,Morocco,14,yellow,23,0
+30,Morocco,23,sub_off,84,0
+30,Morocco,7,sub_on,84,0
+30,Morocco,9,sub_on,84,0
+30,Morocco,15,sub_on,90,0
+30,Morocco,21,sub_on,84,0
+31,Türkiye,7,sub_off,45,0
+31,Türkiye,14,sub_off,86,0
+31,Türkiye,16,sub_off,60,0
+31,Türkiye,19,sub_off,60,0
+31,Türkiye,20,sub_off,70,0
+31,Türkiye,6,sub_on,86,0
+31,Türkiye,9,sub_on,60,0
+31,Türkiye,13,sub_on,70,0
+31,Türkiye,13,yellow,71,0
+31,Türkiye,21,sub_on,45,0
+31,Türkiye,26,sub_on,60,0
+31,Paraguay,4,sub_off,81,0
+31,Paraguay,8,sub_off,67,0
+31,Paraguay,10,red,48,0
+31,Paraguay,19,sub_off,90,1
+31,Paraguay,23,sub_off,90,2
+31,Paraguay,23,yellow,4,0
+31,Paraguay,23,goal,2,0
+31,Paraguay,25,sub_off,45,0
+31,Paraguay,2,sub_on,67,0
+31,Paraguay,13,sub_on,90,2
+31,Paraguay,16,sub_on,45,0
+31,Paraguay,21,sub_on,90,1
+31,Paraguay,26,sub_on,81,0
+32,USA,2,sub_off,80,0
+32,USA,3,yellow,93,0
+32,USA,5,yellow,56,0
+32,USA,5,sub_off,80,0
+32,USA,8,sub_off,90,6
+32,USA,9,sub_off,74,0
+32,USA,16,goal,44,0
+32,USA,20,yellow,89,0
+32,USA,20,sub_off,90,6
+32,USA,6,sub_on,80,0
+32,USA,7,sub_on,90,6
+32,USA,14,sub_on,74,0
+32,USA,19,sub_on,90,6
+32,USA,23,sub_on,80,0
+32,Australia,3,yellow,32,0
+32,Australia,4,yellow,89,0
+32,Australia,5,yellow,16,0
+32,Australia,7,sub_off,61,0
+32,Australia,9,sub_off,45,0
+32,Australia,19,yellow,89,0
+32,Australia,21,sub_off,45,0
+32,Australia,21,own_goal,11,0
+32,Australia,23,sub_off,45,0
+32,Australia,24,sub_off,78,0
+32,Australia,6,sub_on,45,0
+32,Australia,8,sub_on,45,0
+32,Australia,17,sub_on,45,0
+32,Australia,20,sub_on,61,0
+32,Australia,22,sub_on,78,0
+33,Germany,5,sub_off,60,0
+33,Germany,7,sub_off,85,0
+33,Germany,10,sub_off,60,0
+33,Germany,15,sub_off,45,0
+33,Germany,19,sub_off,60,0
+33,Germany,2,sub_on,45,0
+33,Germany,8,sub_on,85,0
+33,Germany,9,sub_on,60,0
+33,Germany,20,sub_on,60,0
+33,Germany,26,sub_on,60,0
+33,Germany,26,goal,68,0
+33,Germany,26,goal,90,4
+33,Côte d'Ivoire,5,sub_off,81,0
+33,Côte d'Ivoire,8,goal,30,0
+33,Côte d'Ivoire,9,sub_off,75,0
+33,Côte d'Ivoire,11,sub_off,85,0
+33,Côte d'Ivoire,15,sub_off,75,0
+33,Côte d'Ivoire,18,sub_off,75,0
+33,Côte d'Ivoire,6,sub_on,75,0
+33,Côte d'Ivoire,10,sub_on,75,0
+33,Côte d'Ivoire,17,sub_on,81,0
+33,Côte d'Ivoire,19,sub_on,85,0
+33,Côte d'Ivoire,22,sub_on,75,0
+34,Ecuador,5,yellow,38,0
+34,Ecuador,5,sub_off,45,0
+34,Ecuador,7,sub_off,70,0
+34,Ecuador,9,sub_off,89,0
+34,Ecuador,21,sub_off,83,0
+34,Ecuador,11,sub_on,45,0
+34,Ecuador,16,sub_on,89,0
+34,Ecuador,17,sub_on,83,0
+34,Ecuador,20,sub_on,70,0
+34,Curaçao,3,yellow,75,0
+34,Curaçao,7,sub_off,75,0
+34,Curaçao,7,yellow,53,0
+34,Curaçao,8,sub_off,84,0
+34,Curaçao,8,yellow,56,0
+34,Curaçao,9,sub_off,83,0
+34,Curaçao,10,yellow,39,0
+34,Curaçao,21,sub_off,76,0
+34,Curaçao,24,sub_off,76,0
+34,Curaçao,4,sub_on,76,0
+34,Curaçao,6,sub_on,84,0
+34,Curaçao,14,sub_on,75,0
+34,Curaçao,16,sub_on,76,0
+34,Curaçao,19,yellow,91,0
+34,Curaçao,19,sub_on,83,0
+35,Netherlands,11,goal,47,0
+35,Netherlands,11,goal,54,0
+35,Netherlands,11,sub_off,90,0
+35,Netherlands,14,sub_off,59,0
+35,Netherlands,18,sub_off,45,0
+35,Netherlands,19,goal,6,0
+35,Netherlands,19,goal,17,0
+35,Netherlands,19,sub_off,72,0
+35,Netherlands,21,sub_off,59,0
+35,Netherlands,10,sub_on,72,0
+35,Netherlands,16,sub_on,59,0
+35,Netherlands,17,sub_on,90,0
+35,Netherlands,20,sub_on,59,0
+35,Netherlands,24,sub_on,45,0
+35,Netherlands,24,goal,89,0
+35,Sweden,5,sub_off,90,3
+35,Sweden,5,yellow,53,0
+35,Sweden,10,sub_off,56,0
+35,Sweden,16,sub_off,56,0
+35,Sweden,18,sub_off,79,0
+35,Sweden,18,yellow,75,0
+35,Sweden,21,sub_off,55,0
+35,Sweden,7,yellow,80,0
+35,Sweden,7,sub_on,56,0
+35,Sweden,11,goal,59,0
+35,Sweden,11,sub_on,55,0
+35,Sweden,22,sub_on,56,0
+35,Sweden,24,sub_on,90,3
+35,Sweden,26,sub_on,79,0
+36,Tunisia,2,sub_off,90,1
+36,Tunisia,6,sub_off,45,0
+36,Tunisia,8,sub_off,45,0
+36,Tunisia,17,sub_off,90,1
+36,Tunisia,26,sub_off,64,0
+36,Tunisia,7,sub_on,90,1
+36,Tunisia,11,sub_on,45,0
+36,Tunisia,13,sub_on,90,1
+36,Tunisia,19,sub_on,64,0
+36,Tunisia,21,sub_on,45,0
+36,Japan,10,sub_off,74,0
+36,Japan,13,sub_off,79,0
+36,Japan,14,goal,69,0
+36,Japan,15,sub_off,73,0
+36,Japan,15,goal,4,0
+36,Japan,18,sub_off,85,0
+36,Japan,18,goal,83,0
+36,Japan,18,goal,31,0
+36,Japan,22,sub_off,79,0
+36,Japan,2,sub_on,74,0
+36,Japan,9,sub_on,85,0
+36,Japan,17,sub_on,79,0
+36,Japan,20,sub_on,79,0
+36,Japan,25,sub_on,73,0
+37,Uruguay,5,sub_off,70,0
+37,Uruguay,6,yellow,20,0
+37,Uruguay,14,goal,45,6
+37,Uruguay,16,yellow,58,0
+37,Uruguay,20,goal,44,0
+37,Uruguay,20,sub_off,82,0
+37,Uruguay,21,sub_off,70,0
+37,Uruguay,7,sub_on,70,0
+37,Uruguay,9,sub_on,70,0
+37,Uruguay,18,sub_on,82,0
+37,Cabo Verde,3,yellow,93,0
+37,Cabo Verde,6,sub_off,71,0
+37,Cabo Verde,6,goal,21,0
+37,Cabo Verde,9,sub_off,58,0
+37,Cabo Verde,10,sub_off,80,0
+37,Cabo Verde,11,sub_off,59,0
+37,Cabo Verde,13,yellow,5,0
+37,Cabo Verde,18,sub_off,45,0
+37,Cabo Verde,14,sub_on,45,0
+37,Cabo Verde,15,sub_on,71,0
+37,Cabo Verde,16,sub_on,80,0
+37,Cabo Verde,21,sub_on,58,0
+37,Cabo Verde,26,goal,61,0
+37,Cabo Verde,26,sub_on,59,0
+38,Spain,10,sub_off,61,0
+38,Spain,15,sub_off,62,0
+38,Spain,19,goal,10,0
+38,Spain,19,sub_off,45,0
+38,Spain,20,sub_off,70,0
+38,Spain,21,goal,21,0
+38,Spain,21,goal,24,0
+38,Spain,21,sub_off,45,0
+38,Spain,6,sub_on,61,0
+38,Spain,7,sub_on,45,0
+38,Spain,8,sub_on,70,0
+38,Spain,11,sub_on,45,0
+38,Spain,17,sub_on,62,0
+38,Saudi Arabia,4,sub_off,60,0
+38,Saudi Arabia,5,own_goal,49,0
+38,Saudi Arabia,6,sub_off,90,0
+38,Saudi Arabia,7,sub_off,45,0
+38,Saudi Arabia,9,sub_off,60,0
+38,Saudi Arabia,10,yellow,30,0
+38,Saudi Arabia,15,sub_off,45,0
+38,Saudi Arabia,17,sub_on,90,0
+38,Saudi Arabia,18,sub_on,60,0
+38,Saudi Arabia,19,sub_on,45,0
+38,Saudi Arabia,23,yellow,60,0
+38,Saudi Arabia,23,sub_on,45,0
+38,Saudi Arabia,26,sub_on,60,0
+39,Belgium,7,sub_off,87,0
+39,Belgium,9,yellow,3,0
+39,Belgium,9,sub_off,73,0
+39,Belgium,15,sub_off,58,0
+39,Belgium,22,sub_off,58,0
+39,Belgium,23,sub_off,58,0
+39,Belgium,25,red,66,0
+39,Belgium,3,sub_on,73,0
+39,Belgium,14,sub_on,58,0
+39,Belgium,20,sub_on,58,0
+39,Belgium,21,sub_on,58,0
+39,Belgium,26,sub_on,87,0
+39,IR Iran,2,sub_off,45,0
+39,IR Iran,3,sub_off,66,0
+39,IR Iran,6,sub_off,85,0
+39,IR Iran,6,yellow,33,0
+39,IR Iran,8,sub_off,66,0
+39,IR Iran,14,sub_off,79,0
+39,IR Iran,5,sub_on,66,0
+39,IR Iran,7,sub_on,45,0
+39,IR Iran,16,sub_on,66,0
+39,IR Iran,18,sub_on,85,0
+39,IR Iran,20,sub_on,79,0
+40,New Zealand,2,sub_off,85,0
+40,New Zealand,10,yellow,20,0
+40,New Zealand,10,sub_off,76,0
+40,New Zealand,11,sub_off,85,0
+40,New Zealand,13,sub_off,76,0
+40,New Zealand,16,goal,15,0
+40,New Zealand,20,yellow,34,0
+40,New Zealand,20,sub_off,66,0
+40,New Zealand,3,sub_on,85,0
+40,New Zealand,4,sub_on,85,0
+40,New Zealand,19,sub_on,66,0
+40,New Zealand,21,sub_on,76,0
+40,New Zealand,23,sub_on,76,0
+40,Egypt,8,sub_off,85,0
+40,Egypt,10,sub_off,85,0
+40,Egypt,10,goal,67,0
+40,Egypt,11,sub_off,76,0
+40,Egypt,11,goal,58,0
+40,Egypt,14,sub_off,41,0
+40,Egypt,17,yellow,17,0
+40,Egypt,22,sub_off,76,0
+40,Egypt,4,sub_off,90,9
+40,Egypt,4,sub_on,85,0
+40,Egypt,5,sub_on,41,0
+40,Egypt,6,sub_on,90,9
+40,Egypt,7,goal,82,0
+40,Egypt,7,sub_on,76,0
+40,Egypt,9,sub_on,76,0
+40,Egypt,25,sub_on,85,0
+41,Norway,7,sub_off,84,0
+41,Norway,9,goal,48,0
+41,Norway,9,goal,58,0
+41,Norway,14,sub_off,45,0
+41,Norway,17,sub_off,84,0
+41,Norway,20,sub_off,71,0
+41,Norway,26,sub_off,13,0
+41,Norway,4,sub_on,84,0
+41,Norway,6,sub_on,45,0
+41,Norway,16,sub_on,13,0
+41,Norway,16,goal,43,0
+41,Norway,21,sub_on,71,0
+41,Norway,22,sub_on,84,0
+41,Senegal,16,sub_off,63,0
+41,Senegal,3,sub_off,72,0
+41,Senegal,8,sub_off,63,0
+41,Senegal,18,goal,90,3
+41,Senegal,18,goal,53,0
+41,Senegal,25,sub_off,54,0
+41,Senegal,26,sub_off,54,0
+41,Senegal,23,sub_on,63,0
+41,Senegal,6,sub_on,63,0
+41,Senegal,14,sub_on,54,0
+41,Senegal,17,sub_on,72,0
+41,Senegal,20,sub_on,54,0
+42,France,5,sub_off,83,0
+42,France,7,goal,66,0
+42,France,7,sub_off,67,0
+42,France,10,goal,14,0
+42,France,10,goal,54,0
+42,France,10,sub_off,90,1
+42,France,11,sub_off,68,0
+42,France,12,sub_off,83,0
+42,France,2,sub_on,83,0
+42,France,9,sub_on,90,1
+42,France,20,sub_on,67,0
+42,France,24,sub_on,68,0
+42,France,25,sub_on,83,0
+42,Iraq,4,sub_off,60,0
+42,Iraq,8,sub_off,69,0
+42,Iraq,16,sub_off,68,0
+42,Iraq,16,yellow,6,0
+42,Iraq,18,sub_off,26,0
+42,Iraq,24,sub_off,60,0
+42,Iraq,2,sub_on,60,0
+42,Iraq,7,sub_on,60,0
+42,Iraq,9,sub_on,26,0
+42,Iraq,20,sub_on,68,0
+42,Iraq,21,sub_on,69,0
+43,Argentina,7,sub_off,82,0
+43,Argentina,10,goal,39,0
+43,Argentina,10,goal,90,5
+43,Argentina,13,sub_off,58,0
+43,Argentina,16,sub_off,64,0
+43,Argentina,22,sub_off,65,0
+43,Argentina,25,yellow,76,0
+43,Argentina,25,sub_off,82,0
+43,Argentina,3,sub_on,82,0
+43,Argentina,5,sub_on,82,0
+43,Argentina,5,yellow,92,0
+43,Argentina,9,sub_on,64,0
+43,Argentina,15,sub_on,65,0
+43,Argentina,19,sub_on,58,0
+43,Austria,5,sub_off,68,0
+43,Austria,5,yellow,40,0
+43,Austria,8,sub_off,68,0
+43,Austria,11,sub_off,85,0
+43,Austria,18,sub_off,79,0
+43,Austria,20,yellow,76,0
+43,Austria,24,sub_off,68,0
+43,Austria,7,sub_on,68,0
+43,Austria,17,sub_on,85,0
+43,Austria,21,sub_on,79,0
+43,Austria,22,sub_on,68,0
+43,Austria,23,sub_on,68,0
+44,Jordan,4,yellow,64,0
+44,Jordan,4,sub_off,90,1
+44,Jordan,9,sub_off,90,2
+44,Jordan,10,sub_off,85,0
+44,Jordan,13,sub_off,77,0
+44,Jordan,20,sub_off,85,0
+44,Jordan,21,goal,36,0
+44,Jordan,2,sub_on,85,0
+44,Jordan,7,sub_on,90,2
+44,Jordan,11,sub_on,77,0
+44,Jordan,17,sub_on,90,1
+44,Jordan,24,sub_on,85,0
+44,Algeria,6,sub_off,45,0
+44,Algeria,6,yellow,44,0
+44,Algeria,7,sub_off,76,0
+44,Algeria,9,sub_off,86,0
+44,Algeria,9,goal,82,0
+44,Algeria,14,sub_off,45,0
+44,Algeria,15,sub_off,85,0
+44,Algeria,5,sub_on,86,0
+44,Algeria,11,sub_on,76,0
+44,Algeria,12,goal,69,0
+44,Algeria,12,sub_on,45,0
+44,Algeria,13,sub_on,85,0
+44,Algeria,19,sub_on,45,0
+45,England,4,yellow,41,0
+45,England,8,sub_off,74,0
+45,England,10,sub_off,74,0
+45,England,18,sub_off,65,0
+45,England,20,sub_off,83,0
+45,England,25,sub_off,66,0
+45,England,3,sub_on,66,0
+45,England,7,sub_on,65,0
+45,England,11,sub_on,83,0
+45,England,17,sub_on,74,0
+45,England,21,sub_on,74,0
+45,Ghana,9,sub_off,67,0
+45,Ghana,19,sub_off,66,0
+45,Ghana,19,yellow,60,0
+45,Ghana,26,sub_off,87,0
+45,Ghana,7,sub_on,66,0
+45,Ghana,17,sub_on,90,5
+45,Ghana,21,sub_on,87,0
+45,Ghana,25,sub_off,90,5
+45,Ghana,25,sub_on,67,0
+46,Panama,2,sub_off,90,0
+46,Panama,11,yellow,61,0
+46,Panama,11,sub_off,90,0
+46,Panama,13,sub_off,77,0
+46,Panama,17,sub_off,83,0
+46,Panama,9,sub_on,90,0
+46,Panama,15,sub_on,90,0
+46,Panama,18,sub_on,77,0
+46,Panama,24,sub_on,83,0
+46,Croatia,4,sub_off,45,0
+46,Croatia,8,sub_off,72,0
+46,Croatia,10,sub_off,81,0
+46,Croatia,24,sub_off,72,0
+46,Croatia,26,sub_off,45,0
+46,Croatia,9,sub_on,45,0
+46,Croatia,11,goal,54,0
+46,Croatia,11,sub_on,45,0
+46,Croatia,15,sub_on,81,0
+46,Croatia,17,yellow,92,0
+46,Croatia,17,sub_on,72,0
+46,Croatia,21,sub_on,72,0
+47,Portugal,7,goal,6,0
+47,Portugal,7,goal,39,0
+47,Portugal,11,sub_off,64,0
+47,Portugal,13,yellow,68,0
+47,Portugal,15,sub_off,76,0
+47,Portugal,18,sub_off,45,0
+47,Portugal,20,sub_off,45,0
+47,Portugal,23,sub_off,83,0
+47,Portugal,25,goal,17,0
+47,Portugal,2,sub_on,45,0
+47,Portugal,10,sub_on,76,0
+47,Portugal,16,sub_on,64,0
+47,Portugal,17,sub_on,83,0
+47,Portugal,17,goal,87,0
+47,Portugal,26,sub_on,45,0
+47,Uzbekistan,12,own_goal,60,0
+47,Uzbekistan,7,sub_off,90,2
+47,Uzbekistan,9,sub_off,45,0
+47,Uzbekistan,9,yellow,14,0
+47,Uzbekistan,13,sub_off,45,0
+47,Uzbekistan,22,sub_off,73,0
+47,Uzbekistan,24,sub_off,90,2
+47,Uzbekistan,3,sub_on,45,0
+47,Uzbekistan,6,sub_on,45,0
+47,Uzbekistan,10,sub_on,90,2
+47,Uzbekistan,21,sub_on,73,0
+47,Uzbekistan,23,sub_on,90,2
+48,Colombia,2,goal,76,0
+48,Colombia,3,yellow,56,0
+48,Colombia,10,sub_off,58,0
+48,Colombia,11,sub_off,77,0
+48,Colombia,16,yellow,94,0
+48,Colombia,25,sub_off,58,0
+48,Colombia,6,sub_on,77,0
+48,Colombia,9,sub_on,58,0
+48,Colombia,20,sub_on,58,0
+48,Congo DR,6,sub_off,45,0
+48,Congo DR,8,sub_off,82,0
+48,Congo DR,17,sub_off,57,0
+48,Congo DR,25,sub_off,72,0
+48,Congo DR,26,sub_off,72,0
+48,Congo DR,7,sub_on,82,0
+48,Congo DR,12,sub_on,72,0
+48,Congo DR,14,sub_on,45,0
+48,Congo DR,18,yellow,93,0
+48,Congo DR,18,sub_on,72,0
+48,Congo DR,23,sub_on,57,0
+49,Scotland,3,sub_off,45,0
+49,Scotland,7,sub_off,90,1
+49,Scotland,17,sub_off,82,0
+49,Scotland,20,sub_off,90,1
+49,Scotland,22,sub_off,82,0
+49,Scotland,6,sub_on,45,0
+49,Scotland,10,sub_on,90,1
+49,Scotland,11,sub_on,82,0
+49,Scotland,11,yellow,89,0
+49,Scotland,24,sub_on,82,0
+49,Scotland,25,sub_on,90,1
+49,Brazil,5,sub_off,65,0
+49,Brazil,7,goal,45,3
+49,Brazil,7,goal,7,0
+49,Brazil,9,sub_off,76,0
+49,Brazil,9,goal,60,0
+49,Brazil,13,yellow,62,0
+49,Brazil,16,sub_off,82,0
+49,Brazil,20,sub_off,66,0
+49,Brazil,26,sub_off,82,0
+49,Brazil,6,sub_on,82,0
+49,Brazil,10,sub_on,76,0
+49,Brazil,17,yellow,82,0
+49,Brazil,17,sub_on,65,0
+49,Brazil,19,sub_on,82,0
+49,Brazil,22,sub_on,66,0
+50,Morocco,1,own_goal,10,0
+50,Morocco,2,goal,39,0
+50,Morocco,10,sub_off,70,0
+50,Morocco,11,goal,45,1
+50,Morocco,11,sub_off,70,0
+50,Morocco,20,sub_off,70,0
+50,Morocco,24,sub_off,83,0
+50,Morocco,26,sub_off,83,0
+50,Morocco,3,sub_on,83,0
+50,Morocco,8,sub_on,70,0
+50,Morocco,9,sub_on,70,0
+50,Morocco,9,goal,78,0
+50,Morocco,15,sub_on,83,0
+50,Morocco,16,sub_on,70,0
+50,Morocco,16,goal,89,0
+50,Haiti,1,yellow,79,0
+50,Haiti,15,sub_off,67,0
+50,Haiti,16,sub_off,83,0
+50,Haiti,17,sub_off,80,0
+50,Haiti,18,sub_off,67,0
+50,Haiti,18,goal,43,0
+50,Haiti,21,yellow,93,0
+50,Haiti,22,sub_off,80,0
+50,Haiti,2,sub_on,80,0
+50,Haiti,9,yellow,79,0
+50,Haiti,9,sub_on,67,0
+50,Haiti,11,sub_on,67,0
+50,Haiti,20,sub_on,83,0
+50,Haiti,25,sub_on,80,0
+51,Switzerland,7,sub_off,85,0
+51,Switzerland,9,goal,57,0
+51,Switzerland,9,sub_off,85,0
+51,Switzerland,10,yellow,32,0
+51,Switzerland,15,sub_off,74,0
+51,Switzerland,17,goal,46,0
+51,Switzerland,17,sub_off,80,0
+51,Switzerland,25,sub_off,74,0
+51,Switzerland,3,sub_on,74,0
+51,Switzerland,11,sub_on,80,0
+51,Switzerland,16,sub_on,85,0
+51,Switzerland,20,sub_on,74,0
+51,Switzerland,26,sub_on,85,0
+51,Canada,6,sub_off,58,0
+51,Canada,9,sub_off,58,0
+51,Canada,9,yellow,32,0
+51,Canada,17,sub_off,75,0
+51,Canada,20,sub_off,58,0
+51,Canada,22,sub_off,83,0
+51,Canada,7,sub_on,58,0
+51,Canada,11,yellow,87,0
+51,Canada,11,sub_on,58,0
+51,Canada,12,sub_on,58,0
+51,Canada,14,sub_on,83,0
+51,Canada,24,goal,76,0
+51,Canada,24,sub_on,75,0
+52,Bosnia and Herzegovina,11,sub_off,64,0
+52,Bosnia and Herzegovina,14,sub_off,45,0
+52,Bosnia and Herzegovina,18,sub_off,64,0
+52,Bosnia and Herzegovina,19,goal,29,0
+52,Bosnia and Herzegovina,19,sub_off,82,0
+52,Bosnia and Herzegovina,24,sub_off,45,0
+52,Bosnia and Herzegovina,3,sub_on,64,0
+52,Bosnia and Herzegovina,6,sub_on,45,0
+52,Bosnia and Herzegovina,15,sub_on,45,0
+52,Bosnia and Herzegovina,17,sub_on,82,0
+52,Bosnia and Herzegovina,26,sub_on,64,0
+52,Bosnia and Herzegovina,26,goal,80,0
+52,Bosnia and Herzegovina,26,yellow,82,0
+52,Qatar,1,own_goal,34,0
+52,Qatar,5,sub_off,45,0
+52,Qatar,8,sub_off,79,0
+52,Qatar,10,sub_off,55,0
+52,Qatar,10,goal,42,0
+52,Qatar,12,sub_off,72,0
+52,Qatar,20,sub_off,79,0
+52,Qatar,20,yellow,78,0
+52,Qatar,6,sub_on,45,0
+52,Qatar,7,sub_on,79,0
+52,Qatar,17,sub_on,55,0
+52,Qatar,19,sub_on,72,0
+52,Qatar,26,sub_on,79,0
+53,Czechia,3,sub_off,64,0
+53,Czechia,9,sub_off,64,0
+53,Czechia,12,sub_off,87,0
+53,Czechia,26,sub_off,56,0
+53,Czechia,10,sub_on,64,0
+53,Czechia,17,sub_on,56,0
+53,Czechia,19,sub_on,87,0
+53,Czechia,22,sub_on,64,0
+53,Czechia,22,sub_off,87,0
+53,Czechia,24,sub_on,87,0
+53,Mexico,1,sub_off,78,0
+53,Mexico,4,yellow,64,0
+53,Mexico,7,sub_off,63,0
+53,Mexico,16,goal,61,0
+53,Mexico,19,sub_off,72,0
+53,Mexico,20,sub_off,78,0
+53,Mexico,20,goal,55,0
+53,Mexico,22,sub_off,63,0
+53,Mexico,13,sub_on,78,0
+53,Mexico,8,goal,90,4
+53,Mexico,8,sub_on,72,0
+53,Mexico,11,sub_on,63,0
+53,Mexico,18,sub_on,63,0
+53,Mexico,23,sub_on,78,0
+54,South Africa,6,yellow,72,0
+54,South Africa,7,sub_off,62,0
+54,South Africa,10,sub_off,80,0
+54,South Africa,12,goal,63,0
+54,South Africa,12,sub_off,75,0
+54,South Africa,8,sub_on,62,0
+54,South Africa,15,sub_on,75,0
+54,South Africa,23,sub_on,80,0
+54,Korea Republic,4,sub_off,65,0
+54,Korea Republic,8,sub_off,45,0
+54,Korea Republic,11,sub_off,45,0
+54,Korea Republic,13,sub_off,45,0
+54,Korea Republic,18,sub_off,74,0
+54,Korea Republic,7,sub_on,45,0
+54,Korea Republic,9,yellow,78,0
+54,Korea Republic,9,sub_on,74,0
+54,Korea Republic,16,sub_on,65,0
+54,Korea Republic,23,sub_on,45,0
+54,Korea Republic,24,sub_on,45,0
+55,Curaçao,3,sub_off,77,0
+55,Curaçao,7,yellow,75,0
+55,Curaçao,8,sub_off,62,0
+55,Curaçao,9,sub_off,90,0
+55,Curaçao,20,sub_off,90,0
+55,Curaçao,24,sub_off,77,0
+55,Curaçao,2,sub_on,90,0
+55,Curaçao,11,sub_on,62,0
+55,Curaçao,13,sub_on,77,0
+55,Curaçao,17,sub_on,90,0
+55,Curaçao,19,sub_on,77,0
+55,Curaçao,19,yellow,83,0
+55,Côte d'Ivoire,8,sub_off,77,0
+55,Côte d'Ivoire,9,sub_off,67,0
+55,Côte d'Ivoire,11,sub_off,67,0
+55,Côte d'Ivoire,15,sub_off,45,0
+55,Côte d'Ivoire,19,sub_off,67,0
+55,Côte d'Ivoire,19,goal,64,0
+55,Côte d'Ivoire,19,yellow,34,0
+55,Côte d'Ivoire,19,goal,7,0
+55,Côte d'Ivoire,4,sub_on,77,0
+55,Côte d'Ivoire,12,sub_on,67,0
+55,Côte d'Ivoire,14,sub_on,67,0
+55,Côte d'Ivoire,24,sub_on,67,0
+55,Côte d'Ivoire,26,sub_on,45,0
+56,Ecuador,3,yellow,43,0
+56,Ecuador,3,sub_off,71,0
+56,Ecuador,9,sub_off,85,0
+56,Ecuador,13,sub_off,64,0
+56,Ecuador,19,goal,78,0
+56,Ecuador,19,yellow,89,0
+56,Ecuador,20,goal,9,0
+56,Ecuador,20,sub_off,85,0
+56,Ecuador,21,yellow,50,0
+56,Ecuador,21,sub_off,64,0
+56,Ecuador,2,sub_on,85,0
+56,Ecuador,7,sub_on,71,0
+56,Ecuador,11,sub_on,64,0
+56,Ecuador,16,sub_on,85,0
+56,Ecuador,17,sub_on,64,0
+56,Germany,5,sub_off,45,0
+56,Germany,5,yellow,44,0
+56,Germany,6,sub_off,60,0
+56,Germany,7,sub_off,60,0
+56,Germany,17,sub_off,73,0
+56,Germany,19,goal,2,0
+56,Germany,23,sub_off,64,0
+56,Germany,13,sub_on,73,0
+56,Germany,14,sub_on,64,0
+56,Germany,16,sub_on,45,0
+56,Germany,24,sub_on,60,0
+56,Germany,26,sub_on,60,0
+57,Japan,4,sub_off,39,0
+57,Japan,10,sub_off,66,0
+57,Japan,11,goal,56,0
+57,Japan,13,sub_off,75,0
+57,Japan,18,sub_off,66,0
+57,Japan,20,sub_off,75,0
+57,Japan,3,sub_on,39,0
+57,Japan,3,yellow,77,0
+57,Japan,5,sub_on,75,0
+57,Japan,14,sub_on,66,0
+57,Japan,16,sub_on,75,0
+57,Japan,19,sub_on,66,0
+57,Sweden,3,sub_off,87,0
+57,Sweden,4,sub_off,37,0
+57,Sweden,4,yellow,32,0
+57,Sweden,5,sub_off,88,0
+57,Sweden,11,goal,62,0
+57,Sweden,17,yellow,84,0
+57,Sweden,21,sub_off,75,0
+57,Sweden,24,sub_off,75,0
+57,Sweden,7,sub_on,37,0
+57,Sweden,8,sub_on,75,0
+57,Sweden,10,sub_on,88,0
+57,Sweden,13,sub_on,75,0
+57,Sweden,15,sub_on,87,0
+58,Tunisia,9,goal,54,0
+58,Tunisia,9,sub_off,90,0
+58,Tunisia,11,sub_off,75,0
+58,Tunisia,13,sub_off,67,0
+58,Tunisia,17,own_goal,3,0
+58,Tunisia,21,sub_off,68,0
+58,Tunisia,25,sub_off,68,0
+58,Tunisia,7,sub_on,68,0
+58,Tunisia,12,sub_on,68,0
+58,Tunisia,15,sub_on,67,0
+58,Tunisia,19,sub_on,75,0
+58,Tunisia,26,sub_on,90,0
+58,Netherlands,6,goal,62,0
+58,Netherlands,11,sub_off,84,0
+58,Netherlands,14,sub_off,72,0
+58,Netherlands,18,sub_off,72,0
+58,Netherlands,19,sub_off,77,0
+58,Netherlands,19,goal,7,0
+58,Netherlands,21,sub_off,72,0
+58,Netherlands,7,sub_on,72,0
+58,Netherlands,10,sub_on,77,0
+58,Netherlands,17,sub_on,84,0
+58,Netherlands,20,sub_on,72,0
+58,Netherlands,24,sub_on,72,0
+59,Türkiye,2,sub_off,84,0
+59,Türkiye,6,sub_off,88,0
+59,Türkiye,8,goal,10,0
+59,Türkiye,11,sub_off,84,0
+59,Türkiye,21,goal,31,0
+59,Türkiye,21,sub_off,90,2
+59,Türkiye,24,sub_off,90,2
+59,Türkiye,4,sub_on,84,0
+59,Türkiye,17,sub_on,90,2
+59,Türkiye,18,sub_on,90,2
+59,Türkiye,22,sub_on,88,0
+59,Türkiye,22,goal,90,8
+59,Türkiye,26,sub_on,84,0
+59,USA,6,goal,3,0
+59,USA,7,sub_off,76,0
+59,USA,8,sub_off,86,0
+59,USA,11,sub_off,77,0
+59,USA,14,goal,49,0
+59,USA,14,yellow,18,0
+59,USA,21,sub_off,58,0
+59,USA,23,sub_off,77,0
+59,USA,2,sub_on,76,0
+59,USA,10,sub_on,58,0
+59,USA,16,sub_on,77,0
+59,USA,17,sub_on,86,0
+59,USA,26,sub_on,77,0
+60,Paraguay,3,sub_off,84,0
+60,Paraguay,8,yellow,77,0
+60,Paraguay,8,sub_off,90,2
+60,Paraguay,21,sub_off,67,0
+60,Paraguay,23,sub_off,90,2
+60,Paraguay,26,sub_off,45,0
+60,Paraguay,6,sub_on,90,2
+60,Paraguay,11,sub_on,45,0
+60,Paraguay,13,sub_on,84,0
+60,Paraguay,16,sub_on,90,2
+60,Paraguay,18,sub_on,67,0
+60,Australia,17,sub_off,84,0
+60,Australia,20,sub_off,58,0
+60,Australia,22,sub_off,84,0
+60,Australia,22,yellow,46,0
+60,Australia,10,sub_on,58,0
+60,Australia,24,sub_on,84,0
+60,Australia,26,sub_on,84,0
+61,Norway,6,yellow,10,0
+61,Norway,15,sub_off,45,0
+61,Norway,18,sub_off,45,0
+61,Norway,19,goal,21,0
+61,Norway,21,sub_off,83,0
+61,Norway,22,sub_off,83,0
+61,Norway,25,sub_off,67,0
+61,Norway,2,sub_on,45,0
+61,Norway,16,sub_on,45,0
+61,Norway,20,sub_on,83,0
+61,Norway,23,sub_on,83,0
+61,Norway,24,sub_on,67,0
+61,France,4,sub_off,76,0
+61,France,5,sub_off,87,0
+61,France,7,sub_off,65,0
+61,France,7,goal,32,0
+61,France,7,goal,20,0
+61,France,7,goal,7,0
+61,France,8,yellow,74,0
+61,France,10,sub_off,87,0
+61,France,11,sub_off,65,0
+61,France,20,goal,90,4
+61,France,2,sub_on,87,0
+61,France,12,sub_on,65,0
+61,France,15,sub_on,76,0
+61,France,22,sub_on,87,0
+61,France,24,sub_on,65,0
+62,Senegal,4,yellow,18,0
+62,Senegal,4,sub_off,58,0
+62,Senegal,8,sub_off,57,0
+62,Senegal,18,goal,56,0
+62,Senegal,18,sub_off,81,0
+62,Senegal,20,sub_off,57,0
+62,Senegal,21,goal,4,0
+62,Senegal,21,sub_off,57,0
+62,Senegal,6,sub_on,58,0
+62,Senegal,7,sub_on,81,0
+62,Senegal,11,sub_on,57,0
+62,Senegal,13,sub_on,57,0
+62,Senegal,13,goal,82,0
+62,Senegal,26,sub_on,57,0
+62,Senegal,26,goal,59,0
+62,Senegal,26,goal,71,0
+62,Senegal,26,yellow,81,0
+62,Iraq,22,sub_off,45,0
+62,Iraq,2,red,9,0
+62,Iraq,9,sub_off,58,0
+62,Iraq,11,sub_off,16,0
+62,Iraq,14,sub_off,67,0
+62,Iraq,16,yellow,75,0
+62,Iraq,17,sub_off,58,0
+62,Iraq,23,yellow,90,0
+62,Iraq,12,sub_on,45,0
+62,Iraq,6,sub_on,16,0
+62,Iraq,13,sub_on,58,0
+62,Iraq,15,sub_on,58,0
+62,Iraq,19,sub_on,67,0
+63,Egypt,6,sub_off,14,0
+63,Egypt,8,sub_off,45,0
+63,Egypt,10,sub_off,57,0
+63,Egypt,11,sub_off,76,0
+63,Egypt,17,yellow,92,0
+63,Egypt,21,goal,5,0
+63,Egypt,21,yellow,19,0
+63,Egypt,21,sub_off,45,0
+63,Egypt,2,sub_on,14,0
+63,Egypt,2,yellow,41,0
+63,Egypt,9,sub_on,76,0
+63,Egypt,19,sub_on,45,0
+63,Egypt,22,sub_on,45,0
+63,Egypt,25,sub_on,57,0
+63,IR Iran,4,yellow,94,0
+63,IR Iran,6,yellow,79,0
+63,IR Iran,8,sub_off,90,1
+63,IR Iran,13,sub_off,45,0
+63,IR Iran,13,yellow,19,0
+63,IR Iran,14,sub_off,67,0
+63,IR Iran,19,yellow,43,0
+63,IR Iran,23,goal,14,0
+63,IR Iran,2,sub_on,45,0
+63,IR Iran,7,sub_on,90,1
+63,IR Iran,20,sub_on,67,0
+64,New Zealand,2,sub_off,64,0
+64,New Zealand,6,sub_off,64,0
+64,New Zealand,8,yellow,46,0
+64,New Zealand,10,sub_off,45,0
+64,New Zealand,11,yellow,56,0
+64,New Zealand,11,goal,84,0
+64,New Zealand,13,sub_off,79,0
+64,New Zealand,23,sub_off,45,0
+64,New Zealand,3,sub_on,79,0
+64,New Zealand,5,sub_on,64,0
+64,New Zealand,19,sub_on,45,0
+64,New Zealand,20,sub_on,64,0
+64,New Zealand,21,sub_on,45,0
+64,Belgium,7,sub_off,72,0
+64,Belgium,7,goal,67,0
+64,Belgium,8,sub_off,85,0
+64,Belgium,10,sub_off,72,0
+64,Belgium,10,goal,50,0
+64,Belgium,10,goal,28,0
+64,Belgium,11,sub_off,56,0
+64,Belgium,17,sub_off,85,0
+64,Belgium,9,goal,86,0
+64,Belgium,9,sub_on,85,0
+64,Belgium,22,goal,90,4
+64,Belgium,22,sub_on,72,0
+64,Belgium,23,sub_on,85,0
+64,Belgium,24,sub_on,72,0
+64,Belgium,26,sub_on,56,0
+65,Cabo Verde,10,sub_off,71,0
+65,Cabo Verde,17,sub_off,61,0
+65,Cabo Verde,19,sub_off,61,0
+65,Cabo Verde,20,sub_off,72,0
+65,Cabo Verde,24,yellow,8,0
+65,Cabo Verde,24,sub_off,90,4
+65,Cabo Verde,11,sub_on,72,0
+65,Cabo Verde,15,sub_on,71,0
+65,Cabo Verde,21,sub_on,61,0
+65,Cabo Verde,22,sub_on,90,4
+65,Cabo Verde,26,sub_on,61,0
+65,Saudi Arabia,5,sub_off,33,0
+65,Saudi Arabia,6,yellow,67,0
+65,Saudi Arabia,9,yellow,93,0
+65,Saudi Arabia,10,sub_off,66,0
+65,Saudi Arabia,12,yellow,4,0
+65,Saudi Arabia,13,sub_off,82,0
+65,Saudi Arabia,15,sub_off,45,0
+65,Saudi Arabia,20,sub_off,66,0
+65,Saudi Arabia,3,sub_on,33,0
+65,Saudi Arabia,7,sub_on,45,0
+65,Saudi Arabia,19,sub_on,66,0
+65,Saudi Arabia,24,sub_on,82,0
+65,Saudi Arabia,26,sub_on,66,0
+66,Uruguay,23,sub_off,45,0
+66,Uruguay,5,sub_off,45,0
+66,Uruguay,8,sub_off,57,0
+66,Uruguay,13,yellow,58,0
+66,Uruguay,14,red,94,0
+66,Uruguay,25,yellow,54,0
+66,Uruguay,25,sub_off,70,0
+66,Uruguay,1,sub_on,45,0
+66,Uruguay,7,sub_on,45,0
+66,Uruguay,7,yellow,93,0
+66,Uruguay,18,sub_on,70,0
+66,Uruguay,21,sub_on,57,0
+66,Spain,6,sub_off,60,0
+66,Spain,15,sub_off,66,0
+66,Spain,15,yellow,46,0
+66,Spain,15,goal,42,0
+66,Spain,19,sub_off,76,0
+66,Spain,20,sub_off,60,0
+66,Spain,21,sub_off,76,0
+66,Spain,7,sub_on,76,0
+66,Spain,8,sub_on,60,0
+66,Spain,10,sub_on,60,0
+66,Spain,11,sub_on,66,0
+66,Spain,17,sub_on,76,0
+67,Panama,7,sub_off,71,0
+67,Panama,9,sub_off,45,0
+67,Panama,11,sub_off,71,0
+67,Panama,14,sub_off,88,0
+67,Panama,16,yellow,84,0
+67,Panama,26,sub_off,88,0
+67,Panama,10,sub_on,71,0
+67,Panama,15,sub_on,88,0
+67,Panama,17,sub_on,45,0
+67,Panama,17,yellow,53,0
+67,Panama,19,sub_on,88,0
+67,Panama,24,sub_on,71,0
+67,England,7,sub_off,63,0
+67,England,8,sub_off,84,0
+67,England,9,sub_off,84,0
+67,England,9,goal,67,0
+67,England,10,sub_off,71,0
+67,England,10,goal,62,0
+67,England,26,sub_off,63,0
+67,England,26,yellow,60,0
+67,England,14,sub_on,84,0
+67,England,19,sub_on,84,0
+67,England,20,sub_on,63,0
+67,England,21,sub_on,71,0
+67,England,25,sub_on,63,0
+68,Croatia,8,sub_off,78,0
+68,Croatia,11,sub_off,67,0
+68,Croatia,13,goal,83,0
+68,Croatia,13,sub_off,88,0
+68,Croatia,14,yellow,68,0
+68,Croatia,16,sub_off,88,0
+68,Croatia,17,goal,31,0
+68,Croatia,4,sub_on,88,0
+68,Croatia,15,sub_on,78,0
+68,Croatia,20,sub_on,67,0
+68,Croatia,24,sub_on,88,0
+68,Ghana,4,sub_off,45,0
+68,Ghana,8,sub_off,85,0
+68,Ghana,9,sub_off,71,0
+68,Ghana,15,sub_off,45,0
+68,Ghana,22,sub_off,71,0
+68,Ghana,23,goal,73,0
+68,Ghana,3,sub_on,85,0
+68,Ghana,7,sub_on,45,0
+68,Ghana,10,sub_on,71,0
+68,Ghana,21,yellow,94,0
+68,Ghana,21,sub_on,45,0
+68,Ghana,24,sub_on,71,0
+69,Algeria,7,goal,60,0
+69,Algeria,7,goal,90,3
+69,Algeria,8,sub_off,90,4
+69,Algeria,9,sub_off,71,0
+69,Algeria,13,sub_off,71,0
+69,Algeria,17,goal,45,0
+69,Algeria,17,sub_off,71,0
+69,Algeria,5,sub_on,71,0
+69,Algeria,15,sub_on,71,0
+69,Algeria,25,sub_on,90,4
+69,Algeria,26,sub_on,71,0
+69,Austria,4,sub_off,45,0
+69,Austria,7,sub_off,45,0
+69,Austria,7,goal,28,0
+69,Austria,7,yellow,11,0
+69,Austria,8,sub_off,62,0
+69,Austria,9,goal,55,0
+69,Austria,16,sub_off,90,5
+69,Austria,18,sub_off,45,0
+69,Austria,3,sub_on,62,0
+69,Austria,10,sub_on,45,0
+69,Austria,11,sub_on,45,0
+69,Austria,14,goal,90,6
+69,Austria,14,sub_on,90,5
+69,Austria,24,sub_on,45,0
+70,Jordan,4,sub_off,90,0
+70,Jordan,5,yellow,64,0
+70,Jordan,9,sub_off,90,0
+70,Jordan,11,sub_off,45,0
+70,Jordan,20,yellow,17,0
+70,Jordan,21,sub_off,76,0
+70,Jordan,24,sub_off,45,0
+70,Jordan,6,sub_on,76,0
+70,Jordan,7,sub_on,90,0
+70,Jordan,7,yellow,94,0
+70,Jordan,10,sub_on,45,0
+70,Jordan,10,goal,55,0
+70,Jordan,13,sub_on,45,0
+70,Jordan,17,sub_on,90,0
+70,Argentina,9,sub_off,82,0
+70,Argentina,11,sub_off,60,0
+70,Argentina,11,goal,19,0
+70,Argentina,17,sub_off,71,0
+70,Argentina,18,sub_off,61,0
+70,Argentina,22,sub_off,60,0
+70,Argentina,22,goal,31,0
+70,Argentina,8,sub_on,71,0
+70,Argentina,10,goal,80,0
+70,Argentina,10,sub_on,60,0
+70,Argentina,16,sub_on,60,0
+70,Argentina,20,sub_on,61,0
+70,Argentina,21,sub_on,82,0
+71,Colombia,4,sub_off,87,0
+71,Colombia,9,sub_off,60,0
+71,Colombia,10,sub_off,76,0
+71,Colombia,11,sub_off,76,0
+71,Colombia,14,yellow,86,0
+71,Colombia,16,sub_off,60,0
+71,Colombia,2,sub_on,87,0
+71,Colombia,5,sub_on,76,0
+71,Colombia,6,sub_on,60,0
+71,Colombia,20,sub_on,76,0
+71,Colombia,25,sub_on,60,0
+71,Portugal,11,sub_off,70,0
+71,Portugal,20,sub_off,45,0
+71,Portugal,21,sub_off,45,0
+71,Portugal,23,sub_off,70,0
+71,Portugal,25,sub_off,90,2
+71,Portugal,5,sub_on,45,0
+71,Portugal,6,sub_on,90,2
+71,Portugal,15,sub_on,45,0
+71,Portugal,17,sub_on,70,0
+71,Portugal,24,sub_on,70,0
+72,Congo DR,7,yellow,49,0
+72,Congo DR,7,sub_off,72,0
+72,Congo DR,8,yellow,62,0
+72,Congo DR,8,sub_off,72,0
+72,Congo DR,9,sub_off,72,0
+72,Congo DR,14,yellow,20,0
+72,Congo DR,17,sub_off,51,0
+72,Congo DR,20,goal,68,0
+72,Congo DR,20,goal,90,1
+72,Congo DR,26,sub_off,83,0
+72,Congo DR,6,sub_on,72,0
+72,Congo DR,10,sub_on,72,0
+72,Congo DR,12,sub_on,83,0
+72,Congo DR,13,sub_on,72,0
+72,Congo DR,19,sub_on,51,0
+72,Congo DR,19,goal,78,0
+72,Uzbekistan,2,yellow,43,0
+72,Uzbekistan,6,sub_off,82,0
+72,Uzbekistan,7,sub_off,59,0
+72,Uzbekistan,13,yellow,47,0
+72,Uzbekistan,14,goal,10,0
+72,Uzbekistan,17,sub_off,59,0
+72,Uzbekistan,22,sub_off,73,0
+72,Uzbekistan,26,sub_off,82,0
+72,Uzbekistan,8,sub_on,82,0
+72,Uzbekistan,9,sub_on,59,0
+72,Uzbekistan,11,sub_on,73,0
+72,Uzbekistan,19,sub_on,59,0
+72,Uzbekistan,21,sub_on,82,0
+73,South Africa,10,sub_off,45,0
+73,South Africa,12,sub_off,86,0
+73,South Africa,17,sub_off,86,0
+73,South Africa,5,sub_on,45,0
+73,South Africa,8,sub_on,86,0
+73,South Africa,15,sub_on,86,0
+73,Canada,7,goal,90,2
+73,Canada,11,sub_off,71,0
+73,Canada,12,sub_off,70,0
+73,Canada,15,sub_off,59,0
+73,Canada,17,sub_off,75,0
+73,Canada,25,sub_off,59,0
+73,Canada,25,yellow,54,0
+73,Canada,4,sub_on,59,0
+73,Canada,14,sub_on,71,0
+73,Canada,19,sub_on,75,0
+73,Canada,23,yellow,67,0
+73,Canada,23,sub_on,59,0
+73,Canada,24,sub_on,70,0
+74,Germany,2,sub_off,110,0
+74,Germany,5,sub_off,79,0
+74,Germany,7,goal,54,0
+74,Germany,7,yellow,106,0
+74,Germany,17,sub_off,110,0
+74,Germany,19,sub_off,88,0
+74,Germany,23,sub_off,45,0
+74,Germany,26,sub_off,63,0
+74,Germany,3,sub_on,79,0
+74,Germany,8,sub_on,45,0
+74,Germany,10,sub_on,63,0
+74,Germany,10,yellow,115,0
+74,Germany,11,sub_on,88,0
+74,Germany,20,sub_on,110,0
+74,Germany,24,sub_on,110,0
+74,Paraguay,4,sub_off,99,0
+74,Paraguay,6,sub_off,120,2
+74,Paraguay,10,sub_off,90,0
+74,Paraguay,14,yellow,65,0
+74,Paraguay,16,sub_off,99,0
+74,Paraguay,19,sub_off,57,0
+74,Paraguay,19,goal,42,0
+74,Paraguay,21,sub_off,55,0
+74,Paraguay,23,yellow,117,0
+74,Paraguay,2,sub_on,90,0
+74,Paraguay,5,sub_on,120,2
+74,Paraguay,9,sub_on,99,0
+74,Paraguay,11,sub_on,57,0
+74,Paraguay,20,sub_on,99,0
+74,Paraguay,24,sub_on,55,0
+75,Netherlands,5,sub_off,71,0
+75,Netherlands,8,sub_off,86,0
+75,Netherlands,11,goal,72,0
+75,Netherlands,11,sub_off,113,0
+75,Netherlands,15,sub_off,86,0
+75,Netherlands,19,sub_off,71,0
+75,Netherlands,21,sub_off,110,0
+75,Netherlands,3,sub_on,110,0
+75,Netherlands,7,sub_on,113,0
+75,Netherlands,9,sub_on,71,0
+75,Netherlands,20,sub_on,71,0
+75,Netherlands,25,sub_on,86,0
+75,Netherlands,26,sub_on,86,0
+75,Morocco,6,sub_off,79,0
+75,Morocco,8,sub_off,86,0
+75,Morocco,10,sub_off,79,0
+75,Morocco,14,goal,90,1
+75,Morocco,14,yellow,47,0
+75,Morocco,18,sub_off,76,0
+75,Morocco,23,sub_off,87,0
+75,Morocco,7,sub_on,87,0
+75,Morocco,9,sub_on,86,0
+75,Morocco,15,sub_on,79,0
+75,Morocco,16,sub_on,79,0
+75,Morocco,26,sub_on,76,0
+76,Brazil,5,yellow,14,0
+76,Brazil,5,goal,56,0
+76,Brazil,5,sub_off,90,3
+76,Brazil,8,sub_off,90,8
+76,Brazil,9,sub_off,66,0
+76,Brazil,13,yellow,48,0
+76,Brazil,20,sub_off,45,0
+76,Brazil,17,sub_on,90,3
+76,Brazil,18,sub_on,90,8
+76,Brazil,19,sub_on,45,0
+76,Brazil,22,sub_on,66,0
+76,Brazil,22,goal,90,6
+76,Japan,10,sub_off,66,0
+76,Japan,11,sub_off,90,7
+76,Japan,13,sub_off,66,0
+76,Japan,14,sub_off,78,0
+76,Japan,15,sub_off,78,0
+76,Japan,15,yellow,45,0
+76,Japan,24,goal,29,0
+76,Japan,24,yellow,12,0
+76,Japan,2,sub_on,66,0
+76,Japan,6,sub_on,78,0
+76,Japan,7,sub_on,78,0
+76,Japan,19,sub_on,90,7
+76,Japan,25,yellow,84,0
+76,Japan,25,sub_on,66,0
+77,France,3,sub_off,78,0
+77,France,5,sub_off,75,0
+77,France,7,sub_off,75,0
+77,France,10,goal,45,0
+77,France,10,goal,74,0
+77,France,10,sub_off,85,0
+77,France,11,sub_off,85,0
+77,France,12,goal,53,0
+77,France,2,sub_on,75,0
+77,France,19,sub_on,78,0
+77,France,20,sub_on,75,0
+77,France,22,sub_on,85,0
+77,France,24,sub_on,85,0
+77,Sweden,7,sub_off,66,0
+77,Sweden,8,sub_off,82,0
+77,Sweden,9,sub_off,89,0
+77,Sweden,18,sub_off,82,0
+77,Sweden,24,sub_off,66,0
+77,Sweden,10,sub_on,82,0
+77,Sweden,19,sub_on,82,0
+77,Sweden,22,sub_on,66,0
+77,Sweden,25,sub_on,89,0
+77,Sweden,26,sub_on,66,0
+78,Côte d'Ivoire,3,sub_off,90,3
+78,Côte d'Ivoire,9,sub_off,60,0
+78,Côte d'Ivoire,11,sub_off,90,3
+78,Côte d'Ivoire,19,sub_off,87,0
+78,Côte d'Ivoire,26,sub_off,60,0
+78,Côte d'Ivoire,12,sub_on,60,0
+78,Côte d'Ivoire,14,sub_on,87,0
+78,Côte d'Ivoire,15,sub_on,60,0
+78,Côte d'Ivoire,15,goal,74,0
+78,Côte d'Ivoire,22,sub_on,90,3
+78,Côte d'Ivoire,24,sub_on,90,3
+78,Norway,7,sub_off,71,0
+78,Norway,9,goal,86,0
+78,Norway,16,sub_off,83,0
+78,Norway,20,sub_off,71,0
+78,Norway,20,yellow,46,0
+78,Norway,20,goal,39,0
+78,Norway,14,sub_on,83,0
+78,Norway,21,sub_on,71,0
+78,Norway,22,sub_on,71,0
+79,Mexico,7,sub_off,73,0
+79,Mexico,9,goal,31,0
+79,Mexico,9,sub_off,74,0
+79,Mexico,16,goal,22,0
+79,Mexico,16,sub_off,80,0
+79,Mexico,19,sub_off,58,0
+79,Mexico,25,sub_off,80,0
+79,Mexico,11,sub_on,74,0
+79,Mexico,15,sub_on,80,0
+79,Mexico,17,sub_on,80,0
+79,Mexico,18,sub_on,73,0
+79,Mexico,26,sub_on,58,0
+79,Ecuador,3,red,95,0
+79,Ecuador,4,sub_off,45,0
+79,Ecuador,9,sub_off,79,0
+79,Ecuador,13,sub_off,59,0
+79,Ecuador,20,sub_off,79,0
+79,Ecuador,21,yellow,46,0
+79,Ecuador,21,sub_off,45,0
+79,Ecuador,23,yellow,99,0
+79,Ecuador,10,yellow,93,0
+79,Ecuador,10,sub_on,79,0
+79,Ecuador,11,sub_on,59,0
+79,Ecuador,16,sub_on,79,0
+79,Ecuador,17,sub_on,45,0
+79,Ecuador,26,sub_on,45,0
+80,England,4,sub_off,90,1
+80,England,9,goal,75,0
+80,England,9,goal,86,0
+80,England,10,yellow,19,0
+80,England,11,sub_off,61,0
+80,England,20,sub_off,61,0
+80,England,25,sub_off,70,0
+80,England,5,sub_on,90,1
+80,England,7,sub_on,61,0
+80,England,18,sub_on,61,0
+80,England,21,sub_on,70,0
+80,Congo DR,6,sub_off,76,0
+80,Congo DR,7,sub_off,64,0
+80,Congo DR,8,sub_off,89,0
+80,Congo DR,9,sub_off,76,0
+80,Congo DR,9,goal,7,0
+80,Congo DR,14,yellow,27,0
+80,Congo DR,26,sub_off,89,0
+80,Congo DR,10,sub_on,76,0
+80,Congo DR,12,sub_on,89,0
+80,Congo DR,13,sub_on,64,0
+80,Congo DR,19,sub_on,89,0
+80,Congo DR,25,sub_on,76,0
+81,USA,2,sub_off,88,0
+81,USA,8,sub_off,90,5
+81,USA,10,sub_off,88,0
+81,USA,17,goal,82,0
+81,USA,20,goal,45,0
+81,USA,20,red,61,0
+81,USA,7,sub_on,90,5
+81,USA,9,sub_on,88,0
+81,USA,14,sub_on,88,0
+81,Bosnia and Herzegovina,5,sub_off,75,0
+81,Bosnia and Herzegovina,8,sub_off,51,0
+81,Bosnia and Herzegovina,11,sub_off,51,0
+81,Bosnia and Herzegovina,14,sub_off,51,0
+81,Bosnia and Herzegovina,18,sub_off,75,0
+81,Bosnia and Herzegovina,21,yellow,80,0
+81,Bosnia and Herzegovina,6,sub_on,51,0
+81,Bosnia and Herzegovina,15,sub_on,75,0
+81,Bosnia and Herzegovina,20,sub_on,51,0
+81,Bosnia and Herzegovina,23,sub_on,75,0
+81,Bosnia and Herzegovina,26,sub_on,51,0
+82,Belgium,4,yellow,64,0
+82,Belgium,5,sub_off,78,0
+82,Belgium,7,sub_off,56,0
+82,Belgium,8,goal,89,0
+82,Belgium,8,goal,120,5
+82,Belgium,10,sub_off,109,0
+82,Belgium,11,sub_off,56,0
+82,Belgium,17,sub_off,45,0
+82,Belgium,20,sub_off,63,0
+82,Belgium,9,sub_on,45,0
+82,Belgium,9,goal,86,0
+82,Belgium,14,sub_on,56,0
+82,Belgium,15,sub_on,78,0
+82,Belgium,19,sub_on,63,0
+82,Belgium,23,sub_on,56,0
+82,Belgium,24,sub_on,109,0
+82,Senegal,5,sub_off,96,0
+82,Senegal,10,sub_off,94,0
+82,Senegal,13,sub_off,73,0
+82,Senegal,14,sub_off,93,0
+82,Senegal,18,goal,51,0
+82,Senegal,21,sub_off,73,0
+82,Senegal,21,goal,25,0
+82,Senegal,26,sub_off,66,0
+82,Senegal,8,yellow,67,0
+82,Senegal,8,sub_on,66,0
+82,Senegal,11,sub_on,94,0
+82,Senegal,17,sub_on,73,0
+82,Senegal,20,sub_on,73,0
+82,Senegal,22,sub_on,96,0
+82,Senegal,25,sub_on,93,0
+83,Portugal,3,yellow,17,0
+83,Portugal,7,goal,68,0
+83,Portugal,7,sub_off,81,0
+83,Portugal,8,sub_off,62,0
+83,Portugal,18,sub_off,62,0
+83,Portugal,20,sub_off,63,0
+83,Portugal,23,sub_off,62,0
+83,Portugal,2,sub_on,62,0
+83,Portugal,9,sub_on,63,0
+83,Portugal,9,goal,90,4
+83,Portugal,10,sub_on,62,0
+83,Portugal,21,sub_on,81,0
+83,Portugal,26,sub_on,62,0
+83,Croatia,8,sub_off,90,6
+83,Croatia,10,yellow,59,0
+83,Croatia,11,sub_off,45,0
+83,Croatia,13,sub_off,90,2
+83,Croatia,14,yellow,98,0
+83,Croatia,14,goal,53,0
+83,Croatia,16,sub_off,68,0
+83,Croatia,4,sub_on,90,2
+83,Croatia,9,sub_on,90,6
+83,Croatia,15,sub_on,68,0
+83,Croatia,20,sub_on,45,0
+84,Spain,10,sub_off,71,0
+84,Spain,12,goal,66,0
+84,Spain,14,sub_off,90,3
+84,Spain,15,sub_off,71,0
+84,Spain,19,sub_off,85,0
+84,Spain,20,sub_off,90,3
+84,Spain,21,goal,36,0
+84,Spain,21,goal,89,0
+84,Spain,2,sub_on,90,3
+84,Spain,6,sub_on,71,0
+84,Spain,7,sub_on,71,0
+84,Spain,8,sub_on,90,3
+84,Spain,9,sub_on,85,0
+84,Austria,4,sub_off,45,0
+84,Austria,5,sub_off,85,0
+84,Austria,5,yellow,83,0
+84,Austria,6,sub_off,45,0
+84,Austria,11,sub_off,60,0
+84,Austria,18,sub_off,60,0
+84,Austria,7,sub_on,60,0
+84,Austria,10,sub_on,45,0
+84,Austria,14,sub_on,60,0
+84,Austria,17,sub_on,45,0
+84,Austria,22,sub_on,85,0
+85,Switzerland,6,sub_off,87,0
+85,Switzerland,7,goal,11,0
+85,Switzerland,7,sub_off,83,0
+85,Switzerland,9,sub_off,71,0
+85,Switzerland,11,goal,46,0
+85,Switzerland,11,sub_off,87,0
+85,Switzerland,17,sub_off,71,0
+85,Switzerland,3,sub_on,87,0
+85,Switzerland,19,sub_on,71,0
+85,Switzerland,20,sub_on,87,0
+85,Switzerland,22,sub_on,71,0
+85,Switzerland,23,sub_on,83,0
+85,Algeria,6,sub_off,59,0
+85,Algeria,7,sub_off,71,0
+85,Algeria,8,sub_off,58,0
+85,Algeria,10,yellow,36,0
+85,Algeria,17,sub_off,82,0
+85,Algeria,19,sub_off,71,0
+85,Algeria,9,sub_on,59,0
+85,Algeria,11,sub_on,71,0
+85,Algeria,13,sub_on,58,0
+85,Algeria,14,yellow,72,0
+85,Algeria,14,sub_on,71,0
+85,Algeria,20,sub_on,82,0
+86,Argentina,6,goal,92,0
+86,Argentina,7,sub_off,84,0
+86,Argentina,10,goal,29,0
+86,Argentina,16,sub_off,64,0
+86,Argentina,22,sub_off,64,0
+86,Argentina,25,sub_off,86,0
+86,Argentina,26,sub_off,104,0
+86,Argentina,3,sub_on,86,0
+86,Argentina,4,sub_on,104,0
+86,Argentina,4,yellow,115,0
+86,Argentina,5,sub_on,84,0
+86,Argentina,9,sub_on,64,0
+86,Argentina,15,sub_on,64,0
+86,Cabo Verde,3,own_goal,111,0
+86,Cabo Verde,6,sub_off,100,0
+86,Cabo Verde,6,yellow,68,0
+86,Cabo Verde,7,sub_off,80,0
+86,Cabo Verde,13,goal,103,0
+86,Cabo Verde,14,sub_off,100,0
+86,Cabo Verde,14,goal,59,0
+86,Cabo Verde,15,sub_off,67,0
+86,Cabo Verde,20,sub_off,80,0
+86,Cabo Verde,21,sub_off,67,0
+86,Cabo Verde,9,sub_on,100,0
+86,Cabo Verde,10,sub_on,67,0
+86,Cabo Verde,16,sub_on,100,0
+86,Cabo Verde,17,sub_on,80,0
+86,Cabo Verde,19,sub_on,67,0
+86,Cabo Verde,26,sub_on,80,0
+87,Colombia,7,sub_off,90,0
+87,Colombia,9,sub_off,8,0
+87,Colombia,10,sub_off,45,0
+87,Colombia,11,yellow,12,0
+87,Colombia,11,goal,14,0
+87,Colombia,11,sub_off,73,0
+87,Colombia,6,sub_on,45,0
+87,Colombia,6,yellow,78,0
+87,Colombia,20,sub_on,73,0
+87,Colombia,21,sub_on,90,0
+87,Colombia,25,sub_on,8,0
+87,Ghana,3,sub_off,79,0
+87,Ghana,3,yellow,49,0
+87,Ghana,8,sub_off,62,0
+87,Ghana,9,sub_off,79,0
+87,Ghana,19,sub_off,62,0
+87,Ghana,26,sub_off,13,0
+87,Ghana,2,yellow,76,0
+87,Ghana,2,sub_on,13,0
+87,Ghana,7,yellow,66,0
+87,Ghana,7,sub_on,62,0
+87,Ghana,15,sub_on,62,0
+87,Ghana,24,sub_on,79,0
+87,Ghana,25,sub_on,79,0
+88,Australia,18,sub_off,119,0
+88,Australia,5,sub_off,45,0
+88,Australia,8,sub_off,90,0
+88,Australia,13,sub_off,90,0
+88,Australia,17,sub_off,74,0
+88,Australia,20,sub_off,74,0
+88,Australia,1,sub_on,119,0
+88,Australia,9,sub_on,74,0
+88,Australia,10,sub_on,74,0
+88,Australia,11,sub_on,90,0
+88,Australia,15,sub_on,45,0
+88,Australia,24,sub_on,90,0
+88,Egypt,2,yellow,120,0
+88,Egypt,3,own_goal,55,0
+88,Egypt,8,goal,13,0
+88,Egypt,11,sub_off,67,0
+88,Egypt,14,sub_off,67,0
+88,Egypt,15,sub_off,80,0
+88,Egypt,19,sub_off,120,1
+88,Egypt,22,sub_off,105,0
+88,Egypt,4,sub_on,67,0
+88,Egypt,7,sub_on,80,0
+88,Egypt,9,sub_on,105,0
+88,Egypt,12,yellow,105,0
+88,Egypt,12,sub_on,67,0
+88,Egypt,21,sub_on,120,1
+89,Paraguay,3,sub_off,58,0
+89,Paraguay,8,sub_off,71,0
+89,Paraguay,10,sub_off,71,0
+89,Paraguay,19,sub_off,61,0
+89,Paraguay,11,sub_on,71,0
+89,Paraguay,13,sub_on,58,0
+89,Paraguay,21,sub_on,71,0
+89,Paraguay,24,sub_on,61,0
+89,France,6,yellow,81,0
+89,France,7,sub_off,84,0
+89,France,10,goal,70,0
+89,France,11,yellow,97,0
+89,France,12,sub_off,61,0
+89,France,12,yellow,19,0
+89,France,20,sub_on,61,0
+89,France,24,sub_on,84,0
+90,Canada,4,yellow,49,0
+90,Canada,10,yellow,43,0
+90,Canada,12,sub_off,63,0
+90,Canada,17,sub_off,87,0
+90,Canada,20,sub_off,78,0
+90,Canada,22,yellow,40,0
+90,Canada,22,sub_off,78,0
+90,Canada,23,sub_off,87,0
+90,Canada,9,sub_on,63,0
+90,Canada,9,yellow,67,0
+90,Canada,14,sub_on,78,0
+90,Canada,21,sub_on,87,0
+90,Canada,24,sub_on,78,0
+90,Canada,26,sub_on,87,0
+90,Morocco,2,yellow,40,0
+90,Morocco,6,sub_off,63,0
+90,Morocco,8,sub_off,87,0
+90,Morocco,8,goal,82,0
+90,Morocco,8,goal,50,0
+90,Morocco,8,yellow,45,0
+90,Morocco,11,sub_off,22,0
+90,Morocco,14,sub_off,87,0
+90,Morocco,23,sub_off,63,0
+90,Morocco,23,yellow,51,0
+90,Morocco,25,yellow,20,0
+90,Morocco,4,sub_on,63,0
+90,Morocco,5,sub_on,87,0
+90,Morocco,7,sub_on,63,0
+90,Morocco,9,goal,90,8
+90,Morocco,9,sub_on,22,0
+90,Morocco,15,sub_on,87,0
+91,Brazil,8,sub_off,79,0
+91,Brazil,9,sub_off,58,0
+91,Brazil,22,sub_off,67,0
+91,Brazil,26,sub_off,67,0
+91,Brazil,2,sub_on,79,0
+91,Brazil,10,sub_on,67,0
+91,Brazil,10,yellow,96,0
+91,Brazil,10,goal,90,10
+91,Brazil,18,sub_on,67,0
+91,Brazil,19,sub_on,58,0
+91,Norway,5,sub_off,90,5
+91,Norway,7,sub_off,45,0
+91,Norway,9,goal,90,0
+91,Norway,9,goal,80,0
+91,Norway,20,sub_off,45,0
+91,Norway,26,sub_off,63,0
+91,Norway,4,sub_on,90,5
+91,Norway,14,sub_on,63,0
+91,Norway,21,sub_on,45,0
+91,Norway,22,sub_on,45,0
+92,Mexico,2,yellow,71,0
+92,Mexico,2,sub_off,79,0
+92,Mexico,3,sub_off,45,0
+92,Mexico,5,yellow,98,0
+92,Mexico,7,sub_off,61,0
+92,Mexico,9,goal,69,0
+92,Mexico,16,goal,42,0
+92,Mexico,16,sub_off,81,0
+92,Mexico,19,sub_off,61,0
+92,Mexico,4,sub_on,45,0
+92,Mexico,8,sub_on,79,0
+92,Mexico,11,sub_on,61,0
+92,Mexico,22,sub_on,81,0
+92,Mexico,26,sub_on,61,0
+92,England,3,sub_off,74,0
+92,England,3,yellow,72,0
+92,England,4,yellow,1,0
+92,England,6,yellow,68,0
+92,England,7,sub_off,57,0
+92,England,8,sub_off,75,0
+92,England,9,sub_off,90,0
+92,England,9,goal,60,0
+92,England,10,goal,38,0
+92,England,10,goal,36,0
+92,England,26,red,52,0
+92,England,5,sub_on,57,0
+92,England,14,yellow,98,0
+92,England,15,sub_on,75,0
+92,England,17,sub_on,90,0
+92,England,25,sub_on,74,0
+93,Portugal,11,sub_off,71,0
+93,Portugal,13,yellow,93,0
+93,Portugal,18,sub_off,83,0
+93,Portugal,20,sub_off,71,0
+93,Portugal,23,sub_off,83,0
+93,Portugal,25,sub_off,56,0
+93,Portugal,2,sub_on,56,0
+93,Portugal,5,sub_on,71,0
+93,Portugal,10,sub_on,83,0
+93,Portugal,10,yellow,89,0
+93,Portugal,17,sub_on,71,0
+93,Portugal,26,sub_on,83,0
+93,Spain,10,sub_off,85,0
+93,Spain,15,sub_off,75,0
+93,Spain,20,sub_off,85,0
+93,Spain,21,sub_off,90,7
+93,Spain,6,goal,90,1
+93,Spain,6,sub_on,85,0
+93,Spain,7,yellow,98,0
+93,Spain,7,sub_on,75,0
+93,Spain,8,sub_on,85,0
+93,Spain,26,sub_on,90,7
+94,USA,2,sub_off,45,0
+94,USA,4,sub_off,72,0
+94,USA,5,sub_off,90,2
+94,USA,8,yellow,35,0
+94,USA,10,sub_off,59,0
+94,USA,17,goal,31,0
+94,USA,17,yellow,69,0
+94,USA,20,sub_off,90,2
+94,USA,7,sub_on,45,0
+94,USA,9,sub_on,72,0
+94,USA,14,sub_on,59,0
+94,USA,18,sub_on,90,2
+94,USA,19,sub_on,90,2
+94,Belgium,10,sub_off,89,0
+94,Belgium,14,sub_off,67,0
+94,Belgium,17,sub_off,67,0
+94,Belgium,17,goal,33,0
+94,Belgium,17,goal,9,0
+94,Belgium,23,sub_off,89,0
+94,Belgium,24,sub_off,21,0
+94,Belgium,6,sub_on,89,0
+94,Belgium,9,goal,90,3
+94,Belgium,9,sub_on,67,0
+94,Belgium,11,sub_on,67,0
+94,Belgium,20,goal,57,0
+94,Belgium,20,sub_on,21,0
+94,Belgium,22,sub_on,89,0
+95,Argentina,3,sub_off,66,0
+95,Argentina,7,sub_off,66,0
+95,Argentina,9,sub_off,90,5
+95,Argentina,10,goal,84,0
+95,Argentina,13,goal,79,0
+95,Argentina,13,sub_off,90,5
+95,Argentina,24,goal,90,2
+95,Argentina,26,sub_off,73,0
+95,Argentina,4,sub_on,73,0
+95,Argentina,15,sub_on,66,0
+95,Argentina,19,sub_on,90,5
+95,Argentina,22,sub_on,66,0
+95,Argentina,25,sub_on,90,5
+95,Egypt,23,yellow,93,0
+95,Egypt,2,goal,15,0
+95,Egypt,8,sub_off,45,0
+95,Egypt,11,sub_off,80,0
+95,Egypt,11,goal,67,0
+95,Egypt,12,yellow,102,0
+95,Egypt,12,sub_off,73,0
+95,Egypt,17,sub_off,90,6
+95,Egypt,19,yellow,98,0
+95,Egypt,7,sub_on,73,0
+95,Egypt,14,yellow,93,0
+95,Egypt,14,sub_on,45,0
+95,Egypt,22,sub_on,80,0
+95,Egypt,25,sub_on,90,6
+96,Switzerland,6,yellow,59,0
+96,Switzerland,6,sub_off,87,0
+96,Switzerland,7,sub_off,87,0
+96,Switzerland,10,yellow,51,0
+96,Switzerland,11,sub_off,90,2
+96,Switzerland,13,sub_off,71,0
+96,Switzerland,14,sub_off,45,0
+96,Switzerland,22,sub_off,103,0
+96,Switzerland,2,sub_on,71,0
+96,Switzerland,2,yellow,105,0
+96,Switzerland,3,sub_on,87,0
+96,Switzerland,15,sub_on,45,0
+96,Switzerland,17,sub_on,90,2
+96,Switzerland,23,sub_on,103,0
+96,Switzerland,26,sub_on,87,0
+96,Colombia,3,sub_off,119,0
+96,Colombia,10,sub_off,66,0
+96,Colombia,11,sub_off,66,0
+96,Colombia,16,sub_off,82,0
+96,Colombia,23,yellow,95,0
+96,Colombia,25,sub_off,83,0
+96,Colombia,25,yellow,60,0
+96,Colombia,6,sub_on,82,0
+96,Colombia,13,sub_on,119,0
+96,Colombia,19,sub_on,83,0
+96,Colombia,20,sub_on,66,0
+96,Colombia,21,sub_on,66,0
+97,France,5,sub_off,87,0
+97,France,6,sub_off,71,0
+97,France,7,goal,66,0
+97,France,10,goal,60,0
+97,France,10,sub_off,77,0
+97,France,20,sub_off,77,0
+97,France,2,sub_on,87,0
+97,France,12,sub_on,77,0
+97,France,18,sub_on,71,0
+97,France,22,sub_on,77,0
+97,Morocco,6,sub_off,62,0
+97,Morocco,7,sub_off,85,0
+97,Morocco,10,sub_off,74,0
+97,Morocco,14,yellow,63,0
+97,Morocco,23,sub_off,62,0
+97,Morocco,26,sub_off,74,0
+97,Morocco,4,sub_on,62,0
+97,Morocco,9,sub_on,62,0
+97,Morocco,13,sub_on,74,0
+97,Morocco,16,sub_on,74,0
+97,Morocco,17,sub_on,85,0
+98,Spain,8,goal,30,0
+98,Spain,8,sub_off,55,0
+98,Spain,10,sub_off,86,0
+98,Spain,14,yellow,93,0
+98,Spain,15,sub_off,55,0
+98,Spain,21,sub_off,79,0
+98,Spain,22,yellow,43,0
+98,Spain,6,sub_on,86,0
+98,Spain,6,goal,88,0
+98,Spain,7,sub_on,55,0
+98,Spain,17,sub_on,79,0
+98,Spain,20,sub_on,55,0
+98,Belgium,1,sub_off,71,0
+98,Belgium,5,sub_off,61,0
+98,Belgium,7,sub_off,86,0
+98,Belgium,7,yellow,85,0
+98,Belgium,10,sub_off,60,0
+98,Belgium,17,goal,41,0
+98,Belgium,20,sub_off,60,0
+98,Belgium,12,sub_on,71,0
+98,Belgium,6,yellow,95,0
+98,Belgium,6,sub_on,60,0
+98,Belgium,9,sub_on,60,0
+98,Belgium,18,sub_on,61,0
+98,Belgium,22,sub_on,86,0
+99,Norway,3,yellow,117,0
+99,Norway,5,sub_off,90,0
+99,Norway,7,sub_off,68,0
+99,Norway,9,sub_off,105,0
+99,Norway,17,sub_off,90,0
+99,Norway,21,goal,36,0
+99,Norway,21,sub_off,68,0
+99,Norway,26,sub_off,60,0
+99,Norway,4,sub_on,90,0
+99,Norway,11,sub_on,105,0
+99,Norway,14,sub_on,60,0
+99,Norway,16,sub_on,90,0
+99,Norway,20,sub_on,68,0
+99,Norway,22,sub_on,68,0
+99,England,2,sub_off,89,0
+99,England,3,sub_off,86,0
+99,England,4,sub_off,45,0
+99,England,10,sub_off,111,0
+99,England,10,goal,93,0
+99,England,10,goal,45,2
+99,England,18,sub_off,71,0
+99,England,20,sub_off,45,0
+99,England,7,sub_on,45,0
+99,England,15,sub_on,111,0
+99,England,17,sub_on,89,0
+99,England,21,sub_on,45,0
+99,England,24,sub_on,71,0
+99,England,25,sub_on,86,0
+100,Argentina,3,sub_off,78,0
+100,Argentina,5,sub_off,110,0
+100,Argentina,7,sub_off,85,0
+100,Argentina,9,goal,112,0
+100,Argentina,13,sub_off,105,0
+100,Argentina,20,goal,10,0
+100,Argentina,24,sub_off,90,0
+100,Argentina,26,sub_off,85,0
+100,Argentina,4,sub_on,85,0
+100,Argentina,15,sub_on,78,0
+100,Argentina,16,sub_on,90,0
+100,Argentina,16,yellow,97,0
+100,Argentina,19,sub_on,105,0
+100,Argentina,21,sub_on,110,0
+100,Argentina,21,yellow,114,0
+100,Argentina,22,sub_on,85,0
+100,Argentina,22,yellow,98,0
+100,Argentina,22,goal,120,1
+100,Switzerland,6,sub_off,96,0
+100,Switzerland,7,yellow,69,0
+100,Switzerland,7,yellow,44,0
+100,Switzerland,8,sub_off,115,0
+100,Switzerland,11,sub_off,86,0
+100,Switzerland,11,goal,67,0
+100,Switzerland,13,sub_off,90,5
+100,Switzerland,15,sub_off,86,0
+100,Switzerland,22,sub_off,86,0
+100,Switzerland,2,sub_on,86,0
+100,Switzerland,3,sub_on,86,0
+100,Switzerland,14,sub_on,96,0
+100,Switzerland,17,sub_on,115,0
+100,Switzerland,18,sub_on,90,5
+100,Switzerland,23,sub_on,86,0
+101,France,3,sub_off,72,0
+101,France,10,yellow,86,0
+101,France,11,sub_off,73,0
+101,France,12,sub_off,57,0
+101,France,14,yellow,8,0
+101,France,14,sub_off,45,0
+101,France,17,sub_off,30,0
+101,France,6,sub_on,45,0
+101,France,19,sub_on,72,0
+101,France,20,sub_on,57,0
+101,France,24,sub_on,73,0
+101,France,26,sub_on,30,0
+101,Spain,8,sub_off,78,0
+101,Spain,10,sub_off,78,0
+101,Spain,12,sub_off,84,0
+101,Spain,12,goal,58,0
+101,Spain,15,sub_off,84,0
+101,Spain,21,sub_off,74,0
+101,Spain,21,goal,22,0
+101,Spain,24,yellow,31,0
+101,Spain,5,sub_on,84,0
+101,Spain,6,sub_on,78,0
+101,Spain,7,sub_on,74,0
+101,Spain,17,sub_on,84,0
+101,Spain,20,sub_on,78,0
+102,England,4,sub_off,83,0
+102,England,5,sub_off,90,6
+102,England,8,yellow,37,0
+102,England,18,goal,55,0
+102,England,18,sub_off,72,0
+102,England,24,sub_off,82,0
+102,England,25,sub_off,90,6
+102,England,2,sub_on,72,0
+102,England,3,sub_on,83,0
+102,England,11,sub_on,90,6
+102,England,15,sub_on,82,0
+102,England,22,sub_on,90,6
+102,Argentina,3,sub_off,81,0
+102,Argentina,5,sub_off,64,0
+102,Argentina,6,sub_off,72,0
+102,Argentina,6,yellow,42,0
+102,Argentina,13,yellow,51,0
+102,Argentina,17,sub_off,72,0
+102,Argentina,24,goal,85,0
+102,Argentina,26,sub_off,72,0
+102,Argentina,4,sub_on,72,0
+102,Argentina,7,yellow,94,0
+102,Argentina,7,sub_on,72,0
+102,Argentina,15,sub_on,64,0
+102,Argentina,19,sub_on,72,0
+102,Argentina,22,goal,90,2
+102,Argentina,22,sub_on,81,0
+103,France,2,sub_off,90,1
+103,France,10,goal,48,0
+103,France,10,goal,66,0
+103,France,15,sub_off,45,0
+103,France,19,sub_off,45,0
+103,France,20,sub_off,45,0
+103,France,24,sub_off,45,0
+103,France,3,sub_on,45,0
+103,France,4,sub_on,45,0
+103,France,5,sub_on,90,1
+103,France,7,sub_on,45,0
+103,France,7,goal,90,6
+103,France,12,sub_on,45,0
+103,France,12,goal,54,0
+103,England,2,goal,18,0
+103,England,4,goal,3,0
+103,England,6,sub_off,90,3
+103,England,7,goal,87,0
+103,England,7,goal,45,1
+103,England,7,goal,37,0
+103,England,11,sub_off,45,0
+103,England,21,sub_off,79,0
+103,England,22,sub_off,79,0
+103,England,26,sub_off,83,0
+103,England,8,sub_on,79,0
+103,England,10,goal,90,8
+103,England,10,sub_on,79,0
+103,England,12,sub_on,90,3
+103,England,19,sub_on,45,0
+103,England,24,sub_on,83,0
+104,Spain,8,sub_off,62,0
+104,Spain,10,sub_off,75,0
+104,Spain,14,sub_off,99,0
+104,Spain,15,sub_off,75,0
+104,Spain,16,sub_off,99,0
+104,Spain,21,sub_off,62,0
+104,Spain,4,sub_on,99,0
+104,Spain,6,sub_on,75,0
+104,Spain,7,sub_on,62,0
+104,Spain,7,goal,106,0
+104,Spain,17,sub_on,75,0
+104,Spain,18,sub_on,99,0
+104,Spain,20,sub_on,62,0
+104,Argentina,4,sub_off,57,0
+104,Argentina,6,sub_off,44,0
+104,Argentina,6,yellow,41,0
+104,Argentina,7,sub_off,70,0
+104,Argentina,9,sub_off,102,0
+104,Argentina,13,yellow,92,0
+104,Argentina,13,sub_off,70,0
+104,Argentina,15,sub_off,45,0
+104,Argentina,20,yellow,111,0
+104,Argentina,24,yellow,93,0
+104,Argentina,24,yellow,82,0
+104,Argentina,2,sub_on,102,0
+104,Argentina,5,yellow,51,0
+104,Argentina,5,sub_on,45,0
+104,Argentina,17,sub_on,70,0
+104,Argentina,19,sub_on,44,0
+104,Argentina,25,sub_on,70,0
+104,Argentina,26,sub_on,57,0

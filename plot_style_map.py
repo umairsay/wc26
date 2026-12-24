@@ -16,9 +16,9 @@ DIVERGING = LinearSegmentedColormap.from_list("xgd", ["#e34948", "#d9d8d3", "#2a
 # label offsets in points: (x, y, horizontal alignment)
 LABELS = {
     "Spain": (9, 3, "left"), "Canada": (9, 0, "left"), "Germany": (9, 0, "left"),
-    "Brazil": (9, -3, "left"), "France": (-9, 3, "right"), "Argentina": (9, -4, "left"),
+    "Brazil": (9, 1, "left"), "France": (-9, 3, "right"), "Argentina": (9, -4, "left"),
     "Algeria": (9, 3, "left"), "Korea Republic": (9, -9, "left"),
-    "Morocco": (9, 3, "left"), "England": (9, 5, "left"), "USA": (-9, -4, "right"),
+    "Morocco": (9, -4, "left"), "England": (9, 6, "left"), "USA": (-9, -4, "right"),
     "Paraguay": (9, 0, "left"), "Jordan": (9, 0, "left"), "Cabo Verde": (9, -3, "left"),
     "Qatar": (-9, 0, "right"), "Norway": (9, -3, "left"), "Scotland": (9, -5, "left"),
     "Curaçao": (-9, 0, "right"), "Uruguay": (-9, 2, "right"), "Japan": (9, -3, "left"),

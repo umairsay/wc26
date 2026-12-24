@@ -92,11 +92,11 @@ def role_outcomes(players):
 
 
 def validate(players, neighbors):
-    assert len(players) == 606
+    assert len(players) == 597
     assert players["function_archetype"].notna().all()
     assert players["function_archetype"].nunique() == 17
-    assert players[["team", "player_number"]].drop_duplicates().shape[0] == 606
-    assert len(neighbors) == 606 * 15
+    assert players[["team", "player_number"]].drop_duplicates().shape[0] == 597
+    assert len(neighbors) == 597 * 15
     assert neighbors.groupby(["team", "player_name"]).size().eq(15).all()
 
 

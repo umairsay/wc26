@@ -1,6 +1,6 @@
 # Column dictionary
 
-One line per column across the four output files. Grain is noted per file. ICC(1) values (one-way random-effects reliability, unbalanced-groups formula) are given for player_matches_clean.csv numeric metrics where computable, to show how much of each column's variance is a stable player trait vs match-to-match noise. Methodology: computed on raw column values (not per-90 normalized) restricted to rows with minutes_played > 0, grouped by (team, player_number), requiring >= 2 qualifying match appearances per player. Because these are raw counts, columns that scale with playing time will show somewhat lower ICC than the same metric expressed per-90 would.
+One line per column across the match-level files. Grain is noted per file. ICC(1) values (one-way random-effects reliability, unbalanced-groups formula) are given for player_matches_clean.csv numeric metrics where computable, to show how much of each column's variance is a stable player trait vs match-to-match noise. Methodology: computed on raw column values (not per-90 normalized) restricted to rows with minutes_played > 0, grouped by (team, player_number), requiring >= 2 qualifying match appearances per player. Because these are raw counts, columns that scale with playing time will show somewhat lower ICC than the same metric expressed per-90 would.
 
 ## team_matches_clean.csv
 Grain: one row per team per match (208 rows).
@@ -14,7 +14,8 @@ Grain: one row per team per match (208 rows).
 - `team_score`: This team's official final score. Includes own goals scored by the opponent into their own net.
 - `opponent_score`: Opponent's official final score. Includes own goals scored by this team into its own net.
 - `formation`: Starting XI formation string (e.g. "4-3-3"), read from the vertical axis label beside the page-2 tactical diagram.
-- `possession_pct`: Team's share of match possession (page 3 Key Statistics). Home+away sums to ~100% (99.9-100.1% across all 208 rows).
+- `possession_pct`: Team's share of match possession (page 3 Key Statistics). The two teams do not add up to 100: FIFA counts the rest as contested.
+- `contested_possession_pct`: Share of possession FIFA credits to neither team (page 3). Same value for both teams in a match.
 - `goals`: Same figure as team_score, sourced independently from the Key Statistics page. Kept for cross-validation. Caveat: includes own goals, unlike player.goals and attempts_at_goal shot outcomes.
 - `xg`: Expected goals (page 3).
 - `shots`: Attempts at goal, page 3. Matches row count in attempts_at_goal.csv for this (match_id, team) exactly.
@@ -147,80 +148,81 @@ Grain: one row per rostered player per match (5392 rows; includes unused substit
 - `player_name`: Player name as printed on the team sheet (page 2), ligature/hyphen glyph artifacts normalized.
 - `position`: One of GK / DF / MF / FW, from the page-2 team sheet.
 - `started`: True if named in the starting XI.
-- `minutes_played`: Computed from sub-on/off minutes and the match's estimated final minute (max of 90 or the latest recorded event minute). Floored at 1 for any player who has recorded stats but would otherwise compute to 0 (a very-late cameo) -- this was a deliberate fix so per-90 normalization never divides by zero. Known approximation: a player who plays into unlogged stoppage time with no card/sub event near the end can be undercounted by a minute or two. ICC(1)=0.50 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
+- `minutes_played`: Minutes on the pitch, from the substitutions and cards in match_events.csv. A full match is 90, or 120 with extra time. Stoppage time is not added, because the reports do not say how long it was. A player who came on in stoppage time gets 1. A player sent off stops at the red card. ICC(1)=0.49 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
 - `yellow_card_minute`: Minute of yellow card, else null. Sparse (~5% non-null) -- ICC not computed.
-- `red_card_minute`: Minute of red card, else null. Sparse (~0.3% non-null) -- ICC not computed.
-- `goals`: Goals scored by this specific player (page-2 goal-icon event). Caveat: EXCLUDES own goals -- an own goal is credited to the scoring team's official score (team_matches.goals/team_score) but is not attributed as a personal goal to any player on that team. This is why sum(player.goals) for a team can run exactly 1 below team_matches.goals for matches with an own goal (confirmed: 21 of 208 team-match rows in this dataset, always a deficit of exactly 1). ICC(1)=0.13 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
+- `red_card_minute`: Minute sent off, else null. For a second yellow, the minute of the second card. 15 in total -- ICC not computed.
+- `own_goal_minute`: Minute of an own goal by this player, else null. 14 in total -- ICC not computed.
+- `goals`: Goals scored by this specific player (page-2 goal-icon event). Caveat: EXCLUDES own goals -- an own goal is credited to the scoring team's official score (team_matches.goals/team_score) but is not attributed as a personal goal to any player on that team. This is why sum(player.goals) for a team can run exactly 1 below team_matches.goals for matches with an own goal (14 of 208 team-match rows, always a deficit of exactly 1). ICC(1)=0.11 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
 - `formation_x`: RAW (uncorrected) tactical-diagram x-position as originally extracted -- left untouched. Away-team values are mirrored and NOT directly comparable to home-team values; use fx instead for any cross-team analysis. ICC(1)=-0.06 (k=609 players, n=2116 player-match observations, minutes_played>0, >=2 appearances).
 - `formation_y`: RAW (uncorrected) tactical-diagram y-position as originally extracted -- left untouched. Use fy instead for any cross-team analysis. ICC(1)=-0.00 (k=609 players, n=2116 player-match observations, minutes_played>0, >=2 appearances).
-- `lb_attempted`: Player line breaks attempted, pages 10-11. ICC(1)=0.53 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `lb_completed`: Player line breaks completed, pages 10-11. ICC(1)=0.53 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `lb_completion_pct`: Player line break completion %, pages 10-11. ICC(1)=0.27 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `lb_attacking_line`: Line breaks into/across the attacking line (4-unit breakdown), pages 10-11. ICC(1)=0.09 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `lb_attacking_midfield_line`: Line breaks into/across the attacking-midfield line (4-unit breakdown), pages 10-11. ICC(1)=0.11 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `lb_midfield_line`: Line breaks into/across the midfield line (4-unit breakdown), pages 10-11. ICC(1)=0.08 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `lb_defensive_line`: Line breaks into/across the defensive line (4-unit breakdown), pages 10-11. ICC(1)=0.02 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `lb_3u_attacking_line`: Line breaks into/across the attacking line (3-unit breakdown), pages 10-11. ICC(1)=0.52 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `lb_3u_midfield_line`: Line breaks into/across the midfield line (3-unit breakdown), pages 10-11. ICC(1)=0.35 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `lb_3u_defensive_line`: Line breaks into/across the defensive line (3-unit breakdown), pages 10-11. ICC(1)=0.13 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `lb_2u_midfield_line`: Line breaks into/across the midfield line (2-unit breakdown), pages 10-11. ICC(1)=0.37 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `lb_2u_defensive_line`: Line breaks into/across the defensive line (2-unit breakdown), pages 10-11. ICC(1)=0.19 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `lb_through`: Line breaks delivered through the line, pages 10-11. ICC(1)=0.40 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `lb_around`: Line breaks delivered around the line, pages 10-11. ICC(1)=0.46 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `lb_over`: Line breaks delivered over the line, pages 10-11. ICC(1)=0.57 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `lb_pass`: Line breaks delivered by pass, pages 10-11. ICC(1)=0.56 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `lb_cross`: Line breaks delivered by cross, pages 10-11. ICC(1)=0.19 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `lb_ball_progression`: Line breaks delivered by ball progression (carry), pages 10-11. ICC(1)=0.28 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `passes_attempted`: Player passes attempted, pages 42/44. ICC(1)=0.58 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `passes_completed`: Player passes completed, pages 42/44. ICC(1)=0.58 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `pass_completion_pct`: Player pass completion %, pages 42/44. ICC(1)=0.24 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `switches_of_play`: Pages 42/44. ICC(1)=0.19 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `crosses_attempted`: ALL crosses attempted by this player, any situation (open play, set piece) -- pages 42/44. Compare to cross_total_attempted (open-play only, by delivery type) below; crosses_attempted >= cross_total_attempted in general. ICC(1)=0.42 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `crosses_completed`: ALL crosses completed, any situation -- pages 42/44. ICC(1)=0.24 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `ball_progressions`: Pages 42/44. ICC(1)=0.47 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `take_ons`: Pages 42/44. ICC(1)=0.51 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `step_ins`: Pages 42/44. ICC(1)=0.20 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `attempts_at_goal`: Shot count from the Distributions table -- should equal this player's row count in attempts_at_goal.csv. ICC(1)=0.31 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `ip_goals`: Goals column from the Distributions table (pages 42/44) -- independent source from the page-2 goal event; kept alongside 'goals' as a cross-check (both exclude own goals). ICC(1)=0.11 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `total_offers`: Total "offer to receive" runs made by this player, pages 43/45. ICC(1)=0.46 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `offer_in_front`: Offers where the run was in front of the ball, pages 43/45. ICC(1)=0.54 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `offer_in_between`: Offers between defensive lines, pages 43/45. ICC(1)=0.52 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `offer_out_to_in`: Offers moving from outside to inside, pages 43/45. ICC(1)=0.24 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `offer_in_to_out`: Offers moving from inside to outside, pages 43/45. ICC(1)=0.31 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `offer_in_behind`: Offers in behind the defensive line, pages 43/45. ICC(1)=0.55 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `offer_no_movement`: Offers made without a preceding movement, pages 43/45. ICC(1)=0.34 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `offers_received`: Of this player's offers, how many were received (led to a pass), pages 43/45. ICC(1)=0.43 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `tackles_made`: Tackles attempted, pages 47-48. ICC(1)=0.34 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `tackles_won`: Tackles won, pages 47-48. ICC(1)=0.18 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `blocks`: Pages 47-48. ICC(1)=0.26 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `interceptions`: Pages 47-48. ICC(1)=0.21 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `pressing_direct`: Direct pressures applied, pages 47-48. ICC(1)=0.37 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `pressing_indirect`: Indirect pressures applied, pages 47-48. ICC(1)=0.49 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `duels_won_aerial`: Pages 47-48. ICC(1)=0.33 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `duels_won_physical`: Pages 47-48. ICC(1)=0.03 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `possession_contests_won`: Pages 47-48. ICC(1)=0.32 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `clearances`: Pages 47-48. ICC(1)=0.55 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `loose_ball_receptions`: Pages 47-48. ICC(1)=0.31 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `pushing_on`: Pages 47-48. ICC(1)=0.39 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `pushing_on_into_pressing`: Pages 47-48. ICC(1)=0.40 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `possession_regains`: Pages 47-48. Team-level possession_regained_total is this summed across the squad (approximately). ICC(1)=0.44 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `possession_interrupted`: Pages 47-48. ICC(1)=0.43 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `total_distance_m`: Player total distance covered (m), pages 50-51. Decoded from an obfuscated custom font (digit glyphs remapped to private-use-area codepoints) -- verified against team_matches.total_distance_km by summing the squad (matched to within ~15m of the team total across every file checked) and confirmed the codepoint map is a global constant (zero unknown glyphs across all 104 files). ICC(1)=0.48 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `zone1_distance_m`: Distance covered at 0-7 km/h, pages 50-51. ICC(1)=0.51 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `zone2_distance_m`: Distance covered at 7-15 km/h, pages 50-51. ICC(1)=0.55 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `zone3_distance_m`: Distance covered at 15-20 km/h, pages 50-51. ICC(1)=0.58 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `zone4_distance_m`: Distance covered at 20-25 km/h, pages 50-51. ICC(1)=0.53 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `zone5_distance_m`: Distance covered at 25+ km/h, pages 50-51. ICC(1)=0.51 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `high_speed_runs_zone3`: Count of high-speed runs in the zone-3 speed band, pages 50-51. ICC(1)=0.56 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `sprints_zone4_5`: Count of sprints in the zone-4/5 speed band, pages 50-51. ICC(1)=0.54 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `top_speed_kmh`: Top speed reached, pages 50-51. ICC(1)=0.62 (k=849 players, n=3099 player-match observations, minutes_played>0, >=2 appearances).
-- `cross_inswing`: Open-play inswinging crosses attempted, pages 18-19. ICC(1)=0.19 (k=846 players, n=3090 player-match observations, minutes_played>0, >=2 appearances).
-- `cross_outswing`: Open-play outswinging crosses attempted, pages 18-19. ICC(1)=0.29 (k=846 players, n=3090 player-match observations, minutes_played>0, >=2 appearances).
-- `cross_driven`: Open-play driven crosses attempted, pages 18-19. ICC(1)=0.03 (k=846 players, n=3090 player-match observations, minutes_played>0, >=2 appearances).
-- `cross_lofted`: Open-play lofted crosses attempted, pages 18-19. ICC(1)=0.06 (k=846 players, n=3090 player-match observations, minutes_played>0, >=2 appearances).
-- `cross_cutback`: Open-play cutback crosses attempted, pages 18-19. ICC(1)=0.07 (k=846 players, n=3090 player-match observations, minutes_played>0, >=2 appearances).
-- `cross_push`: Open-play push crosses attempted, pages 18-19. ICC(1)=0.08 (k=846 players, n=3090 player-match observations, minutes_played>0, >=2 appearances).
-- `cross_total_attempted`: OPEN-PLAY crosses attempted only (sum of the 6 delivery-type columns above), pages 18-19. Compare to crosses_attempted (all situations) above; this is always <= crosses_attempted. ICC(1)=0.32 (k=846 players, n=3090 player-match observations, minutes_played>0, >=2 appearances).
+- `lb_attempted`: Player line breaks attempted, pages 10-11. ICC(1)=0.53 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `lb_completed`: Player line breaks completed, pages 10-11. ICC(1)=0.53 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `lb_completion_pct`: Player line break completion %, pages 10-11. ICC(1)=0.27 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `lb_attacking_line`: Line breaks into/across the attacking line (4-unit breakdown), pages 10-11. ICC(1)=0.09 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `lb_attacking_midfield_line`: Line breaks into/across the attacking-midfield line (4-unit breakdown), pages 10-11. ICC(1)=0.11 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `lb_midfield_line`: Line breaks into/across the midfield line (4-unit breakdown), pages 10-11. ICC(1)=0.08 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `lb_defensive_line`: Line breaks into/across the defensive line (4-unit breakdown), pages 10-11. ICC(1)=0.02 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `lb_3u_attacking_line`: Line breaks into/across the attacking line (3-unit breakdown), pages 10-11. ICC(1)=0.52 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `lb_3u_midfield_line`: Line breaks into/across the midfield line (3-unit breakdown), pages 10-11. ICC(1)=0.35 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `lb_3u_defensive_line`: Line breaks into/across the defensive line (3-unit breakdown), pages 10-11. ICC(1)=0.13 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `lb_2u_midfield_line`: Line breaks into/across the midfield line (2-unit breakdown), pages 10-11. ICC(1)=0.37 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `lb_2u_defensive_line`: Line breaks into/across the defensive line (2-unit breakdown), pages 10-11. ICC(1)=0.19 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `lb_through`: Line breaks delivered through the line, pages 10-11. ICC(1)=0.40 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `lb_around`: Line breaks delivered around the line, pages 10-11. ICC(1)=0.46 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `lb_over`: Line breaks delivered over the line, pages 10-11. ICC(1)=0.57 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `lb_pass`: Line breaks delivered by pass, pages 10-11. ICC(1)=0.56 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `lb_cross`: Line breaks delivered by cross, pages 10-11. ICC(1)=0.19 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `lb_ball_progression`: Line breaks delivered by ball progression (carry), pages 10-11. ICC(1)=0.28 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `passes_attempted`: Player passes attempted, pages 42/44. ICC(1)=0.58 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `passes_completed`: Player passes completed, pages 42/44. ICC(1)=0.58 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `pass_completion_pct`: Player pass completion %, pages 42/44. ICC(1)=0.24 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `switches_of_play`: Pages 42/44. ICC(1)=0.19 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `crosses_attempted`: ALL crosses attempted by this player, any situation (open play, set piece) -- pages 42/44. Compare to cross_total_attempted (open-play only, by delivery type) below; crosses_attempted >= cross_total_attempted in general. ICC(1)=0.42 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `crosses_completed`: ALL crosses completed, any situation -- pages 42/44. ICC(1)=0.24 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `ball_progressions`: Pages 42/44. ICC(1)=0.47 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `take_ons`: Pages 42/44. ICC(1)=0.51 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `step_ins`: Pages 42/44. ICC(1)=0.20 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `attempts_at_goal`: Shot count from the Distributions table -- should equal this player's row count in attempts_at_goal.csv. ICC(1)=0.31 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `ip_goals`: Goals column from the Distributions table (pages 42/44) -- independent source from the page-2 goal event; kept alongside 'goals' as a cross-check (both exclude own goals). ICC(1)=0.11 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `total_offers`: Total "offer to receive" runs made by this player, pages 43/45. ICC(1)=0.46 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `offer_in_front`: Offers where the run was in front of the ball, pages 43/45. ICC(1)=0.54 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `offer_in_between`: Offers between defensive lines, pages 43/45. ICC(1)=0.52 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `offer_out_to_in`: Offers moving from outside to inside, pages 43/45. ICC(1)=0.24 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `offer_in_to_out`: Offers moving from inside to outside, pages 43/45. ICC(1)=0.31 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `offer_in_behind`: Offers in behind the defensive line, pages 43/45. ICC(1)=0.55 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `offer_no_movement`: Offers made without a preceding movement, pages 43/45. ICC(1)=0.34 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `offers_received`: Of this player's offers, how many were received (led to a pass), pages 43/45. ICC(1)=0.43 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `tackles_made`: Tackles attempted, pages 47-48. ICC(1)=0.34 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `tackles_won`: Tackles won, pages 47-48. ICC(1)=0.18 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `blocks`: Pages 47-48. ICC(1)=0.25 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `interceptions`: Pages 47-48. ICC(1)=0.21 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `pressing_direct`: Direct pressures applied, pages 47-48. ICC(1)=0.37 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `pressing_indirect`: Indirect pressures applied, pages 47-48. ICC(1)=0.49 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `duels_won_aerial`: Pages 47-48. ICC(1)=0.34 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `duels_won_physical`: Pages 47-48. ICC(1)=0.03 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `possession_contests_won`: Pages 47-48. ICC(1)=0.32 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `clearances`: Pages 47-48. ICC(1)=0.55 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `loose_ball_receptions`: Pages 47-48. ICC(1)=0.31 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `pushing_on`: Pages 47-48. ICC(1)=0.39 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `pushing_on_into_pressing`: Pages 47-48. ICC(1)=0.40 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `possession_regains`: Pages 47-48. Team-level possession_regained_total is this summed across the squad (approximately). ICC(1)=0.44 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `possession_interrupted`: Pages 47-48. ICC(1)=0.43 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `total_distance_m`: Player total distance covered (m), pages 50-51. Decoded from an obfuscated custom font (digit glyphs remapped to private-use-area codepoints) -- verified against team_matches.total_distance_km by summing the squad (matched to within ~15m of the team total across every file checked) and confirmed the codepoint map is a global constant (zero unknown glyphs across all 104 files). ICC(1)=0.47 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `zone1_distance_m`: Distance covered at 0-7 km/h, pages 50-51. ICC(1)=0.51 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `zone2_distance_m`: Distance covered at 7-15 km/h, pages 50-51. ICC(1)=0.55 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `zone3_distance_m`: Distance covered at 15-20 km/h, pages 50-51. ICC(1)=0.58 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `zone4_distance_m`: Distance covered at 20-25 km/h, pages 50-51. ICC(1)=0.53 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `zone5_distance_m`: Distance covered at 25+ km/h, pages 50-51. ICC(1)=0.50 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `high_speed_runs_zone3`: Count of high-speed runs in the zone-3 speed band, pages 50-51. ICC(1)=0.56 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `sprints_zone4_5`: Count of sprints in the zone-4/5 speed band, pages 50-51. ICC(1)=0.53 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `top_speed_kmh`: Top speed reached, pages 50-51. ICC(1)=0.63 (k=848 players, n=3097 player-match observations, minutes_played>0, >=2 appearances).
+- `cross_inswing`: Open-play inswinging crosses attempted, pages 18-19. ICC(1)=0.19 (k=845 players, n=3088 player-match observations, minutes_played>0, >=2 appearances).
+- `cross_outswing`: Open-play outswinging crosses attempted, pages 18-19. ICC(1)=0.29 (k=845 players, n=3088 player-match observations, minutes_played>0, >=2 appearances).
+- `cross_driven`: Open-play driven crosses attempted, pages 18-19. ICC(1)=0.03 (k=845 players, n=3088 player-match observations, minutes_played>0, >=2 appearances).
+- `cross_lofted`: Open-play lofted crosses attempted, pages 18-19. ICC(1)=0.06 (k=845 players, n=3088 player-match observations, minutes_played>0, >=2 appearances).
+- `cross_cutback`: Open-play cutback crosses attempted, pages 18-19. ICC(1)=0.07 (k=845 players, n=3088 player-match observations, minutes_played>0, >=2 appearances).
+- `cross_push`: Open-play push crosses attempted, pages 18-19. ICC(1)=0.08 (k=845 players, n=3088 player-match observations, minutes_played>0, >=2 appearances).
+- `cross_total_attempted`: OPEN-PLAY crosses attempted only (sum of the 6 delivery-type columns above), pages 18-19. Compare to crosses_attempted (all situations) above; this is always <= crosses_attempted. ICC(1)=0.32 (k=845 players, n=3088 player-match observations, minutes_played>0, >=2 appearances).
 - `gk_line_breaks`: Goalkeeper line breaks via distribution, pages 32-33. Starting GK only (~3.9% non-null). ICC(1)=0.15 (k=51 players, n=201 player-match observations, minutes_played>0, >=2 appearances).
 - `gk_kick_from_feet_total`: Total distributions kicked from feet, pages 32-33. Starting GK only. Complete/incomplete split and delivery-style breakdown (Play Onto/Into/Around/Through/Beyond, Other) are chart-graphic-only and were not extractable as text. ICC(1)=0.24 (k=51 players, n=201 player-match observations, minutes_played>0, >=2 appearances).
 - `gk_kick_from_hands_total`: Total distributions kicked from hands, pages 32-33. Starting GK only. ICC(1)=0.18 (k=51 players, n=201 player-match observations, minutes_played>0, >=2 appearances).
@@ -277,7 +279,20 @@ Grain: one row per shot.
 - `delivery_type`: How the ball arrived at the shooter, e.g. Pass, Cross, Corner, Freekick, Loose Ball, Ball Progression, Penalty, Tackle, Interception, Other. Free-text, not a closed vocabulary.
 - **Note**: Row count per (match_id, team) matches team_matches.shots exactly for all 208 team-match rows. Goals here (outcome contains "Goal") are attributed to the shooting player and therefore also EXCLUDE own goals, same caveat as player_matches.goals.
 
+## match_events.csv
+Grain: one row per event on the page-2 team sheet (2591 rows).
+
+- `match_id`, `team`, `player_number`: Same identifiers as player_matches_clean.csv.
+- `event`: goal, own_goal, yellow, red, sub_on or sub_off. A second yellow is two yellow rows with no red.
+- `minute`, `added_time`: As printed, so 90+3' is 90 and 3. Some cards are printed as 93' instead, and are kept that way.
+
+## player_roles.csv
+Grain: one row per player with a role (606 rows). Roles were assigned before the minutes were corrected, so it includes 9 players who are now under 120 minutes and not in the atlas.
+
+- `function_archetype`: The player's role, one of 17.
+- `audit_assignment_basis`: How the role was assigned.
+
 ## Cross-file caveats
-- **Own goals**: `team_matches.goals`/`team_score` include own goals (the official scoreline). `player_matches.goals`, `player_matches.ip_goals`, and goal-outcome rows in `attempts_at_goal.csv` do NOT -- an own goal has no attributable shooting player in this data. Confirmed: 21 of 208 team-match rows have `team.goals` exactly 1 above the player-level sum, consistent with one own goal each; zero rows run the other direction.
+- **Own goals**: `team_matches.goals`/`team_score` include own goals (the official scoreline). `player_matches.goals`, `player_matches.ip_goals`, and goal-outcome rows in `attempts_at_goal.csv` do NOT -- an own goal has no attributable shooting player in this data. Confirmed: 14 of 208 team-match rows have `team.goals` exactly 1 above the player-level sum, consistent with one own goal each; zero rows run the other direction.
 - **Set-play columns are never-standardize**: flagged above in team_matches_clean.csv. These are small integer counts (many near/at zero across a single match), so z-scoring or other standardization is not meaningful and is sensitive to outliers.
 - **Phase-of-play percentages never sum to 100%**: by design, not a bug -- see the per-column notes above.
