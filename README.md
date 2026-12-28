@@ -50,7 +50,7 @@ France were brave and creative: they kept the ball and ran at Spain, who had 46%
 
 ![How many of 10,000 simulated World Cups each of the 48 teams wins](figures/replays.png)
 
-It truly felt like anyone could beat anyone. So I played the whole tournament 10,000 times, with the real groups, bracket, extra time and penalties. 44 of the 48 teams win at least one. Uzbekistan win two. Iraq, Curaçao, Qatar and Tunisia win none ( 💔 I know. crazy 😕 )
+It really felt like anyone could beat anyone. So I played the whole tournament 10,000 times, with the real groups, bracket, extra time and penalties. 44 of the 48 teams win at least one. Uzbekistan win two. Iraq, Curaçao, Qatar and Tunisia win none ( 💔 I know. crazy 😕 )
 
 ## How I did it
 
