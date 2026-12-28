@@ -1,0 +1,5 @@
+numpy~=2.0
+pandas~=3.0
+matplotlib~=3.10
+pymupdf~=2.0
+pytest
