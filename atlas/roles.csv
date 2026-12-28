@@ -1,0 +1,598 @@
+team,player_number,player_name,role,second_role,chosen_by
+Algeria,2,Aissa MANDI,Libero,Regista,algorithm
+Algeria,7,Riyad MAHREZ,Winger,Winger,hand
+Algeria,8,Houssem AOUAR,Mezzala,Winger,hand
+Algeria,9,Amine GOUIRI,Pressing Forward,Pressing Forward,hand
+Algeria,10,Fares CHAIBI,Mezzala,Carrilero,algorithm
+Algeria,14,Hicham BOUDAOUI,Carrilero,Mezzala,hand
+Algeria,15,Rayan AIT-NOURI,Wing-Back,Full-Back,algorithm
+Algeria,17,Rafik BELGHALI,Wing-Back,Full-Back,algorithm
+Algeria,19,Nabil BENTALEB,Regista,Libero,algorithm
+Algeria,21,Ramy BENSEBAINI,Libero,Regista,algorithm
+Algeria,22,Ibrahim MAZA,Mezzala,Box-to-Box Midfielder,hand
+Argentina,3,Nicolas TAGLIAFICO,Full-Back,Full-Back,hand
+Argentina,4,Gonzalo MONTIEL,Full-Back,Carrilero,hand
+Argentina,5,Leandro PAREDES,Regista,Libero,algorithm
+Argentina,6,Lisandro MARTINEZ,Libero,Regista,algorithm
+Argentina,7,Rodrigo DE PAUL,Carrilero,Carrilero,hand
+Argentina,9,Julian ALVAREZ,Pressing Forward,Winger,hand
+Argentina,10,Lionel MESSI,Inside Forward,Trequartista,algorithm
+Argentina,13,Cristian ROMERO,Libero,Stopper,algorithm
+Argentina,15,Nico GONZALEZ,Ball-Winning Midfielder,Box-to-Box Midfielder,algorithm
+Argentina,16,Thiago ALMADA,Winger,Winger,hand
+Argentina,17,Giuliano SIMEONE,Winger,Carrilero,hand
+Argentina,19,Nicolas OTAMENDI,Libero,Libero,hand
+Argentina,20,Alexis MAC ALLISTER,Pivote,Regista,algorithm
+Argentina,22,Lautaro MARTINEZ,Pressing Forward,Pressing Forward,hand
+Argentina,24,Enzo FERNANDEZ,Regista,Regista,hand
+Argentina,25,Facundo MEDINA,Full-Back,Carrilero,hand
+Argentina,26,Nahuel MOLINA,Full-Back,Carrilero,hand
+Australia,3,Alessandro CIRCATI,Full-Back,Libero,algorithm
+Australia,4,Jacob ITALIANO,Wing-Back,Full-Back,similar players
+Australia,5,Jordan BOS,Wing-Back,Ball-Winning Midfielder,hand
+Australia,8,Connor METCALFE,Box-to-Box Midfielder,Box-to-Box Midfielder,hand
+Australia,9,Mohamed TOURE,Pressing Forward,Poacher,similar players
+Australia,13,Aiden ONEILL,Pivote,Pivote,hand
+Australia,16,Aziz BEHICH,Wing-Back,Full-Back,algorithm
+Australia,17,Nestory IRANKUNDA,Poacher,Poacher,hand
+Australia,19,Harry SOUTTAR,Stopper,Libero,hand
+Australia,20,Cristian VOLPATO,Winger,False Nine,hand
+Australia,21,Cameron BURGESS,Stopper,Full-Back,similar players
+Australia,22,Jackson IRVINE,Carrilero,Pivote,algorithm
+Australia,24,Paul OKON-ENGSTLER,Pivote,Ball-Winning Midfielder,algorithm
+Australia,25,Lucas HERRINGTON,Full-Back,Stopper,algorithm
+Austria,3,Kevin DANSO,Libero,Stopper,algorithm
+Austria,4,Xaver SCHLAGER,Pivote,Regista,algorithm
+Austria,5,Stefan POSCH,Full-Back,Full-Back,hand
+Austria,6,Nicolas SEIWALD,Pivote,Regista,algorithm
+Austria,7,Marko ARNAUTOVIC,Poacher,Target Man,algorithm
+Austria,8,David ALABA,Libero,Regista,algorithm
+Austria,9,Marcel SABITZER,Box-to-Box Midfielder,Ball-Winning Midfielder,hand
+Austria,11,Michael GREGORITSCH,Target Man,Pressing Forward,algorithm
+Austria,15,Philipp LIENHART,Libero,Regista,algorithm
+Austria,16,Phillip MWENE,Wing-Back,Full-Back,similar players
+Austria,18,Romano SCHMID,Box-to-Box Midfielder,Carrilero,algorithm
+Austria,20,Konrad LAIMER,Box-to-Box Midfielder,Carrilero,hand
+Austria,24,Paul WANNER,Box-to-Box Midfielder,Box-to-Box Midfielder,hand
+Belgium,3,Arthur THEATE,Libero,Stopper,algorithm
+Belgium,4,Brandon MECHELE,Libero,Full-Back,algorithm
+Belgium,5,Maxim DE CUYPER,Wing-Back,Wing-Back,hand
+Belgium,7,Kevin DE BRUYNE,Trequartista,Mezzala,hand
+Belgium,8,Youri TIELEMANS,Box-to-Box Midfielder,False Nine,hand
+Belgium,9,Romelu LUKAKU,Target Man,Target Man,hand
+Belgium,10,Leandro TROSSARD,False Nine,Winger,algorithm
+Belgium,11,Jeremy DOKU,Winger,False Nine,hand
+Belgium,14,Dodi LUKEBAKIO,Winger,False Nine,similar players
+Belgium,15,Thomas MEUNIER,Wing-Back,Full-Back,algorithm
+Belgium,17,Charles DE KETELAERE,Pressing Forward,Target Man,hand
+Belgium,20,Hans VANAKEN,Pivote,Carrilero,algorithm
+Belgium,21,Timothy CASTAGNE,Full-Back,Carrilero,algorithm
+Belgium,23,Nicolas RASKIN,Regista,Pivote,algorithm
+Belgium,25,Nathan NGOY,Libero,Stopper,algorithm
+Bosnia and Herzegovina,4,Tarik MUHAREMOVIC,Stopper,Libero,algorithm
+Bosnia and Herzegovina,5,Sead KOLASINAC,Full-Back,Wing-Back,algorithm
+Bosnia and Herzegovina,6,Benjamin TAHIROVIC,Pivote,Pivote,hand
+Bosnia and Herzegovina,7,Amar DEDIC,Wing-Back,Ball-Winning Midfielder,hand
+Bosnia and Herzegovina,10,Ermedin DEMIROVIC,Pressing Forward,Pressing Forward,hand
+Bosnia and Herzegovina,11,Edin DZEKO,Target Man,Target Man,hand
+Bosnia and Herzegovina,13,Ivan BASIC,Trequartista,Regista,algorithm
+Bosnia and Herzegovina,14,Ivan SUNJIC,Pivote,Carrilero,algorithm
+Bosnia and Herzegovina,15,Amar MEMIC,Ball-Winning Midfielder,Box-to-Box Midfielder,algorithm
+Bosnia and Herzegovina,18,Nikola KATIC,Stopper,Pivote,algorithm
+Bosnia and Herzegovina,19,Kerim ALAJBEGOVIC,Winger,False Nine,algorithm
+Bosnia and Herzegovina,20,Esmir BAJRAKTAREVIC,Winger,Carrilero,algorithm
+Bosnia and Herzegovina,21,Stjepan RADELJIC,Libero,Regista,hand
+Brazil,3,GABRIEL MAGALHAES,Libero,Regista,hand
+Brazil,4,MARQUINHOS,Libero,Regista,hand
+Brazil,5,CASEMIRO,Pivote,Regista,algorithm
+Brazil,7,VINICIUS JUNIOR,Inside Forward,False Nine,algorithm
+Brazil,8,BRUNO GUIMARAES,Carrilero,Mezzala,algorithm
+Brazil,9,MATHEUS CUNHA,Pressing Forward,Mezzala,hand
+Brazil,11,RAPHINHA,Winger,Inside Forward,similar players
+Brazil,13,DANILO,Full-Back,Carrilero,algorithm
+Brazil,16,DOUGLAS SANTOS,Full-Back,Carrilero,algorithm
+Brazil,20,LUCAS PAQUETA,Mezzala,Regista,algorithm
+Brazil,22,GABRIEL MARTINELLI,Winger,False Nine,similar players
+Brazil,26,RAYAN,Winger,Pressing Forward,algorithm
+Cabo Verde,3,DINEY BORGES,Stopper,Full-Back,hand
+Cabo Verde,4,PICO LOPES,Stopper,Libero,hand
+Cabo Verde,6,KEVIN PINA,Pivote,Libero,algorithm
+Cabo Verde,7,JOVANE CABRAL,Winger,Box-to-Box Midfielder,hand
+Cabo Verde,10,JAMIRO MONTEIRO,Box-to-Box Midfielder,Box-to-Box Midfielder,hand
+Cabo Verde,13,SIDNY LOPES CABRAL,Wing-Back,Full-Back,algorithm
+Cabo Verde,14,DEROY DUARTE,Pivote,Ball-Winning Midfielder,algorithm
+Cabo Verde,15,LAROS DUARTE,Box-to-Box Midfielder,False Nine,hand
+Cabo Verde,17,WILLY SEMEDO,Winger,Ball-Winning Midfielder,hand
+Cabo Verde,19,DAILON LIVRAMENTO,Pressing Forward,Pressing Forward,hand
+Cabo Verde,20,RYAN MENDES,Winger,Carrilero,hand
+Cabo Verde,21,NUNO DA COSTA,Ball-Winning Midfielder,Trequartista,similar players
+Cabo Verde,22,STEVEN MOREIRA,Wing-Back,Full-Back,algorithm
+Canada,2,Alistair JOHNSTON,Wing-Back,Full-Back,algorithm
+Canada,4,Luc DE FOUGEROLLES,Stopper,Pivote,hand
+Canada,7,Stephen EUSTAQUIO,Mezzala,Mezzala,hand
+Canada,8,Ismael KONE,Regista,Libero,similar players
+Canada,9,Cyle LARIN,Poacher,Target Man,algorithm
+Canada,10,Jonathan DAVID,Pressing Forward,Carrilero,algorithm
+Canada,11,Liam MILLAR,Box-to-Box Midfielder,Ball-Winning Midfielder,hand
+Canada,12,Tani OLUWASEYI,Pressing Forward,Carrilero,algorithm
+Canada,13,Derek CORNELIUS,Stopper,Pivote,hand
+Canada,15,Moise BOMBITO,Stopper,Libero,hand
+Canada,17,Tajon BUCHANAN,Winger,False Nine,hand
+Canada,20,Ali AHMED,Winger,Carrilero,algorithm
+Canada,22,Richie LARYEA,Wing-Back,Full-Back,algorithm
+Canada,23,Niko SIGUR,Wing-Back,Full-Back,similar players
+Canada,25,Nathan SALIBA,Box-to-Box Midfielder,Box-to-Box Midfielder,hand
+Colombia,2,Daniel MUNOZ,Wing-Back,Wing-Back,hand
+Colombia,3,Jhon LUCUMI,Stopper,Libero,hand
+Colombia,6,Richard RIOS,Carrilero,Box-to-Box Midfielder,hand
+Colombia,7,Luis DIAZ,Inside Forward,Mezzala,hand
+Colombia,10,James RODRIGUEZ,Trequartista,Trequartista,hand
+Colombia,11,Jhon ARIAS,Inside Forward,Trequartista,hand
+Colombia,14,Gustavo PUERTA,Wing-Back,Full-Back,algorithm
+Colombia,16,Jefferson LERMA,Pivote,Pivote,hand
+Colombia,17,Johan MOJICA,Full-Back,Carrilero,algorithm
+Colombia,23,Davinson SANCHEZ,Libero,Regista,algorithm
+Colombia,25,Luis SUAREZ,Target Man,Poacher,algorithm
+Congo DR,2,Aaron WAN-BISSAKA,Wing-Back,Full-Back,algorithm
+Congo DR,3,Steve KAPUADI,Stopper,Full-Back,algorithm
+Congo DR,4,Axel TUANZEBE,Stopper,Pivote,hand
+Congo DR,6,Ngalayel MUKAU,Ball-Winning Midfielder,Carrilero,algorithm
+Congo DR,7,Nathanael MBUKU,Box-to-Box Midfielder,Mezzala,similar players
+Congo DR,8,Samuel MOUTOUSSAMY,Pivote,Carrilero,algorithm
+Congo DR,9,Brian CIPENGA,Winger,Pressing Forward,similar players
+Congo DR,14,Noah SADIKI,Carrilero,Wing-Back,algorithm
+Congo DR,17,Cedric BAKAMBU,Pressing Forward,Target Man,algorithm
+Congo DR,20,Yoane WISSA,Poacher,Target Man,hand
+Congo DR,22,Chancel MBEMBA,Stopper,Libero,hand
+Congo DR,25,Edo KAYEMBE,Ball-Winning Midfielder,Winger,hand
+Congo DR,26,Arthur MASUAKU,Full-Back,Wing-Back,algorithm
+Croatia,2,Josip STANISIC,Full-Back,Full-Back,hand
+Croatia,3,Marin PONGRACIC,Libero,Stopper,algorithm
+Croatia,4,Josko GVARDIOL,Full-Back,Libero,similar players
+Croatia,6,Josip SUTALO,Libero,Stopper,algorithm
+Croatia,8,Mateo KOVACIC,Libero,Regista,algorithm
+Croatia,10,Luka MODRIC,Regista,Libero,algorithm
+Croatia,11,Ante BUDIMIR,Pressing Forward,,similar players
+Croatia,13,Nikola VLASIC,Ball-Winning Midfielder,Box-to-Box Midfielder,algorithm
+Croatia,14,Ivan PERISIC,Winger,False Nine,hand
+Croatia,15,Mario PASALIC,Box-to-Box Midfielder,Pivote,hand
+Croatia,16,Martin BATURINA,Trequartista,Box-to-Box Midfielder,hand
+Croatia,17,Petar SUCIC,Mezzala,Box-to-Box Midfielder,hand
+Curaçao,3,Jurien GAARI,Stopper,,similar players
+Curaçao,5,Sherel FLORANUS,Full-Back,Full-Back,hand
+Curaçao,7,Juninho BACUNA,Ball-Winning Midfielder,Box-to-Box Midfielder,algorithm
+Curaçao,8,Livano COMENENCIA,Ball-Winning Midfielder,Box-to-Box Midfielder,algorithm
+Curaçao,9,Juergen LOCADIA,Target Man,Pressing Forward,algorithm
+Curaçao,10,Leandro BACUNA,Trequartista,Pivote,algorithm
+Curaçao,18,Armando OBISPO,Stopper,Pivote,algorithm
+Curaçao,20,Joshua BRENET,Wing-Back,Full-Back,algorithm
+Curaçao,21,Tahith CHONG,Box-to-Box Midfielder,Ball-Winning Midfielder,hand
+Curaçao,24,Deveron FONVILLE,Full-Back,Wing-Back,hand
+Czechia,3,Tomas HOLES,Full-Back,Stopper,similar players
+Czechia,4,Robin HRANAC,Stopper,Pivote,hand
+Czechia,5,Vladimir COUFAL,Wing-Back,Full-Back,algorithm
+Czechia,7,Ladislav KREJCI,Full-Back,Libero,algorithm
+Czechia,9,Adam HLOZEK,Pressing Forward,,similar players
+Czechia,10,Patrik SCHICK,Pressing Forward,Target Man,algorithm
+Czechia,12,Lukas CERV,Ball-Winning Midfielder,Pivote,similar players
+Czechia,15,Pavel SULC,Winger,Carrilero,hand
+Czechia,17,Lukas PROVOD,Ball-Winning Midfielder,Trequartista,similar players
+Czechia,18,Michal SADILEK,Carrilero,Pivote,algorithm
+Czechia,20,Jaroslav ZELENY,Wing-Back,Full-Back,similar players
+Czechia,22,Tomas SOUCEK,Pivote,Box-to-Box Midfielder,similar players
+Czechia,24,Alexandr SOJKA,Box-to-Box Midfielder,Carrilero,similar players
+Côte d'Ivoire,3,Ghislain KONAN,Full-Back,Full-Back,hand
+Côte d'Ivoire,5,Wilfried SINGO,Wing-Back,Libero,similar players
+Côte d'Ivoire,7,Odilon KOSSOUNOU,Stopper,Libero,algorithm
+Côte d'Ivoire,8,Franck KESSIE,Box-to-Box Midfielder,Carrilero,hand
+Côte d'Ivoire,9,Ange-Yoan BONNY,Pressing Forward,Target Man,hand
+Côte d'Ivoire,11,Yan DIOMANDE,Winger,False Nine,hand
+Côte d'Ivoire,15,Amad DIALLO,Inside Forward,Inside Forward,hand
+Côte d'Ivoire,17,Guela DOUE,Full-Back,Wing-Back,algorithm
+Côte d'Ivoire,18,Ibrahim SANGARE,Pivote,Regista,hand
+Côte d'Ivoire,19,Nicolas PEPE,Winger,Winger,hand
+Côte d'Ivoire,20,Emmanuel AGBADOU,Stopper,Libero,algorithm
+Côte d'Ivoire,26,Christ Inao OULAI,Mezzala,Mezzala,hand
+Ecuador,3,Piero HINCAPIE,Wing-Back,Full-Back,algorithm
+Ecuador,4,Joel ORDONEZ,Stopper,Pivote,algorithm
+Ecuador,6,Willian PACHO,Stopper,Libero,hand
+Ecuador,9,John YEBOAH,Winger,False Nine,algorithm
+Ecuador,13,Enner VALENCIA,Poacher,Target Man,hand
+Ecuador,15,Pedro VITE,Mezzala,Mezzala,hand
+Ecuador,19,Gonzalo PLATA,False Nine,Mezzala,algorithm
+Ecuador,20,Nilson ANGULO,Winger,False Nine,algorithm
+Ecuador,21,Alan FRANCO,Pivote,Pivote,hand
+Ecuador,23,Moises CAICEDO,Regista,Libero,algorithm
+Egypt,2,YASSER IBRAHIM,Stopper,Pivote,algorithm
+Egypt,3,MOHAMED HANY,Full-Back,Wing-Back,algorithm
+Egypt,5,RAMY RABIA,Stopper,Libero,hand
+Egypt,7,TREZEGUET,False Nine,Winger,algorithm
+Egypt,8,EMAM ASHOUR,Mezzala,Mezzala,hand
+Egypt,10,MOHAMED SALAH,False Nine,Trequartista,algorithm
+Egypt,11,MOSTAFA ZICO,Box-to-Box Midfielder,Ball-Winning Midfielder,hand
+Egypt,12,HAISSEM HASSAN,Winger,Trequartista,similar players
+Egypt,13,AHMED FATOUH,Full-Back,Wing-Back,algorithm
+Egypt,14,HAMDY FATHY,Pivote,Regista,algorithm
+Egypt,15,KARIM HAFEZ,Full-Back,Wing-Back,algorithm
+Egypt,17,MOHANAD LASHIN,Pivote,Regista,algorithm
+Egypt,19,MARAWAN ATTIA,Regista,Pivote,algorithm
+Egypt,22,OMAR MARMOUSH,Inside Forward,Inside Forward,hand
+England,2,Ezri KONSA,Libero,Regista,algorithm
+England,3,Nico OREILLY,Wing-Back,Full-Back,algorithm
+England,4,Declan RICE,Regista,Libero,algorithm
+England,5,John STONES,Libero,Libero,hand
+England,6,Marc GUEHI,Libero,Regista,algorithm
+England,7,Bukayo SAKA,Winger,Winger,hand
+England,8,Elliot ANDERSON,Regista,Pivote,algorithm
+England,9,Harry KANE,Target Man,Pressing Forward,hand
+England,10,Jude BELLINGHAM,Box-to-Box Midfielder,Mezzala,hand
+England,11,Marcus RASHFORD,Inside Forward,Winger,hand
+England,17,Morgan ROGERS,Trequartista,Wing-Back,hand
+England,18,Anthony GORDON,Winger,False Nine,hand
+England,20,Noni MADUEKE,Winger,Winger,hand
+England,21,Eberechi EZE,Trequartista,Trequartista,hand
+England,24,Reece JAMES,Full-Back,Carrilero,algorithm
+England,25,Djed SPENCE,Wing-Back,Full-Back,hand
+England,26,Jarell QUANSAH,Stopper,Stopper,hand
+France,3,Lucas DIGNE,Full-Back,Carrilero,algorithm
+France,4,Dayot UPAMECANO,Libero,Regista,hand
+France,5,Jules KOUNDE,Full-Back,Wing-Back,hand
+France,6,Manu KONE,Libero,Trequartista,algorithm
+France,7,Ousmane DEMBELE,False Nine,Winger,algorithm
+France,8,Aurelien TCHOUAMENI,Pivote,Regista,hand
+France,10,Kylian MBAPPE,Inside Forward,Trequartista,algorithm
+France,11,Michael OLISE,Trequartista,Winger,hand
+France,12,Bradley BARCOLA,Winger,Inside Forward,hand
+France,14,Adrien RABIOT,Regista,Libero,algorithm
+France,17,William SALIBA,Stopper,Libero,algorithm
+France,19,Theo HERNANDEZ,Full-Back,Wing-Back,algorithm
+France,20,Desire DOUE,Winger,Winger,hand
+France,24,Rayan CHERKI,Trequartista,Trequartista,hand
+France,26,Maxence LACROIX,Stopper,Pivote,algorithm
+Germany,2,Antonio RUEDIGER,Libero,Regista,hand
+Germany,4,Jonathan TAH,Libero,Regista,algorithm
+Germany,5,Aleksandar PAVLOVIC,Regista,Carrilero,hand
+Germany,6,Joshua KIMMICH,Full-Back,Carrilero,algorithm
+Germany,7,Kai HAVERTZ,False Nine,Pressing Forward,hand
+Germany,10,Jamal MUSIALA,Box-to-Box Midfielder,Mezzala,algorithm
+Germany,15,Nico SCHLOTTERBECK,Libero,Full-Back,hand
+Germany,17,Florian WIRTZ,Mezzala,Trequartista,algorithm
+Germany,18,Nathaniel BROWN,Wing-Back,Full-Back,algorithm
+Germany,19,Leroy SANE,Mezzala,Box-to-Box Midfielder,algorithm
+Germany,23,Felix NMECHA,Mezzala,Mezzala,hand
+Germany,26,Deniz UNDAV,Pressing Forward,Poacher,hand
+Ghana,3,Caleb YIRENKYI,Ball-Winning Midfielder,Pressing Forward,algorithm
+Ghana,4,Jonas ADJETEY,Stopper,Pivote,algorithm
+Ghana,5,Thomas PARTEY,Libero,Pivote,algorithm
+Ghana,7,Abdul FATAWU,Winger,Pressing Forward,similar players
+Ghana,8,Kwasi SIBO,Ball-Winning Midfielder,Ball-Winning Midfielder,hand
+Ghana,9,Jordan AYEW,Pressing Forward,Target Man,algorithm
+Ghana,11,Antoine SEMENYO,Ball-Winning Midfielder,Box-to-Box Midfielder,algorithm
+Ghana,14,Gideon MENSAH,Full-Back,Wing-Back,algorithm
+Ghana,15,Elisha OWUSU,Ball-Winning Midfielder,Pivote,similar players
+Ghana,18,Jerome OPOKU,Stopper,Libero,algorithm
+Ghana,19,Inaki WILLIAMS,Winger,Poacher,hand
+Ghana,22,Kamaldeen SULEMANA,Winger,False Nine,similar players
+Ghana,23,Derrick LUCKASSEN,Libero,Stopper,algorithm
+Ghana,26,Marvin SENAYA,Wing-Back,Ball-Winning Midfielder,algorithm
+Haiti,2,Carlens ARCUS,Full-Back,Wing-Back,hand
+Haiti,4,Ricardo ADE,Stopper,Libero,algorithm
+Haiti,5,Hannes DELCROIX,Stopper,Libero,hand
+Haiti,8,Martin EXPERIENCE,Wing-Back,Full-Back,algorithm
+Haiti,10,Jean-Ricner BELLEGARDE,Mezzala,Trequartista,hand
+Haiti,15,Ruben PROVIDENCE,Winger,Pressing Forward,hand
+Haiti,17,Danley JEAN JACQUES,Pivote,Ball-Winning Midfielder,algorithm
+Haiti,18,Wilson ISIDOR,Pressing Forward,Target Man,hand
+Haiti,20,Frantzdy PIERROT,Target Man,Target Man,hand
+Haiti,21,Josue CASIMIR,Winger,Pressing Forward,hand
+Haiti,22,Jean-Kevin DUVERNE,Wing-Back,Full-Back,similar players
+IR Iran,4,Shoja KHALILZADEH,Stopper,Pivote,algorithm
+IR Iran,5,Milad MOHAMMADI,Wing-Back,Full-Back,algorithm
+IR Iran,6,Saeid EZATOLAHI,Pivote,Ball-Winning Midfielder,algorithm
+IR Iran,8,Mohammad MOHEBBI,Ball-Winning Midfielder,Box-to-Box Midfielder,algorithm
+IR Iran,9,Mehdi TAREMI,Pressing Forward,Winger,algorithm
+IR Iran,13,Hossein KANANI,Stopper,Full-Back,similar players
+IR Iran,14,Saman GHODDOS,Ball-Winning Midfielder,Box-to-Box Midfielder,algorithm
+IR Iran,19,Ali NEMATI,Stopper,Ball-Winning Midfielder,hand
+IR Iran,23,Ramin REZAEIAN,Wing-Back,Full-Back,algorithm
+Iraq,3,HUSSEIN ALI,Wing-Back,Full-Back,similar players
+Iraq,4,ZAID TAHSEEN,Stopper,,similar players
+Iraq,5,AKAM HASHIM,Libero,Libero,hand
+Iraq,8,IBRAHIM BAYESH,Ball-Winning Midfielder,Box-to-Box Midfielder,algorithm
+Iraq,9,ALI ALHAMADI,Pressing Forward,Box-to-Box Midfielder,algorithm
+Iraq,11,AHMED QASEM,Winger,Pressing Forward,similar players
+Iraq,14,ZIDANE IQBAL,Mezzala,Trequartista,algorithm
+Iraq,16,AMIR ALAMMARI,Pivote,Regista,algorithm
+Iraq,17,ALI JASIM,Winger,Carrilero,similar players
+Iraq,23,MERCHAS DOSKI,Wing-Back,Full-Back,algorithm
+Japan,2,Yukinari SUGAWARA,Wing-Back,,similar players
+Japan,3,Shogo TANIGUCHI,Stopper,Libero,hand
+Japan,4,Kou ITAKURA,Stopper,Libero,similar players
+Japan,7,Ao TANAKA,Mezzala,Regista,algorithm
+Japan,10,Ritsu DOAN,Winger,Carrilero,hand
+Japan,11,Daizen MAEDA,Ball-Winning Midfielder,Box-to-Box Midfielder,algorithm
+Japan,13,Keito NAKAMURA,Box-to-Box Midfielder,Box-to-Box Midfielder,hand
+Japan,14,Junya ITO,Inside Forward,Inside Forward,hand
+Japan,15,Daichi KAMADA,Regista,Regista,hand
+Japan,18,Ayase UEDA,Target Man,Poacher,algorithm
+Japan,21,Hiroki ITO,Full-Back,Carrilero,algorithm
+Japan,22,Takehiro TOMIYASU,Full-Back,Libero,algorithm
+Japan,24,Kaishu SANO,Carrilero,Box-to-Box Midfielder,algorithm
+Jordan,3,ABDALLAH NASIB,Full-Back,Stopper,algorithm
+Jordan,4,HUSAM ABUDAHAB,Stopper,Carrilero,hand
+Jordan,5,YAZAN ALARAB,Stopper,Ball-Winning Midfielder,algorithm
+Jordan,8,NOOR ALRAWABDEH,Pivote,Pivote,hand
+Jordan,9,ALI OLWAN,Pressing Forward,Box-to-Box Midfielder,algorithm
+Jordan,10,MOUSA ALTAMARI,Pressing Forward,Pressing Forward,hand
+Jordan,11,ODEH FAKHOURY,Winger,Pressing Forward,hand
+Jordan,13,MAHMOUD ALMARDI,Winger,Inside Forward,similar players
+Jordan,20,MOHANNAD ABUTAHA,Ball-Winning Midfielder,Winger,algorithm
+Jordan,21,NIZAR ALRASHDAN,Ball-Winning Midfielder,Box-to-Box Midfielder,algorithm
+Jordan,23,EHSAN HADDAD,Wing-Back,Ball-Winning Midfielder,algorithm
+Korea Republic,2,LEE Hanbeom,Full-Back,Carrilero,algorithm
+Korea Republic,3,LEE Gihyuk,Regista,Pivote,algorithm
+Korea Republic,4,KIM Minjae,Libero,Stopper,algorithm
+Korea Republic,6,HWANG Inbeom,Regista,Mezzala,hand
+Korea Republic,7,SON Heungmin,Inside Forward,Poacher,hand
+Korea Republic,8,PAIK Seungho,Regista,Mezzala,algorithm
+Korea Republic,18,OH Hyeongyu,Target Man,Poacher,similar players
+Korea Republic,19,LEE Kangin,Mezzala,Trequartista,algorithm
+Korea Republic,22,SEOL Youngwoo,Wing-Back,Full-Back,hand
+Mexico,2,Jorge SANCHEZ,Wing-Back,Full-Back,algorithm
+Mexico,3,Cesar MONTES,Stopper,Libero,hand
+Mexico,4,Edson ALVAREZ,Full-Back,Regista,algorithm
+Mexico,5,Johan VASQUEZ,Stopper,Stopper,hand
+Mexico,6,Erik LIRA,Pivote,Pivote,hand
+Mexico,7,Luis ROMO,Carrilero,Box-to-Box Midfielder,algorithm
+Mexico,9,Raul JIMENEZ,Target Man,Target Man,hand
+Mexico,15,Israel REYES,Full-Back,Carrilero,algorithm
+Mexico,16,Julian QUINONES,Winger,Carrilero,hand
+Mexico,19,Gilberto MORA,Trequartista,Wing-Back,hand
+Mexico,23,Jesus GALLARDO,Wing-Back,Full-Back,algorithm
+Mexico,25,Roberto ALVARADO,Winger,False Nine,algorithm
+Mexico,26,Brian GUTIERREZ,Box-to-Box Midfielder,Carrilero,algorithm
+Morocco,2,Achraf HAKIMI,Wing-Back,Full-Back,hand
+Morocco,3,Noussair MAZRAOUI,Full-Back,Stopper,hand
+Morocco,4,Sofyan AMRABAT,Pivote,Regista,hand
+Morocco,6,Ayyoub BOUADDI,Pivote,Regista,algorithm
+Morocco,7,Chemsdine TALBI,Trequartista,Box-to-Box Midfielder,hand
+Morocco,8,Azzedine OUNAHI,Mezzala,Trequartista,hand
+Morocco,9,Soufiane RAHIMI,Inside Forward,Winger,hand
+Morocco,10,Brahim DIAZ,Trequartista,False Nine,hand
+Morocco,11,Ismael SAIBARI,False Nine,Wing-Back,hand
+Morocco,14,Issa DIOP,Libero,Stopper,algorithm
+Morocco,18,Chadi RIAD,Stopper,Full-Back,hand
+Morocco,23,Bilal EL KHANNOUSS,Trequartista,Mezzala,algorithm
+Morocco,24,Neil EL AYNAOUI,Pivote,False Nine,hand
+Morocco,25,Redouane HALHAL,Libero,Stopper,algorithm
+Morocco,26,Anass SALAH EDDINE,Full-Back,Libero,algorithm
+Netherlands,4,Virgil VAN DIJK,Libero,Regista,algorithm
+Netherlands,5,Nathan AKE,Full-Back,Full-Back,hand
+Netherlands,6,Jan Paul VAN HECKE,Libero,Regista,algorithm
+Netherlands,8,Ryan GRAVENBERCH,Mezzala,Mezzala,hand
+Netherlands,11,Cody GAKPO,Winger,Inside Forward,algorithm
+Netherlands,14,Tijjani REIJNDERS,Carrilero,Box-to-Box Midfielder,algorithm
+Netherlands,15,Micky VAN DE VEN,Full-Back,Full-Back,hand
+Netherlands,18,Donyell MALEN,Inside Forward,Winger,hand
+Netherlands,19,Brian BROBBEY,Poacher,Target Man,algorithm
+Netherlands,21,Frenkie DE JONG,Regista,Libero,algorithm
+Netherlands,22,Denzel DUMFRIES,Wing-Back,Full-Back,algorithm
+Netherlands,24,Crysencio SUMMERVILLE,Winger,Inside Forward,algorithm
+New Zealand,2,Tim PAYNE,Full-Back,Wing-Back,algorithm
+New Zealand,5,Michael BOXALL,Stopper,Libero,algorithm
+New Zealand,6,Joe BELL,Pivote,Carrilero,algorithm
+New Zealand,8,Marko STAMENIC,Pivote,Pivote,hand
+New Zealand,9,Chris WOOD,Target Man,Pressing Forward,algorithm
+New Zealand,10,Sarpreet SINGH,Carrilero,Carrilero,hand
+New Zealand,11,Elijah JUST,Winger,Mezzala,hand
+New Zealand,13,Liberato CACACE,Wing-Back,Full-Back,algorithm
+New Zealand,16,Finn SURMAN,Stopper,Full-Back,hand
+New Zealand,20,Callum McCOWATT,Pressing Forward,Box-to-Box Midfielder,hand
+Norway,3,Kristoffer AJER,Libero,Libero,hand
+Norway,4,Leo OSTIGARD,Libero,Stopper,similar players
+Norway,5,David MOLLER WOLFE,Wing-Back,Full-Back,algorithm
+Norway,6,Patrick BERG,Pivote,Pivote,hand
+Norway,7,Alexander SORLOTH,Winger,Carrilero,algorithm
+Norway,8,Sander BERGE,Regista,Pivote,algorithm
+Norway,9,Erling HAALAND,Poacher,Target Man,hand
+Norway,10,Martin ODEGAARD,Mezzala,Carrilero,algorithm
+Norway,14,Fredrik AURSNES,Pivote,Pivote,hand
+Norway,16,Marcus HOLMGREN PEDERSEN,Wing-Back,Full-Back,algorithm
+Norway,17,Torbjorn HEGGEM,Full-Back,Full-Back,hand
+Norway,20,Antonio NUSA,Winger,Inside Forward,algorithm
+Norway,21,Andreas SCHJELDERUP,Box-to-Box Midfielder,Ball-Winning Midfielder,hand
+Norway,22,Oscar BOBB,Mezzala,Mezzala,hand
+Norway,26,Julian RYERSON,Full-Back,False Nine,hand
+Panama,2,Cesar BLACKMAN,Wing-Back,Full-Back,algorithm
+Panama,3,Jose CORDOBA,Stopper,Stopper,hand
+Panama,6,Cristian MARTINEZ,Ball-Winning Midfielder,Box-to-Box Midfielder,algorithm
+Panama,7,Jose Luis RODRIGUEZ,Ball-Winning Midfielder,Box-to-Box Midfielder,algorithm
+Panama,11,Edgar Yoel BARCENAS,Winger,Winger,hand
+Panama,13,Jiovany RAMOS,Full-Back,Libero,hand
+Panama,14,Carlos HARVEY,Wing-Back,Full-Back,algorithm
+Panama,16,Andres ANDRADE,Full-Back,Carrilero,algorithm
+Panama,17,Jose FAJARDO,Pressing Forward,,similar players
+Panama,23,Amir MURILLO,Wing-Back,Full-Back,algorithm
+Paraguay,2,Gustavo VELAZQUEZ,Stopper,Full-Back,algorithm
+Paraguay,3,Omar ALDERETE,Stopper,Pivote,algorithm
+Paraguay,4,Juan Jose CACERES,Full-Back,Ball-Winning Midfielder,hand
+Paraguay,6,Junior ALONSO,Full-Back,Ball-Winning Midfielder,hand
+Paraguay,8,Diego GOMEZ,Ball-Winning Midfielder,Pivote,algorithm
+Paraguay,10,Miguel ALMIRON,Ball-Winning Midfielder,Box-to-Box Midfielder,algorithm
+Paraguay,11,MAURICIO,Box-to-Box Midfielder,Ball-Winning Midfielder,algorithm
+Paraguay,13,Jose CANALE,Stopper,,similar players
+Paraguay,14,Andres CUBAS,Ball-Winning Midfielder,Ball-Winning Midfielder,hand
+Paraguay,15,Gustavo GOMEZ,Stopper,Pivote,algorithm
+Paraguay,16,Damian BOBADILLA,Ball-Winning Midfielder,Pressing Forward,hand
+Paraguay,19,Julio ENCISO,Pressing Forward,Box-to-Box Midfielder,algorithm
+Paraguay,21,Gabriel AVALOS,Pressing Forward,Poacher,similar players
+Paraguay,23,Matias GALARZA,Ball-Winning Midfielder,Box-to-Box Midfielder,algorithm
+Portugal,2,NELSON SEMEDO,Full-Back,Wing-Back,hand
+Portugal,3,RUBEN DIAS,Libero,Pivote,hand
+Portugal,7,CRISTIANO RONALDO,Poacher,Target Man,algorithm
+Portugal,8,BRUNO FERNANDES,Trequartista,Mezzala,hand
+Portugal,11,JOAO FELIX,False Nine,Winger,hand
+Portugal,13,RENATO VEIGA,Libero,Regista,algorithm
+Portugal,15,JOAO NEVES,Pivote,Regista,hand
+Portugal,17,RAFAEL LEAO,Inside Forward,Inside Forward,hand
+Portugal,18,PEDRO NETO,Winger,Winger,hand
+Portugal,20,JOAO CANCELO,Full-Back,Full-Back,hand
+Portugal,23,VITINHA,Regista,False Nine,algorithm
+Portugal,25,NUNO MENDES,Wing-Back,Libero,hand
+Portugal,26,FRANCISCO CONCEICAO,Winger,Winger,hand
+Qatar,2,PEDRO MIGUEL,Stopper,Ball-Winning Midfielder,algorithm
+Qatar,4,ISSA LAYE,Ball-Winning Midfielder,Full-Back,algorithm
+Qatar,5,JASSEM GABER,Wing-Back,Full-Back,similar players
+Qatar,8,EDMILSON JUNIOR,Winger,Pressing Forward,hand
+Qatar,11,AKRAM AFIF,Trequartista,Trequartista,hand
+Qatar,13,AYOUB ALOUI,Full-Back,Wing-Back,hand
+Qatar,14,HOMAM AHMED,Stopper,Ball-Winning Midfielder,algorithm
+Qatar,16,BOUALEM KHOUKHI,Stopper,Libero,algorithm
+Qatar,18,SULTAN ALBRAKE,Full-Back,Wing-Back,similar players
+Qatar,20,AHMED FATHY,Pivote,Pivote,hand
+Qatar,23,ASSIM MADIBO,Ball-Winning Midfielder,Stopper,hand
+Saudi Arabia,3,ALI LAJAMI,Stopper,,similar players
+Saudi Arabia,4,ABDULELAH ALAMRI,Stopper,Libero,hand
+Saudi Arabia,5,HASSAN ALTAMBAKTI,Stopper,Pivote,algorithm
+Saudi Arabia,6,NASSER ALDAWSARI,Carrilero,Winger,algorithm
+Saudi Arabia,7,MUSAB ALJUWAYR,Trequartista,Box-to-Box Midfielder,hand
+Saudi Arabia,9,FERAS ALBRIKAN,Pressing Forward,Target Man,algorithm
+Saudi Arabia,10,SALEM ALDAWSARI,Winger,False Nine,algorithm
+Saudi Arabia,12,SAUD ABDULHAMID,Wing-Back,Full-Back,algorithm
+Saudi Arabia,15,ABDULLAH ALKHAIBARI,Pivote,Pressing Forward,hand
+Saudi Arabia,23,MOHAMED KANNO,Pivote,Trequartista,hand
+Saudi Arabia,24,MOTEB ALHARBI,Wing-Back,Full-Back,algorithm
+Saudi Arabia,26,MOHAMMED ABU ALSHAMAT,Wing-Back,,similar players
+Scotland,3,Andy ROBERTSON,Full-Back,Carrilero,algorithm
+Scotland,4,Scott McTOMINAY,Box-to-Box Midfielder,Ball-Winning Midfielder,hand
+Scotland,5,Grant HANLEY,Stopper,Libero,hand
+Scotland,7,John McGINN,Box-to-Box Midfielder,Box-to-Box Midfielder,hand
+Scotland,10,Che ADAMS,Pressing Forward,Target Man,hand
+Scotland,13,Jack HENDRY,Libero,Full-Back,algorithm
+Scotland,17,Ben GANNON-DOAK,Winger,False Nine,algorithm
+Scotland,19,Lewis FERGUSON,Regista,Pivote,algorithm
+Scotland,20,Lawrence SHANKLAND,Target Man,Target Man,hand
+Scotland,22,Nathan PATTERSON,Full-Back,Wing-Back,algorithm
+Senegal,3,Kalidou KOULIBALY,Stopper,Libero,similar players
+Senegal,5,Idrissa Gana GUEYE,Regista,Libero,algorithm
+Senegal,6,Pathe CISS,Regista,Libero,hand
+Senegal,8,Lamine CAMARA,Carrilero,Box-to-Box Midfielder,algorithm
+Senegal,10,Sadio MANE,Winger,False Nine,algorithm
+Senegal,11,Nicolas JACKSON,Pressing Forward,Target Man,hand
+Senegal,14,Ismail JAKOBS,Wing-Back,Full-Back,algorithm
+Senegal,15,Krepin DIATTA,Wing-Back,Wing-Back,hand
+Senegal,18,Ismaila SARR,Pressing Forward,Box-to-Box Midfielder,algorithm
+Senegal,19,Moussa NIAKHATE,Libero,Regista,hand
+Senegal,20,Ibrahim MBAYE,Winger,Inside Forward,hand
+Senegal,21,Habib DIARRA,Box-to-Box Midfielder,Carrilero,hand
+Senegal,25,El Hadji Malick DIOUF,Full-Back,Carrilero,algorithm
+Senegal,26,Pape GUEYE,Box-to-Box Midfielder,Carrilero,hand
+South Africa,4,Teboho MOKOENA,Regista,Mezzala,algorithm
+South Africa,5,Thalente MBATHA,Pivote,Carrilero,hand
+South Africa,6,Aubrey MODIBA,Wing-Back,Full-Back,algorithm
+South Africa,7,Oswin APPOLLIS,Winger,Winger,hand
+South Africa,10,Relebohile MOFOKENG,Carrilero,Box-to-Box Midfielder,hand
+South Africa,12,Thapelo MASEKO,Winger,False Nine,algorithm
+South Africa,13,Sphephelo SITHOLE,Pivote,Regista,algorithm
+South Africa,14,Mbekezeli MBOKAZI,Libero,Stopper,algorithm
+South Africa,15,Iqraam RAYNERS,Pressing Forward,Target Man,similar players
+South Africa,17,Evidence MAKGOPA,Pressing Forward,Target Man,algorithm
+South Africa,20,Khuliso MUDAU,Full-Back,Full-Back,hand
+South Africa,21,Ime OKON,Libero,Regista,algorithm
+Spain,5,Marcos LLORENTE,Full-Back,Carrilero,hand
+Spain,6,Mikel MERINO,Carrilero,Mezzala,algorithm
+Spain,7,Ferran TORRES,Winger,False Nine,hand
+Spain,8,Fabian RUIZ,Regista,Regista,hand
+Spain,10,Dani OLMO,Trequartista,Winger,hand
+Spain,12,Pedro PORRO,Wing-Back,Carrilero,hand
+Spain,14,Aymeric LAPORTE,Libero,Regista,algorithm
+Spain,15,Alex BAENA,Mezzala,Inside Forward,algorithm
+Spain,16,RODRI,Regista,Pivote,algorithm
+Spain,19,Lamine YAMAL,Inside Forward,False Nine,hand
+Spain,20,PEDRI,Regista,False Nine,hand
+Spain,21,Mikel OYARZABAL,Target Man,Pressing Forward,algorithm
+Spain,22,Pau CUBARSI,Libero,Regista,hand
+Spain,24,Marc CUCURELLA,Full-Back,Carrilero,hand
+Sweden,2,Gustaf LAGERBIELKE,Full-Back,Libero,algorithm
+Sweden,3,Victor LINDELOF,Libero,Full-Back,algorithm
+Sweden,4,Isak HIEN,Stopper,Libero,algorithm
+Sweden,5,Gabriel GUDMUNDSSON,Wing-Back,Wing-Back,hand
+Sweden,7,Lucas BERGVALL,Pivote,Carrilero,algorithm
+Sweden,9,Alexander ISAK,Winger,Target Man,hand
+Sweden,10,Benjamin NYGREN,Box-to-Box Midfielder,Carrilero,hand
+Sweden,11,Anthony ELANGA,Inside Forward,Inside Forward,hand
+Sweden,16,Jesper KARLSTROM,Pivote,Carrilero,similar players
+Sweden,17,Viktor GYOKERES,Pressing Forward,Pressing Forward,hand
+Sweden,18,Yasin AYARI,Box-to-Box Midfielder,Ball-Winning Midfielder,hand
+Sweden,21,Alexander BERNHARDSSON,Wing-Back,Ball-Winning Midfielder,algorithm
+Sweden,24,Elliot STROUD,Wing-Back,,similar players
+Switzerland,3,Silvan WIDMER,Wing-Back,Full-Back,similar players
+Switzerland,4,Nico ELVEDI,Libero,Regista,algorithm
+Switzerland,5,Manuel AKANJI,Libero,Regista,algorithm
+Switzerland,6,Denis ZAKARIA,Pivote,Winger,hand
+Switzerland,7,Breel EMBOLO,Target Man,Poacher,algorithm
+Switzerland,8,Remo FREULER,Pivote,Regista,algorithm
+Switzerland,9,Johan MANZAMBI,Box-to-Box Midfielder,Wing-Back,hand
+Switzerland,10,Granit XHAKA,Regista,Mezzala,algorithm
+Switzerland,11,Dan NDOYE,Pressing Forward,False Nine,algorithm
+Switzerland,13,Ricardo RODRIGUEZ,Full-Back,Carrilero,algorithm
+Switzerland,15,Djibril SOW,Carrilero,Box-to-Box Midfielder,algorithm
+Switzerland,17,Ruben VARGAS,Winger,False Nine,algorithm
+Switzerland,20,Michel AEBISCHER,Carrilero,Box-to-Box Midfielder,hand
+Switzerland,22,Fabian RIEDER,Box-to-Box Midfielder,Ball-Winning Midfielder,algorithm
+Tunisia,2,Ali ABDI,Wing-Back,Full-Back,algorithm
+Tunisia,3,Montassar TALBI,Stopper,Pivote,algorithm
+Tunisia,4,Omar REKIK,Stopper,Libero,hand
+Tunisia,10,Hannibal MEJBRI,Trequartista,Trequartista,hand
+Tunisia,11,Ismael GHARBI,Box-to-Box Midfielder,Ball-Winning Midfielder,similar players
+Tunisia,13,Rani KHEDIRA,Ball-Winning Midfielder,Pivote,hand
+Tunisia,17,Ellyes SKHIRI,Pivote,Regista,algorithm
+Tunisia,20,Yan VALERY,Wing-Back,Full-Back,algorithm
+Tunisia,21,Mohamed Amine BEN HMIDA,Stopper,Libero,hand
+Tunisia,25,Anis SLIMANE,Box-to-Box Midfielder,Carrilero,hand
+Türkiye,2,Zeki CELIK,Wing-Back,Full-Back,similar players
+Türkiye,3,Merih DEMIRAL,Stopper,Libero,hand
+Türkiye,6,Orkun KOKCU,Regista,Mezzala,similar players
+Türkiye,7,Kerem AKTURKOGLU,Poacher,Target Man,similar players
+Türkiye,8,Arda GULER,False Nine,Mezzala,algorithm
+Türkiye,10,Hakan CALHANOGLU,Regista,False Nine,hand
+Türkiye,11,Kenan YILDIZ,Trequartista,False Nine,hand
+Türkiye,14,Abdulkerim BARDAKCI,Libero,Regista,algorithm
+Türkiye,16,Ismail YUKSEK,Pivote,Regista,similar players
+Türkiye,20,Ferdi KADIOGLU,Full-Back,Regista,hand
+Türkiye,21,Baris Alper YILMAZ,Winger,Winger,hand
+USA,2,Sergino DEST,Wing-Back,Full-Back,algorithm
+USA,3,Chris RICHARDS,Stopper,Pivote,algorithm
+USA,4,Tyler ADAMS,Regista,Pivote,algorithm
+USA,5,Antonee ROBINSON,Wing-Back,Full-Back,algorithm
+USA,7,Giovanni REYNA,Mezzala,Box-to-Box Midfielder,hand
+USA,8,Weston McKENNIE,Mezzala,Trequartista,hand
+USA,9,Ricardo PEPI,Pressing Forward,Carrilero,hand
+USA,10,Christian PULISIC,Winger,Winger,hand
+USA,13,Tim REAM,Libero,Regista,algorithm
+USA,14,Sebastian BERHALTER,Carrilero,Mezzala,algorithm
+USA,16,Alex FREEMAN,Wing-Back,Full-Back,hand
+USA,17,Malik TILLMAN,Box-to-Box Midfielder,Ball-Winning Midfielder,hand
+USA,20,Folarin BALOGUN,Poacher,Target Man,algorithm
+Uruguay,3,Sebastian CACERES,Libero,Stopper,algorithm
+Uruguay,5,Manuel UGARTE,Regista,Libero,algorithm
+Uruguay,6,Rodrigo BENTANCUR,Mezzala,Trequartista,hand
+Uruguay,8,Federico VALVERDE,Box-to-Box Midfielder,Libero,hand
+Uruguay,9,Darwin NUNEZ,Pressing Forward,Poacher,similar players
+Uruguay,13,Guillermo VARELA,Full-Back,Wing-Back,hand
+Uruguay,14,Agustin CANOBBIO,Wing-Back,Box-to-Box Midfielder,algorithm
+Uruguay,16,Mathias OLIVERA,Libero,Full-Back,algorithm
+Uruguay,20,Maxi ARAUJO,Box-to-Box Midfielder,Inside Forward,algorithm
+Uruguay,21,Federico VINAS,Target Man,Poacher,algorithm
+Uruguay,25,Juan Manuel SANABRIA,Carrilero,Pivote,algorithm
+Uzbekistan,2,Abdukodir KHUSANOV,Stopper,Full-Back,algorithm
+Uzbekistan,3,Khojiakbar ALIJONOV,Wing-Back,Ball-Winning Midfielder,hand
+Uzbekistan,5,Rustam ASHURMATOV,Stopper,Full-Back,hand
+Uzbekistan,6,Akmal MOZGOVOY,Carrilero,Mezzala,algorithm
+Uzbekistan,7,Otabek SHUKUROV,Trequartista,Pivote,algorithm
+Uzbekistan,13,Sherzod NASRULLAEV,Wing-Back,Ball-Winning Midfielder,algorithm
+Uzbekistan,14,Eldor SHOMURODOV,Target Man,Target Man,hand
+Uzbekistan,18,Abdulla ABDULLAEV,Stopper,Pivote,hand
+Uzbekistan,19,Azizjon GANIEV,Ball-Winning Midfielder,Mezzala,hand
+Uzbekistan,22,Abbosbek FAYZULLAEV,Box-to-Box Midfielder,Ball-Winning Midfielder,hand
+Uzbekistan,24,Behruzjon KARIMOV,Wing-Back,Ball-Winning Midfielder,algorithm

@@ -1,0 +1,598 @@
+team,player_number,player_name,position,minutes,role,second_role,passing,line_breaking,carrying,showing_for_the_ball,running,front_foot_defending,pressing,deep_defending,duels,runs_in_behind,plays_high,plays_wide,plays_like
+Algeria,2,Aissa MANDI,DF,360,Libero,Regista,99.0,96.0,30.0,19.0,8.0,8.0,8.0,41.0,59.0,49.0,21.0,32.0,Pau CUBARSI
+Algeria,7,Riyad MAHREZ,FW,263,Winger,Winger,97.0,88.0,41.0,87.0,57.0,81.0,29.0,71.0,17.0,48.0,36.0,76.0,Thiago ALMADA
+Algeria,8,Houssem AOUAR,MF,174,Mezzala,Winger,51.0,27.0,67.0,84.0,35.0,14.0,63.0,4.0,59.0,85.0,89.0,72.0,Alex BAENA
+Algeria,9,Amine GOUIRI,FW,252,Pressing Forward,Pressing Forward,43.0,3.0,14.0,96.0,44.0,59.0,88.0,6.0,19.0,36.0,80.0,10.0,Mikel OYARZABAL
+Algeria,10,Fares CHAIBI,MF,360,Mezzala,Carrilero,78.0,56.0,58.0,73.0,51.0,26.0,65.0,52.0,57.0,53.0,78.0,73.0,James RODRIGUEZ
+Algeria,14,Hicham BOUDAOUI,MF,128,Carrilero,Mezzala,77.0,71.0,33.0,72.0,91.0,89.0,71.0,21.0,78.0,67.0,23.0,78.0,Fredrik AURSNES
+Algeria,15,Rayan AIT-NOURI,DF,284,Wing-Back,Full-Back,85.0,75.0,99.0,95.0,74.0,93.0,71.0,45.0,5.0,53.0,69.0,74.0,JOAO CANCELO
+Algeria,17,Rafik BELGHALI,DF,333,Wing-Back,Full-Back,53.0,24.0,83.0,76.0,79.0,41.0,63.0,13.0,16.0,97.0,69.0,71.0,Liberato CACACE
+Algeria,19,Nabil BENTALEB,MF,288,Regista,Libero,99.0,96.0,25.0,23.0,22.0,30.0,2.0,57.0,36.0,2.0,20.0,8.0,Sander BERGE
+Algeria,21,Ramy BENSEBAINI,DF,360,Libero,Regista,99.0,91.0,51.0,60.0,6.0,38.0,33.0,47.0,73.0,35.0,21.0,29.0,Manuel AKANJI
+Algeria,22,Ibrahim MAZA,MF,352,Mezzala,Box-to-Box Midfielder,36.0,40.0,97.0,83.0,40.0,24.0,86.0,8.0,40.0,57.0,82.0,25.0,Johan MANZAMBI
+Argentina,3,Nicolas TAGLIAFICO,DF,477,Full-Back,Full-Back,32.0,8.0,42.0,76.0,49.0,63.0,75.0,23.0,61.0,87.0,69.0,84.0,Yan VALERY
+Argentina,4,Gonzalo MONTIEL,DF,188,Full-Back,Carrilero,48.0,4.0,4.0,88.0,97.0,56.0,39.0,64.0,9.0,94.0,69.0,88.0,Daniel MUNOZ
+Argentina,5,Leandro PAREDES,MF,473,Regista,Libero,99.0,99.0,56.0,65.0,5.0,26.0,4.0,82.0,48.0,18.0,18.0,10.0,Nabil BENTALEB
+Argentina,6,Lisandro MARTINEZ,DF,626,Libero,Regista,81.0,87.0,55.0,23.0,3.0,31.0,15.0,30.0,38.0,14.0,21.0,28.0,Manuel AKANJI
+Argentina,7,Rodrigo DE PAUL,MF,495,Carrilero,Carrilero,75.0,49.0,37.0,92.0,20.0,18.0,61.0,43.0,4.0,41.0,51.0,89.0,Daichi KAMADA
+Argentina,9,Julian ALVAREZ,FW,601,Pressing Forward,Winger,79.0,52.0,23.0,63.0,62.0,66.0,79.0,76.0,35.0,12.0,59.0,64.0,Gonzalo PLATA
+Argentina,10,Lionel MESSI,FW,740,Inside Forward,Trequartista,93.0,97.0,81.0,28.0,1.0,41.0,18.0,17.0,14.0,3.0,60.0,63.0,AKRAM AFIF
+Argentina,13,Cristian ROMERO,DF,613,Libero,Stopper,80.0,75.0,48.0,8.0,0.0,54.0,32.0,49.0,71.0,83.0,21.0,29.0,Virgil VAN DIJK
+Argentina,15,Nico GONZALEZ,MF,253,Ball-Winning Midfielder,Box-to-Box Midfielder,41.0,6.0,95.0,39.0,61.0,18.0,47.0,71.0,99.0,100.0,51.0,87.0,Amar MEMIC
+Argentina,16,Thiago ALMADA,FW,243,Winger,Winger,99.0,95.0,40.0,95.0,83.0,62.0,24.0,68.0,38.0,2.0,12.0,98.0,Arda GULER
+Argentina,17,Giuliano SIMEONE,FW,193,Winger,Carrilero,86.0,60.0,32.0,50.0,77.0,92.0,47.0,90.0,68.0,46.0,26.0,98.0,Josue CASIMIR
+Argentina,19,Nicolas OTAMENDI,DF,242,Libero,Libero,88.0,70.0,53.0,53.0,76.0,41.0,22.0,75.0,99.0,66.0,21.0,44.0,Chris RICHARDS
+Argentina,20,Alexis MAC ALLISTER,MF,749,Pivote,Regista,66.0,45.0,9.0,30.0,23.0,51.0,37.0,53.0,40.0,41.0,32.0,46.0,Ellyes SKHIRI
+Argentina,22,Lautaro MARTINEZ,FW,312,Pressing Forward,Pressing Forward,43.0,8.0,33.0,79.0,42.0,88.0,94.0,81.0,30.0,59.0,80.0,30.0,Jose FAJARDO
+Argentina,24,Enzo FERNANDEZ,MF,663,Regista,Regista,91.0,90.0,51.0,75.0,54.0,32.0,36.0,18.0,39.0,36.0,51.0,41.0,VITINHA
+Argentina,25,Facundo MEDINA,DF,309,Full-Back,Carrilero,47.0,17.0,4.0,97.0,70.0,74.0,72.0,39.0,12.0,33.0,69.0,99.0,Nahuel MOLINA
+Argentina,26,Nahuel MOLINA,DF,532,Full-Back,Carrilero,45.0,33.0,23.0,93.0,55.0,74.0,82.0,25.0,19.0,86.0,69.0,76.0,Facundo MEDINA
+Australia,3,Alessandro CIRCATI,DF,390,Full-Back,Libero,59.0,82.0,58.0,40.0,48.0,87.0,41.0,56.0,87.0,2.0,46.0,57.0,Takehiro TOMIYASU
+Australia,4,Jacob ITALIANO,DF,164,Wing-Back,Full-Back,2.0,5.0,93.0,69.0,98.0,95.0,99.0,96.0,38.0,96.0,69.0,88.0,Silvan WIDMER
+Australia,5,Jordan BOS,DF,309,Wing-Back,Ball-Winning Midfielder,12.0,3.0,99.0,66.0,88.0,81.0,86.0,9.0,64.0,87.0,91.0,88.0,Amir MURILLO
+Australia,8,Connor METCALFE,MF,315,Box-to-Box Midfielder,Box-to-Box Midfielder,10.0,27.0,23.0,51.0,58.0,18.0,98.0,69.0,80.0,77.0,88.0,91.0,Mohammad MOHEBBI
+Australia,9,Mohamed TOURE,FW,165,Pressing Forward,Poacher,2.0,12.0,63.0,2.0,47.0,38.0,82.0,20.0,81.0,91.0,80.0,10.0,Patrik SCHICK
+Australia,13,Aiden ONEILL,MF,360,Pivote,Pivote,50.0,77.0,65.0,35.0,77.0,27.0,21.0,72.0,44.0,15.0,51.0,65.0,Ivan BASIC
+Australia,16,Aziz BEHICH,DF,216,Wing-Back,Full-Back,17.0,17.0,67.0,79.0,88.0,58.0,88.0,32.0,8.0,72.0,97.0,88.0,EHSAN HADDAD
+Australia,17,Nestory IRANKUNDA,FW,264,Poacher,Poacher,23.0,18.0,46.0,8.0,13.0,4.0,66.0,37.0,88.0,92.0,46.0,33.0,Erling HAALAND
+Australia,19,Harry SOUTTAR,DF,390,Stopper,Libero,42.0,63.0,28.0,15.0,15.0,6.0,15.0,93.0,99.0,79.0,21.0,2.0,Derek CORNELIUS
+Australia,20,Cristian VOLPATO,FW,161,Winger,False Nine,84.0,89.0,98.0,56.0,94.0,43.0,75.0,39.0,58.0,26.0,46.0,89.0,Sadio MANE
+Australia,21,Cameron BURGESS,DF,135,Stopper,Full-Back,24.0,44.0,21.0,10.0,27.0,88.0,16.0,47.0,89.0,44.0,21.0,40.0,Emmanuel AGBADOU
+Australia,22,Jackson IRVINE,MF,222,Carrilero,Pivote,64.0,64.0,39.0,52.0,95.0,19.0,41.0,96.0,84.0,49.0,51.0,62.0,Paul OKON-ENGSTLER
+Australia,24,Paul OKON-ENGSTLER,MF,198,Pivote,Ball-Winning Midfielder,45.0,57.0,50.0,15.0,81.0,37.0,71.0,90.0,93.0,3.0,51.0,57.0,Saeid EZATOLAHI
+Australia,25,Lucas HERRINGTON,DF,210,Full-Back,Stopper,41.0,15.0,14.0,46.0,19.0,7.0,12.0,65.0,87.0,40.0,69.0,88.0,Cesar MONTES
+Austria,3,Kevin DANSO,DF,239,Libero,Stopper,77.0,80.0,79.0,24.0,42.0,46.0,25.0,83.0,81.0,13.0,21.0,19.0,Nico ELVEDI
+Austria,4,Xaver SCHLAGER,MF,239,Pivote,Regista,68.0,53.0,69.0,57.0,28.0,97.0,32.0,97.0,85.0,16.0,10.0,12.0,MOHANAD LASHIN
+Austria,5,Stefan POSCH,DF,333,Full-Back,Full-Back,20.0,23.0,52.0,74.0,83.0,96.0,80.0,78.0,74.0,80.0,69.0,55.0,Marvin SENAYA
+Austria,6,Nicolas SEIWALD,MF,315,Pivote,Regista,52.0,47.0,9.0,48.0,42.0,70.0,14.0,40.0,52.0,23.0,10.0,24.0,Erik LIRA
+Austria,7,Marko ARNAUTOVIC,FW,142,Poacher,Target Man,41.0,5.0,7.0,4.0,14.0,10.0,14.0,2.0,34.0,91.0,80.0,10.0,Deniz UNDAV
+Austria,8,David ALABA,DF,279,Libero,Regista,90.0,95.0,39.0,41.0,17.0,25.0,41.0,42.0,31.0,8.0,21.0,7.0,Manuel AKANJI
+Austria,9,Marcel SABITZER,MF,360,Box-to-Box Midfielder,Ball-Winning Midfielder,24.0,46.0,44.0,26.0,40.0,17.0,81.0,18.0,23.0,92.0,78.0,38.0,Caleb YIRENKYI
+Austria,11,Michael GREGORITSCH,FW,190,Target Man,Pressing Forward,17.0,23.0,2.0,5.0,15.0,13.0,99.0,96.0,92.0,83.0,80.0,10.0,FERAS ALBRIKAN
+Austria,15,Philipp LIENHART,DF,180,Libero,Regista,89.0,86.0,56.0,27.0,51.0,18.0,24.0,66.0,28.0,49.0,21.0,18.0,Jonathan TAH
+Austria,16,Phillip MWENE,DF,149,Wing-Back,Full-Back,28.0,14.0,38.0,61.0,79.0,34.0,68.0,24.0,23.0,71.0,69.0,49.0,Marcus HOLMGREN PEDERSEN
+Austria,18,Romano SCHMID,MF,267,Box-to-Box Midfielder,Carrilero,23.0,43.0,39.0,63.0,56.0,64.0,91.0,47.0,14.0,85.0,79.0,37.0,Fabian RIEDER
+Austria,20,Konrad LAIMER,MF,360,Box-to-Box Midfielder,Carrilero,40.0,44.0,51.0,55.0,30.0,83.0,68.0,24.0,5.0,82.0,16.0,49.0,Habib DIARRA
+Austria,24,Paul WANNER,MF,234,Box-to-Box Midfielder,Box-to-Box Midfielder,24.0,46.0,91.0,45.0,65.0,73.0,88.0,37.0,82.0,67.0,82.0,7.0,Johan MANZAMBI
+Belgium,3,Arthur THEATE,DF,227,Libero,Stopper,81.0,71.0,4.0,21.0,56.0,17.0,14.0,26.0,80.0,3.0,21.0,8.0,Antonio RUEDIGER
+Belgium,4,Brandon MECHELE,DF,570,Libero,Full-Back,80.0,73.0,67.0,42.0,76.0,26.0,33.0,62.0,79.0,25.0,21.0,11.0,RUBEN DIAS
+Belgium,5,Maxim DE CUYPER,DF,443,Wing-Back,Wing-Back,56.0,42.0,49.0,72.0,86.0,51.0,63.0,14.0,31.0,70.0,69.0,48.0,Marcus HOLMGREN PEDERSEN
+Belgium,7,Kevin DE BRUYNE,MF,387,Trequartista,Mezzala,50.0,75.0,75.0,78.0,42.0,16.0,69.0,14.0,54.0,78.0,82.0,6.0,Azzedine OUNAHI
+Belgium,8,Youri TIELEMANS,MF,475,Box-to-Box Midfielder,False Nine,62.0,74.0,27.0,68.0,78.0,32.0,25.0,39.0,69.0,53.0,21.0,14.0,Stephen EUSTAQUIO
+Belgium,9,Romelu LUKAKU,FW,230,Target Man,Target Man,29.0,19.0,8.0,78.0,6.0,1.0,17.0,33.0,79.0,77.0,80.0,10.0,Brian BROBBEY
+Belgium,10,Leandro TROSSARD,FW,510,False Nine,Winger,82.0,87.0,47.0,44.0,76.0,11.0,34.0,88.0,43.0,21.0,17.0,44.0,GABRIEL MARTINELLI
+Belgium,11,Jeremy DOKU,FW,311,Winger,False Nine,59.0,79.0,99.0,58.0,56.0,76.0,72.0,59.0,10.0,26.0,17.0,40.0,Anthony GORDON
+Belgium,14,Dodi LUKEBAKIO,FW,163,Winger,False Nine,73.0,68.0,92.0,67.0,78.0,22.0,70.0,81.0,64.0,27.0,17.0,48.0,HAISSEM HASSAN
+Belgium,15,Thomas MEUNIER,DF,190,Wing-Back,Full-Back,67.0,34.0,78.0,93.0,100.0,61.0,67.0,86.0,96.0,76.0,69.0,54.0,Ismail JAKOBS
+Belgium,17,Charles DE KETELAERE,FW,353,Pressing Forward,Target Man,49.0,54.0,39.0,52.0,59.0,78.0,67.0,98.0,96.0,85.0,80.0,10.0,Evidence MAKGOPA
+Belgium,20,Hans VANAKEN,MF,318,Pivote,Carrilero,59.0,36.0,14.0,62.0,80.0,10.0,79.0,49.0,63.0,54.0,10.0,19.0,MAURICIO
+Belgium,21,Timothy CASTAGNE,DF,478,Full-Back,Carrilero,54.0,80.0,24.0,82.0,100.0,73.0,87.0,43.0,35.0,62.0,69.0,53.0,El Hadji Malick DIOUF
+Belgium,23,Nicolas RASKIN,MF,340,Regista,Pivote,78.0,90.0,11.0,61.0,45.0,64.0,27.0,82.0,64.0,32.0,10.0,16.0,RODRI
+Belgium,25,Nathan NGOY,DF,336,Libero,Stopper,71.0,61.0,77.0,14.0,36.0,44.0,29.0,84.0,41.0,32.0,21.0,18.0,AKAM HASHIM
+Bosnia and Herzegovina,4,Tarik MUHAREMOVIC,DF,260,Stopper,Libero,64.0,42.0,33.0,4.0,31.0,42.0,36.0,98.0,98.0,3.0,21.0,15.0,Nikola KATIC
+Bosnia and Herzegovina,5,Sead KOLASINAC,DF,339,Full-Back,Wing-Back,42.0,68.0,64.0,46.0,45.0,78.0,53.0,34.0,36.0,93.0,89.0,78.0,Richie LARYEA
+Bosnia and Herzegovina,6,Benjamin TAHIROVIC,MF,237,Pivote,Pivote,45.0,45.0,5.0,43.0,70.0,24.0,45.0,77.0,43.0,24.0,51.0,33.0,ABDULLAH ALKHAIBARI
+Bosnia and Herzegovina,7,Amar DEDIC,DF,270,Wing-Back,Ball-Winning Midfielder,15.0,18.0,96.0,59.0,74.0,70.0,94.0,82.0,37.0,80.0,69.0,99.0,SIDNY LOPES CABRAL
+Bosnia and Herzegovina,10,Ermedin DEMIROVIC,FW,355,Pressing Forward,Pressing Forward,5.0,37.0,25.0,19.0,25.0,50.0,52.0,89.0,81.0,72.0,80.0,59.0,Frantzdy PIERROT
+Bosnia and Herzegovina,11,Edin DZEKO,FW,179,Target Man,Target Man,52.0,46.0,21.0,21.0,12.0,3.0,50.0,79.0,74.0,15.0,80.0,53.0,Yoane WISSA
+Bosnia and Herzegovina,13,Ivan BASIC,MF,179,Trequartista,Regista,68.0,71.0,42.0,45.0,30.0,31.0,23.0,33.0,35.0,2.0,51.0,36.0,Frenkie DE JONG
+Bosnia and Herzegovina,14,Ivan SUNJIC,MF,197,Pivote,Carrilero,60.0,66.0,7.0,18.0,88.0,90.0,49.0,27.0,53.0,1.0,51.0,39.0,Samuel MOUTOUSSAMY
+Bosnia and Herzegovina,15,Amar MEMIC,MF,224,Ball-Winning Midfielder,Box-to-Box Midfielder,6.0,3.0,80.0,19.0,61.0,28.0,25.0,67.0,84.0,98.0,51.0,94.0,Nico GONZALEZ
+Bosnia and Herzegovina,18,Nikola KATIC,DF,319,Stopper,Pivote,44.0,30.0,9.0,31.0,66.0,83.0,46.0,98.0,98.0,6.0,21.0,22.0,Tarik MUHAREMOVIC
+Bosnia and Herzegovina,19,Kerim ALAJBEGOVIC,FW,278,Winger,False Nine,68.0,90.0,88.0,43.0,43.0,37.0,52.0,65.0,11.0,10.0,5.0,75.0,HAISSEM HASSAN
+Bosnia and Herzegovina,20,Esmir BAJRAKTAREVIC,FW,229,Winger,Carrilero,63.0,19.0,67.0,54.0,79.0,42.0,60.0,99.0,21.0,25.0,5.0,89.0,RYAN MENDES
+Bosnia and Herzegovina,21,Stjepan RADELJIC,DF,180,Libero,Regista,94.0,90.0,16.0,2.0,37.0,18.0,12.0,44.0,18.0,34.0,46.0,52.0,Aissa MANDI
+Brazil,3,GABRIEL MAGALHAES,DF,450,Libero,Regista,99.0,87.0,13.0,35.0,34.0,16.0,22.0,37.0,89.0,63.0,21.0,34.0,Aissa MANDI
+Brazil,4,MARQUINHOS,DF,450,Libero,Regista,93.0,64.0,8.0,36.0,27.0,22.0,39.0,38.0,43.0,51.0,21.0,35.0,Aissa MANDI
+Brazil,5,CASEMIRO,MF,380,Pivote,Regista,71.0,51.0,21.0,20.0,8.0,80.0,10.0,94.0,89.0,22.0,24.0,9.0,KEVIN PINA
+Brazil,7,VINICIUS JUNIOR,FW,441,Inside Forward,False Nine,66.0,70.0,95.0,83.0,34.0,23.0,62.0,5.0,15.0,29.0,36.0,92.0,Lamine YAMAL
+Brazil,8,BRUNO GUIMARAES,MF,420,Carrilero,Mezzala,49.0,52.0,34.0,99.0,56.0,36.0,55.0,19.0,58.0,47.0,51.0,72.0,Tijjani REIJNDERS
+Brazil,9,MATHEUS CUNHA,FW,293,Pressing Forward,Mezzala,62.0,66.0,61.0,90.0,39.0,70.0,81.0,93.0,48.0,5.0,80.0,10.0,Julian ALVAREZ
+Brazil,11,RAPHINHA,FW,130,Winger,Inside Forward,74.0,36.0,64.0,93.0,90.0,84.0,66.0,50.0,65.0,54.0,56.0,74.0,Soufiane RAHIMI
+Brazil,13,DANILO,DF,405,Full-Back,Carrilero,83.0,92.0,27.0,97.0,69.0,26.0,54.0,59.0,40.0,23.0,69.0,78.0,Pedro PORRO
+Brazil,16,DOUGLAS SANTOS,DF,442,Full-Back,Carrilero,68.0,53.0,15.0,56.0,83.0,97.0,78.0,25.0,5.0,84.0,69.0,97.0,Carlens ARCUS
+Brazil,20,LUCAS PAQUETA,MF,236,Mezzala,Regista,92.0,95.0,57.0,99.0,32.0,91.0,73.0,54.0,71.0,32.0,51.0,84.0,Pedro VITE
+Brazil,22,GABRIEL MARTINELLI,FW,141,Winger,False Nine,89.0,90.0,37.0,97.0,90.0,46.0,57.0,94.0,4.0,4.0,5.0,61.0,Thiago ALMADA
+Brazil,26,RAYAN,FW,289,Winger,Pressing Forward,75.0,49.0,48.0,6.0,41.0,68.0,68.0,47.0,72.0,84.0,46.0,85.0,Cody GAKPO
+Cabo Verde,3,DINEY BORGES,DF,390,Stopper,Full-Back,39.0,73.0,35.0,69.0,26.0,69.0,20.0,92.0,80.0,31.0,21.0,28.0,PICO LOPES
+Cabo Verde,4,PICO LOPES,DF,390,Stopper,Libero,34.0,83.0,40.0,49.0,12.0,32.0,34.0,93.0,69.0,17.0,21.0,33.0,Rustam ASHURMATOV
+Cabo Verde,6,KEVIN PINA,MF,351,Pivote,Libero,43.0,52.0,45.0,7.0,2.0,77.0,20.0,86.0,90.0,13.0,3.0,2.0,CASEMIRO
+Cabo Verde,7,JOVANE CABRAL,MF,141,Winger,Box-to-Box Midfielder,7.0,12.0,64.0,39.0,13.0,44.0,98.0,15.0,11.0,84.0,82.0,87.0,Jose Luis RODRIGUEZ
+Cabo Verde,10,JAMIRO MONTEIRO,MF,283,Box-to-Box Midfielder,Box-to-Box Midfielder,30.0,11.0,64.0,33.0,11.0,66.0,44.0,25.0,6.0,47.0,51.0,60.0,Rani KHEDIRA
+Cabo Verde,13,SIDNY LOPES CABRAL,DF,286,Wing-Back,Full-Back,15.0,40.0,94.0,75.0,29.0,46.0,88.0,63.0,24.0,51.0,69.0,66.0,Amar DEDIC
+Cabo Verde,14,DEROY DUARTE,MF,264,Pivote,Ball-Winning Midfielder,32.0,30.0,2.0,8.0,6.0,87.0,68.0,83.0,87.0,62.0,51.0,47.0,HAMDY FATHY
+Cabo Verde,15,LAROS DUARTE,MF,166,Box-to-Box Midfielder,False Nine,9.0,22.0,94.0,63.0,45.0,9.0,82.0,38.0,38.0,64.0,51.0,50.0,Tahith CHONG
+Cabo Verde,17,WILLY SEMEDO,MF,130,Winger,Ball-Winning Midfielder,10.0,1.0,98.0,57.0,87.0,29.0,90.0,99.0,78.0,96.0,96.0,99.0,Agustin CANOBBIO
+Cabo Verde,19,DAILON LIVRAMENTO,FW,175,Pressing Forward,Pressing Forward,4.0,1.0,30.0,37.0,79.0,19.0,81.0,12.0,93.0,82.0,80.0,10.0,Patrik SCHICK
+Cabo Verde,20,RYAN MENDES,FW,332,Winger,Carrilero,48.0,52.0,49.0,52.0,50.0,68.0,37.0,97.0,62.0,34.0,26.0,77.0,Esmir BAJRAKTAREVIC
+Cabo Verde,21,NUNO DA COSTA,MF,157,Ball-Winning Midfielder,Trequartista,2.0,5.0,82.0,21.0,25.0,4.0,67.0,20.0,96.0,100.0,96.0,2.0,Martin BATURINA
+Cabo Verde,22,STEVEN MOREIRA,DF,301,Wing-Back,Full-Back,14.0,24.0,63.0,54.0,43.0,20.0,88.0,13.0,13.0,46.0,69.0,70.0,MOTEB ALHARBI
+Canada,2,Alistair JOHNSTON,DF,450,Wing-Back,Full-Back,49.0,84.0,68.0,88.0,88.0,35.0,49.0,46.0,84.0,73.0,69.0,84.0,Guillermo VARELA
+Canada,4,Luc DE FOUGEROLLES,DF,372,Stopper,Pivote,44.0,61.0,54.0,27.0,81.0,72.0,37.0,60.0,97.0,75.0,21.0,20.0,Nicolas OTAMENDI
+Canada,7,Stephen EUSTAQUIO,MF,392,Mezzala,Mezzala,82.0,94.0,38.0,70.0,92.0,27.0,11.0,33.0,31.0,46.0,51.0,34.0,Aleksandar PAVLOVIC
+Canada,8,Ismael KONE,MF,145,Regista,Libero,87.0,91.0,61.0,30.0,15.0,46.0,3.0,36.0,72.0,31.0,51.0,36.0,Nabil BENTALEB
+Canada,9,Cyle LARIN,FW,189,Poacher,Target Man,9.0,1.0,13.0,41.0,23.0,36.0,65.0,9.0,69.0,63.0,80.0,56.0,Che ADAMS
+Canada,10,Jonathan DAVID,FW,421,Pressing Forward,Carrilero,46.0,53.0,10.0,63.0,84.0,52.0,85.0,32.0,43.0,23.0,80.0,54.0,ODEH FAKHOURY
+Canada,11,Liam MILLAR,MF,164,Box-to-Box Midfielder,Ball-Winning Midfielder,37.0,38.0,99.0,54.0,59.0,78.0,34.0,52.0,74.0,94.0,51.0,94.0,Nico GONZALEZ
+Canada,12,Tani OLUWASEYI,FW,260,Pressing Forward,Carrilero,19.0,30.0,43.0,64.0,69.0,96.0,64.0,10.0,99.0,88.0,80.0,58.0,Ante BUDIMIR
+Canada,13,Derek CORNELIUS,DF,315,Stopper,Pivote,51.0,59.0,4.0,4.0,33.0,30.0,34.0,85.0,99.0,37.0,21.0,18.0,Harry SOUTTAR
+Canada,15,Moise BOMBITO,DF,194,Stopper,Libero,61.0,63.0,15.0,56.0,41.0,4.0,16.0,2.0,54.0,48.0,21.0,21.0,Marc GUEHI
+Canada,17,Tajon BUCHANAN,FW,381,Winger,False Nine,48.0,50.0,74.0,12.0,61.0,99.0,43.0,72.0,18.0,75.0,5.0,87.0,Ruben VARGAS
+Canada,20,Ali AHMED,FW,236,Winger,Carrilero,55.0,75.0,53.0,71.0,86.0,90.0,92.0,82.0,61.0,52.0,5.0,94.0,Josue CASIMIR
+Canada,22,Richie LARYEA,DF,431,Wing-Back,Full-Back,35.0,70.0,84.0,67.0,54.0,76.0,62.0,2.0,10.0,92.0,69.0,92.0,Rafik BELGHALI
+Canada,23,Niko SIGUR,DF,125,Wing-Back,Full-Back,43.0,49.0,22.0,84.0,98.0,75.0,81.0,24.0,40.0,5.0,97.0,21.0,Gustavo PUERTA
+Canada,25,Nathan SALIBA,MF,184,Box-to-Box Midfielder,Box-to-Box Midfielder,57.0,89.0,55.0,16.0,90.0,76.0,17.0,75.0,91.0,28.0,51.0,40.0,Sebastian BERHALTER
+Colombia,2,Daniel MUNOZ,DF,393,Wing-Back,Wing-Back,52.0,10.0,22.0,99.0,89.0,59.0,61.0,40.0,34.0,77.0,69.0,88.0,Gonzalo MONTIEL
+Colombia,3,Jhon LUCUMI,DF,479,Stopper,Libero,66.0,29.0,29.0,5.0,1.0,11.0,21.0,15.0,58.0,20.0,21.0,41.0,Derrick LUCKASSEN
+Colombia,6,Richard RIOS,MF,136,Carrilero,Box-to-Box Midfielder,38.0,18.0,78.0,58.0,99.0,100.0,52.0,41.0,73.0,66.0,,,NASSER ALDAWSARI
+Colombia,7,Luis DIAZ,FW,480,Inside Forward,Mezzala,76.0,59.0,56.0,88.0,22.0,30.0,6.0,19.0,34.0,39.0,46.0,92.0,Anthony ELANGA
+Colombia,10,James RODRIGUEZ,MF,317,Trequartista,Trequartista,88.0,94.0,22.0,64.0,1.0,4.0,81.0,6.0,6.0,39.0,96.0,92.0,LEE Kangin
+Colombia,11,Jhon ARIAS,MF,382,Inside Forward,Trequartista,73.0,63.0,84.0,48.0,3.0,79.0,29.0,20.0,21.0,52.0,51.0,66.0,JAMIRO MONTEIRO
+Colombia,14,Gustavo PUERTA,DF,470,Wing-Back,Full-Back,68.0,55.0,69.0,99.0,84.0,62.0,85.0,16.0,29.0,7.0,97.0,37.0,Niko SIGUR
+Colombia,16,Jefferson LERMA,MF,412,Pivote,Pivote,76.0,69.0,17.0,42.0,39.0,1.0,8.0,72.0,99.0,5.0,10.0,2.0,Sphephelo SITHOLE
+Colombia,17,Johan MOJICA,DF,390,Full-Back,Carrilero,45.0,46.0,17.0,93.0,63.0,9.0,57.0,31.0,54.0,10.0,69.0,88.0,DANILO
+Colombia,23,Davinson SANCHEZ,DF,480,Libero,Regista,87.0,91.0,49.0,32.0,10.0,39.0,21.0,89.0,67.0,32.0,21.0,39.0,Nico ELVEDI
+Colombia,25,Luis SUAREZ,FW,333,Target Man,Poacher,20.0,17.0,29.0,81.0,7.0,61.0,32.0,32.0,57.0,61.0,80.0,10.0,Romelu LUKAKU
+Congo DR,2,Aaron WAN-BISSAKA,DF,355,Wing-Back,Full-Back,18.0,66.0,86.0,88.0,76.0,44.0,91.0,56.0,43.0,89.0,69.0,71.0,Liberato CACACE
+Congo DR,3,Steve KAPUADI,DF,180,Stopper,Full-Back,9.0,14.0,16.0,30.0,37.0,23.0,38.0,17.0,10.0,32.0,21.0,36.0,Jerome OPOKU
+Congo DR,4,Axel TUANZEBE,DF,360,Stopper,Pivote,29.0,15.0,36.0,37.0,17.0,21.0,15.0,65.0,19.0,48.0,21.0,5.0,Montassar TALBI
+Congo DR,6,Ngalayel MUKAU,MF,196,Ball-Winning Midfielder,Carrilero,25.0,23.0,54.0,22.0,86.0,34.0,96.0,64.0,20.0,58.0,51.0,79.0,Alexandr SOJKA
+Congo DR,7,Nathanael MBUKU,MF,144,Box-to-Box Midfielder,Mezzala,19.0,42.0,99.0,21.0,69.0,49.0,88.0,7.0,2.0,80.0,51.0,99.0,Tahith CHONG
+Congo DR,8,Samuel MOUTOUSSAMY,MF,333,Pivote,Carrilero,43.0,60.0,19.0,49.0,75.0,91.0,38.0,32.0,36.0,29.0,29.0,10.0,Ivan SUNJIC
+Congo DR,9,Brian CIPENGA,FW,148,Winger,Pressing Forward,64.0,55.0,96.0,20.0,88.0,99.0,35.0,8.0,52.0,81.0,5.0,80.0,Ruben VARGAS
+Congo DR,14,Noah SADIKI,MF,258,Carrilero,Wing-Back,45.0,48.0,70.0,77.0,73.0,81.0,72.0,79.0,7.0,33.0,51.0,34.0,NASSER ALDAWSARI
+Congo DR,17,Cedric BAKAMBU,FW,193,Pressing Forward,Target Man,8.0,8.0,27.0,99.0,57.0,21.0,54.0,35.0,86.0,79.0,80.0,58.0,Lawrence SHANKLAND
+Congo DR,20,Yoane WISSA,FW,360,Poacher,Target Man,30.0,37.0,34.0,32.0,16.0,5.0,34.0,40.0,61.0,34.0,80.0,41.0,Enner VALENCIA
+Congo DR,22,Chancel MBEMBA,DF,360,Stopper,Libero,32.0,74.0,59.0,21.0,20.0,29.0,7.0,60.0,47.0,19.0,21.0,28.0,Omar REKIK
+Congo DR,25,Edo KAYEMBE,MF,161,Ball-Winning Midfielder,Winger,11.0,9.0,65.0,37.0,76.0,95.0,100.0,5.0,51.0,56.0,51.0,87.0,Fabian RIEDER
+Congo DR,26,Arthur MASUAKU,DF,319,Full-Back,Wing-Back,48.0,93.0,87.0,55.0,24.0,42.0,95.0,11.0,22.0,5.0,69.0,68.0,Ghislain KONAN
+Croatia,2,Josip STANISIC,DF,360,Full-Back,Full-Back,32.0,40.0,39.0,95.0,75.0,55.0,73.0,36.0,44.0,38.0,89.0,60.0,Ramin REZAEIAN
+Croatia,3,Marin PONGRACIC,DF,270,Libero,Stopper,84.0,48.0,74.0,9.0,33.0,14.0,5.0,83.0,51.0,80.0,21.0,8.0,Nathan NGOY
+Croatia,4,Josko GVARDIOL,DF,138,Full-Back,Libero,70.0,95.0,78.0,12.0,99.0,53.0,60.0,71.0,14.0,10.0,69.0,60.0,Joshua KIMMICH
+Croatia,6,Josip SUTALO,DF,360,Libero,Stopper,85.0,41.0,70.0,26.0,46.0,16.0,17.0,48.0,60.0,22.0,42.0,33.0,Marc GUEHI
+Croatia,8,Mateo KOVACIC,MF,272,Libero,Regista,89.0,73.0,57.0,24.0,21.0,47.0,39.0,26.0,13.0,16.0,10.0,13.0,Frenkie DE JONG
+Croatia,10,Luka MODRIC,MF,319,Regista,Libero,90.0,92.0,35.0,50.0,14.0,38.0,6.0,28.0,2.0,39.0,18.0,31.0,Nabil BENTALEB
+Croatia,11,Ante BUDIMIR,FW,157,Pressing Forward,,2.0,4.0,6.0,60.0,58.0,83.0,59.0,45.0,92.0,97.0,80.0,10.0,Nicolas JACKSON
+Croatia,13,Nikola VLASIC,MF,190,Ball-Winning Midfielder,Box-to-Box Midfielder,5.0,8.0,27.0,29.0,29.0,75.0,82.0,40.0,73.0,89.0,80.0,25.0,MOSTAFA ZICO
+Croatia,14,Ivan PERISIC,FW,360,Winger,False Nine,85.0,84.0,19.0,37.0,40.0,61.0,19.0,100.0,70.0,44.0,5.0,68.0,RYAN MENDES
+Croatia,15,Mario PASALIC,MF,121,Box-to-Box Midfielder,Pivote,39.0,31.0,18.0,14.0,88.0,73.0,9.0,48.0,79.0,40.0,51.0,57.0,Tomas SOUCEK
+Croatia,16,Martin BATURINA,MF,324,Trequartista,Box-to-Box Midfielder,15.0,8.0,88.0,32.0,38.0,11.0,70.0,42.0,71.0,83.0,86.0,48.0,NUNO DA COSTA
+Croatia,17,Petar SUCIC,MF,288,Mezzala,Box-to-Box Midfielder,42.0,35.0,73.0,76.0,87.0,91.0,90.0,13.0,22.0,71.0,87.0,53.0,Fabian RIEDER
+Curaçao,3,Jurien GAARI,DF,167,Stopper,,10.0,25.0,18.0,34.0,23.0,82.0,59.0,54.0,30.0,17.0,21.0,40.0,HASSAN ALTAMBAKTI
+Curaçao,5,Sherel FLORANUS,DF,270,Full-Back,Full-Back,24.0,65.0,31.0,30.0,54.0,92.0,90.0,61.0,41.0,78.0,48.0,63.0,Marvin SENAYA
+Curaçao,7,Juninho BACUNA,MF,255,Ball-Winning Midfielder,Box-to-Box Midfielder,16.0,33.0,99.0,4.0,23.0,87.0,91.0,88.0,56.0,72.0,91.0,81.0,Miguel ALMIRON
+Curaçao,8,Livano COMENENCIA,MF,236,Ball-Winning Midfielder,Box-to-Box Midfielder,12.0,17.0,71.0,19.0,38.0,58.0,67.0,95.0,52.0,45.0,51.0,74.0,Saman GHODDOS
+Curaçao,9,Juergen LOCADIA,FW,238,Target Man,Pressing Forward,36.0,17.0,15.0,14.0,6.0,8.0,28.0,73.0,77.0,90.0,80.0,25.0,Erling HAALAND
+Curaçao,10,Leandro BACUNA,MF,270,Trequartista,Pivote,48.0,56.0,82.0,9.0,1.0,54.0,63.0,48.0,60.0,43.0,27.0,18.0,Thomas PARTEY
+Curaçao,18,Armando OBISPO,DF,270,Stopper,Pivote,13.0,38.0,31.0,7.0,1.0,31.0,31.0,90.0,59.0,23.0,21.0,5.0,Joel ORDONEZ
+Curaçao,20,Joshua BRENET,DF,180,Wing-Back,Full-Back,13.0,60.0,92.0,65.0,53.0,80.0,95.0,71.0,28.0,98.0,69.0,88.0,Amar DEDIC
+Curaçao,21,Tahith CHONG,MF,249,Box-to-Box Midfielder,Ball-Winning Midfielder,8.0,25.0,99.0,56.0,8.0,13.0,86.0,2.0,49.0,81.0,51.0,81.0,LAROS DUARTE
+Curaçao,24,Deveron FONVILLE,DF,243,Full-Back,Wing-Back,4.0,10.0,93.0,10.0,47.0,85.0,87.0,39.0,12.0,77.0,48.0,62.0,Amar DEDIC
+Czechia,3,Tomas HOLES,DF,154,Full-Back,Stopper,27.0,54.0,68.0,14.0,61.0,50.0,73.0,90.0,22.0,8.0,46.0,57.0,Junior ALONSO
+Czechia,4,Robin HRANAC,DF,270,Stopper,Pivote,29.0,7.0,4.0,2.0,41.0,56.0,48.0,12.0,60.0,57.0,21.0,2.0,Montassar TALBI
+Czechia,5,Vladimir COUFAL,DF,270,Wing-Back,Full-Back,22.0,46.0,62.0,79.0,94.0,37.0,64.0,0.0,28.0,91.0,90.0,81.0,Marcus HOLMGREN PEDERSEN
+Czechia,7,Ladislav KREJCI,DF,270,Full-Back,Libero,66.0,94.0,10.0,47.0,66.0,71.0,47.0,22.0,95.0,12.0,44.0,52.0,Alessandro CIRCATI
+Czechia,9,Adam HLOZEK,FW,157,Pressing Forward,,23.0,34.0,63.0,14.0,83.0,53.0,79.0,23.0,75.0,67.0,80.0,30.0,Patrik SCHICK
+Czechia,10,Patrik SCHICK,FW,180,Pressing Forward,Target Man,19.0,22.0,30.0,12.0,55.0,35.0,83.0,25.0,74.0,76.0,80.0,27.0,Mohamed TOURE
+Czechia,12,Lukas CERV,MF,165,Ball-Winning Midfielder,Pivote,11.0,13.0,61.0,40.0,2.0,47.0,13.0,87.0,2.0,3.0,51.0,28.0,ASSIM MADIBO
+Czechia,15,Pavel SULC,FW,189,Winger,Carrilero,53.0,35.0,54.0,72.0,81.0,82.0,84.0,95.0,59.0,47.0,46.0,89.0,ALI JASIM
+Czechia,17,Lukas PROVOD,MF,121,Ball-Winning Midfielder,Trequartista,36.0,42.0,73.0,41.0,93.0,45.0,55.0,59.0,79.0,99.0,51.0,57.0,Morgan ROGERS
+Czechia,18,Michal SADILEK,MF,183,Carrilero,Pivote,47.0,61.0,2.0,32.0,94.0,15.0,83.0,11.0,32.0,55.0,51.0,57.0,MAURICIO
+Czechia,20,Jaroslav ZELENY,DF,125,Wing-Back,Full-Back,17.0,12.0,84.0,49.0,85.0,19.0,89.0,24.0,17.0,90.0,69.0,74.0,Liberato CACACE
+Czechia,22,Tomas SOUCEK,MF,136,Pivote,Box-to-Box Midfielder,21.0,36.0,2.0,6.0,73.0,20.0,37.0,63.0,93.0,45.0,51.0,68.0,Thalente MBATHA
+Czechia,24,Alexandr SOJKA,MF,143,Box-to-Box Midfielder,Carrilero,46.0,57.0,63.0,55.0,98.0,38.0,97.0,85.0,28.0,50.0,82.0,99.0,Ngalayel MUKAU
+Côte d'Ivoire,3,Ghislain KONAN,DF,270,Full-Back,Full-Back,55.0,89.0,94.0,64.0,54.0,55.0,83.0,37.0,10.0,75.0,69.0,94.0,NUNO MENDES
+Côte d'Ivoire,5,Wilfried SINGO,DF,171,Wing-Back,Libero,51.0,88.0,93.0,50.0,30.0,72.0,52.0,80.0,78.0,73.0,46.0,52.0,Alex FREEMAN
+Côte d'Ivoire,7,Odilon KOSSOUNOU,DF,271,Stopper,Libero,54.0,32.0,10.0,2.0,29.0,29.0,9.0,21.0,25.0,66.0,21.0,42.0,Jerome OPOKU
+Côte d'Ivoire,8,Franck KESSIE,MF,347,Box-to-Box Midfielder,Carrilero,63.0,64.0,31.0,33.0,62.0,33.0,56.0,13.0,25.0,55.0,51.0,53.0,Michal SADILEK
+Côte d'Ivoire,9,Ange-Yoan BONNY,FW,236,Pressing Forward,Target Man,10.0,14.0,16.0,19.0,37.0,49.0,86.0,78.0,56.0,97.0,80.0,10.0,Iqraam RAYNERS
+Côte d'Ivoire,11,Yan DIOMANDE,FW,332,Winger,False Nine,86.0,83.0,90.0,43.0,19.0,85.0,55.0,67.0,41.0,6.0,33.0,83.0,Amad DIALLO
+Côte d'Ivoire,15,Amad DIALLO,FW,184,Inside Forward,Inside Forward,83.0,79.0,89.0,70.0,70.0,77.0,26.0,75.0,4.0,20.0,46.0,98.0,Antonio NUSA
+Côte d'Ivoire,17,Guela DOUE,DF,278,Full-Back,Wing-Back,63.0,79.0,71.0,77.0,68.0,86.0,76.0,78.0,66.0,76.0,69.0,81.0,Piero HINCAPIE
+Côte d'Ivoire,18,Ibrahim SANGARE,MF,268,Pivote,Regista,82.0,87.0,28.0,7.0,35.0,97.0,52.0,92.0,75.0,17.0,10.0,2.0,MOHANAD LASHIN
+Côte d'Ivoire,19,Nicolas PEPE,FW,236,Winger,Winger,90.0,72.0,68.0,83.0,50.0,94.0,68.0,34.0,82.0,19.0,37.0,70.0,Yan DIOMANDE
+Côte d'Ivoire,20,Emmanuel AGBADOU,DF,270,Stopper,Libero,60.0,35.0,21.0,26.0,11.0,58.0,45.0,68.0,91.0,18.0,21.0,30.0,Isak HIEN
+Côte d'Ivoire,26,Christ Inao OULAI,MF,208,Mezzala,Mezzala,72.0,76.0,94.0,31.0,11.0,92.0,66.0,60.0,77.0,26.0,51.0,62.0,Jhon ARIAS
+Ecuador,3,Piero HINCAPIE,DF,341,Wing-Back,Full-Back,56.0,41.0,80.0,80.0,77.0,96.0,72.0,33.0,83.0,83.0,69.0,88.0,Stefan POSCH
+Ecuador,4,Joel ORDONEZ,DF,225,Stopper,Pivote,39.0,19.0,50.0,5.0,25.0,50.0,37.0,76.0,68.0,24.0,21.0,22.0,Armando OBISPO
+Ecuador,6,Willian PACHO,DF,360,Stopper,Libero,73.0,38.0,51.0,33.0,5.0,32.0,44.0,64.0,85.0,60.0,21.0,11.0,Isak HIEN
+Ecuador,9,John YEBOAH,FW,315,Winger,False Nine,72.0,64.0,61.0,34.0,20.0,81.0,5.0,43.0,27.0,14.0,5.0,89.0,Crysencio SUMMERVILLE
+Ecuador,13,Enner VALENCIA,FW,290,Poacher,Target Man,12.0,10.0,23.0,28.0,3.0,27.0,21.0,8.0,59.0,66.0,80.0,56.0,Brian BROBBEY
+Ecuador,15,Pedro VITE,MF,360,Mezzala,Mezzala,94.0,96.0,30.0,95.0,55.0,89.0,40.0,26.0,83.0,27.0,51.0,42.0,Lewis FERGUSON
+Ecuador,19,Gonzalo PLATA,FW,360,False Nine,Mezzala,83.0,78.0,74.0,59.0,65.0,57.0,61.0,62.0,45.0,6.0,80.0,56.0,Julian ALVAREZ
+Ecuador,20,Nilson ANGULO,FW,218,Winger,False Nine,79.0,83.0,93.0,18.0,63.0,94.0,61.0,27.0,53.0,30.0,5.0,89.0,Brian CIPENGA
+Ecuador,21,Alan FRANCO,MF,254,Pivote,Pivote,69.0,85.0,29.0,5.0,17.0,55.0,6.0,88.0,86.0,79.0,2.0,94.0,LEE Gihyuk
+Ecuador,23,Moises CAICEDO,MF,360,Regista,Libero,93.0,89.0,23.0,40.0,20.0,77.0,12.0,66.0,45.0,25.0,51.0,44.0,Nabil BENTALEB
+Egypt,2,YASSER IBRAHIM,DF,466,Stopper,Pivote,57.0,18.0,37.0,55.0,44.0,71.0,32.0,77.0,90.0,63.0,21.0,14.0,Shoja KHALILZADEH
+Egypt,3,MOHAMED HANY,DF,480,Full-Back,Wing-Back,64.0,60.0,75.0,83.0,43.0,59.0,69.0,62.0,39.0,61.0,69.0,58.0,Nahuel MOLINA
+Egypt,5,RAMY RABIA,DF,368,Stopper,Libero,74.0,51.0,63.0,65.0,46.0,54.0,36.0,69.0,86.0,52.0,21.0,16.0,Chris RICHARDS
+Egypt,7,TREZEGUET,FW,161,False Nine,Winger,94.0,73.0,76.0,61.0,100.0,52.0,23.0,99.0,29.0,23.0,17.0,39.0,Leandro TROSSARD
+Egypt,8,EMAM ASHOUR,MF,366,Mezzala,Mezzala,66.0,40.0,87.0,90.0,31.0,16.0,15.0,53.0,65.0,61.0,76.0,54.0,Junya ITO
+Egypt,10,MOHAMED SALAH,FW,428,False Nine,Trequartista,66.0,63.0,59.0,53.0,29.0,14.0,58.0,28.0,57.0,28.0,32.0,22.0,SON Heungmin
+Egypt,11,MOSTAFA ZICO,MF,375,Box-to-Box Midfielder,Ball-Winning Midfielder,5.0,10.0,21.0,51.0,85.0,84.0,76.0,43.0,72.0,96.0,90.0,41.0,Daizen MAEDA
+Egypt,12,HAISSEM HASSAN,FW,126,Winger,Trequartista,68.0,97.0,97.0,86.0,64.0,19.0,48.0,41.0,37.0,1.0,17.0,48.0,RAFAEL LEAO
+Egypt,13,AHMED FATOUH,DF,268,Full-Back,Wing-Back,76.0,93.0,74.0,73.0,92.0,65.0,65.0,5.0,32.0,34.0,69.0,47.0,Ferdi KADIOGLU
+Egypt,14,HAMDY FATHY,MF,242,Pivote,Regista,63.0,29.0,8.0,9.0,16.0,68.0,49.0,81.0,94.0,60.0,2.0,29.0,KEVIN PINA
+Egypt,15,KARIM HAFEZ,DF,172,Full-Back,Wing-Back,72.0,58.0,61.0,73.0,80.0,91.0,66.0,10.0,46.0,17.0,69.0,60.0,Marcos LLORENTE
+Egypt,17,MOHANAD LASHIN,MF,360,Pivote,Regista,62.0,65.0,23.0,25.0,36.0,99.0,61.0,89.0,85.0,10.0,10.0,16.0,Ibrahim SANGARE
+Egypt,19,MARAWAN ATTIA,MF,435,Regista,Pivote,93.0,97.0,11.0,74.0,83.0,63.0,62.0,91.0,12.0,25.0,18.0,23.0,PEDRI
+Egypt,22,OMAR MARMOUSH,FW,326,Inside Forward,Inside Forward,45.0,62.0,68.0,67.0,18.0,26.0,28.0,21.0,26.0,37.0,80.0,24.0,Kylian MBAPPE
+England,2,Ezri KONSA,DF,647,Libero,Regista,88.0,68.0,42.0,63.0,24.0,27.0,53.0,20.0,49.0,29.0,42.0,26.0,Marc GUEHI
+England,3,Nico OREILLY,DF,461,Wing-Back,Full-Back,35.0,26.0,80.0,94.0,78.0,65.0,81.0,29.0,54.0,10.0,69.0,48.0,Reece JAMES
+England,4,Declan RICE,MF,560,Regista,Libero,73.0,78.0,22.0,62.0,21.0,9.0,19.0,21.0,18.0,31.0,10.0,12.0,Luka MODRIC
+England,5,John STONES,DF,331,Libero,Libero,56.0,24.0,27.0,44.0,15.0,4.0,20.0,56.0,75.0,36.0,21.0,13.0,Grant HANLEY
+England,6,Marc GUEHI,DF,663,Libero,Regista,91.0,72.0,57.0,45.0,21.0,2.0,13.0,31.0,56.0,33.0,21.0,12.0,Ezri KONSA
+England,7,Bukayo SAKA,FW,357,Winger,Winger,57.0,54.0,73.0,22.0,71.0,86.0,4.0,69.0,21.0,48.0,29.0,65.0,Thapelo MASEKO
+England,8,Elliot ANDERSON,MF,634,Regista,Pivote,81.0,81.0,18.0,81.0,43.0,88.0,33.0,80.0,97.0,18.0,10.0,22.0,Aurelien TCHOUAMENI
+England,9,Harry KANE,FW,654,Target Man,Pressing Forward,17.0,56.0,21.0,8.0,32.0,28.0,50.0,63.0,67.0,8.0,80.0,10.0,Edin DZEKO
+England,10,Jude BELLINGHAM,MF,617,Box-to-Box Midfielder,Mezzala,29.0,33.0,86.0,99.0,60.0,29.0,65.0,31.0,50.0,69.0,78.0,8.0,Ismael SAIBARI
+England,11,Marcus RASHFORD,FW,222,Inside Forward,Winger,92.0,94.0,79.0,94.0,86.0,26.0,22.0,17.0,24.0,50.0,29.0,62.0,Arda GULER
+England,17,Morgan ROGERS,MF,336,Trequartista,Wing-Back,26.0,26.0,78.0,73.0,94.0,52.0,79.0,27.0,81.0,88.0,76.0,35.0,Benjamin NYGREN
+England,18,Anthony GORDON,FW,399,Winger,False Nine,57.0,81.0,87.0,68.0,37.0,77.0,57.0,79.0,9.0,22.0,17.0,36.0,Jeremy DOKU
+England,20,Noni MADUEKE,FW,288,Winger,Winger,70.0,77.0,82.0,86.0,21.0,58.0,8.0,64.0,40.0,49.0,17.0,46.0,RAFAEL LEAO
+England,21,Eberechi EZE,MF,209,Trequartista,Trequartista,49.0,39.0,85.0,27.0,49.0,0.0,47.0,24.0,19.0,64.0,51.0,57.0,John McGINN
+England,24,Reece JAMES,DF,318,Full-Back,Carrilero,65.0,45.0,54.0,99.0,51.0,73.0,75.0,44.0,52.0,7.0,69.0,54.0,Nico OREILLY
+England,25,Djed SPENCE,DF,403,Wing-Back,Full-Back,39.0,69.0,91.0,90.0,62.0,90.0,90.0,72.0,15.0,35.0,69.0,56.0,Jean-Kevin DUVERNE
+England,26,Jarell QUANSAH,DF,198,Stopper,Stopper,50.0,51.0,15.0,45.0,40.0,89.0,58.0,11.0,66.0,42.0,69.0,62.0,HUSAM ABUDAHAB
+France,3,Lucas DIGNE,DF,465,Full-Back,Carrilero,67.0,76.0,34.0,66.0,64.0,17.0,55.0,41.0,75.0,93.0,69.0,50.0,Theo HERNANDEZ
+France,4,Dayot UPAMECANO,DF,661,Libero,Regista,75.0,89.0,27.0,51.0,28.0,61.0,34.0,53.0,57.0,28.0,21.0,16.0,David ALABA
+France,5,Jules KOUNDE,DF,603,Full-Back,Wing-Back,62.0,77.0,61.0,89.0,82.0,54.0,73.0,48.0,55.0,85.0,69.0,55.0,Marc CUCURELLA
+France,6,Manu KONE,MF,386,Libero,Trequartista,79.0,64.0,70.0,10.0,19.0,60.0,10.0,30.0,54.0,14.0,10.0,21.0,Thomas PARTEY
+France,7,Ousmane DEMBELE,FW,596,False Nine,Winger,94.0,91.0,46.0,26.0,35.0,41.0,71.0,10.0,16.0,11.0,22.0,43.0,Michael OLISE
+France,8,Aurelien TCHOUAMENI,MF,360,Pivote,Regista,81.0,66.0,5.0,64.0,55.0,74.0,11.0,81.0,92.0,9.0,10.0,22.0,Elliot ANDERSON
+France,10,Kylian MBAPPE,FW,699,Inside Forward,Trequartista,72.0,86.0,91.0,89.0,2.0,18.0,15.0,13.0,12.0,24.0,80.0,10.0,OMAR MARMOUSH
+France,11,Michael OLISE,FW,651,Trequartista,Winger,99.0,99.0,77.0,77.0,89.0,72.0,54.0,46.0,23.0,3.0,23.0,23.0,Arda GULER
+France,12,Bradley BARCOLA,FW,384,Winger,Inside Forward,61.0,57.0,80.0,24.0,12.0,91.0,17.0,74.0,63.0,77.0,17.0,38.0,Ruben VARGAS
+France,14,Adrien RABIOT,MF,585,Regista,Libero,72.0,83.0,49.0,38.0,31.0,58.0,19.0,68.0,90.0,60.0,10.0,13.0,Nicolas RASKIN
+France,17,William SALIBA,DF,480,Stopper,Libero,71.0,6.0,24.0,32.0,11.0,27.0,3.0,69.0,65.0,44.0,21.0,10.0,John STONES
+France,19,Theo HERNANDEZ,DF,255,Full-Back,Wing-Back,62.0,83.0,73.0,68.0,71.0,48.0,71.0,18.0,70.0,81.0,69.0,50.0,AHMED FATOUH
+France,20,Desire DOUE,FW,399,Winger,Winger,92.0,92.0,90.0,72.0,88.0,88.0,89.0,94.0,46.0,9.0,17.0,38.0,Dani OLMO
+France,24,Rayan CHERKI,MF,123,Trequartista,Trequartista,95.0,81.0,87.0,58.0,100.0,51.0,100.0,12.0,2.0,59.0,82.0,5.0,Azzedine OUNAHI
+France,26,Maxence LACROIX,DF,240,Stopper,Pivote,52.0,43.0,65.0,20.0,49.0,70.0,44.0,54.0,86.0,22.0,21.0,8.0,Isak HIEN
+Germany,2,Antonio RUEDIGER,DF,262,Libero,Regista,99.0,86.0,11.0,3.0,22.0,10.0,6.0,32.0,79.0,11.0,21.0,8.0,Aymeric LAPORTE
+Germany,4,Jonathan TAH,DF,373,Libero,Regista,99.0,88.0,59.0,39.0,40.0,20.0,26.0,34.0,17.0,56.0,21.0,11.0,Philipp LIENHART
+Germany,5,Aleksandar PAVLOVIC,MF,274,Regista,Carrilero,99.0,95.0,36.0,78.0,95.0,59.0,24.0,45.0,29.0,12.0,18.0,23.0,Stephen EUSTAQUIO
+Germany,6,Joshua KIMMICH,DF,353,Full-Back,Carrilero,99.0,99.0,32.0,73.0,86.0,41.0,56.0,12.0,39.0,6.0,69.0,59.0,AHMED FATOUH
+Germany,7,Kai HAVERTZ,FW,355,False Nine,Pressing Forward,71.0,25.0,38.0,82.0,85.0,46.0,26.0,57.0,94.0,40.0,56.0,20.0,Lawrence SHANKLAND
+Germany,10,Jamal MUSIALA,MF,271,Box-to-Box Midfielder,Mezzala,33.0,28.0,99.0,91.0,50.0,67.0,55.0,14.0,12.0,59.0,77.0,20.0,Ibrahim MAZA
+Germany,15,Nico SCHLOTTERBECK,DF,135,Libero,Full-Back,96.0,99.0,71.0,47.0,44.0,85.0,6.0,74.0,99.0,24.0,46.0,46.0,Jan Paul VAN HECKE
+Germany,17,Florian WIRTZ,MF,363,Mezzala,Trequartista,88.0,74.0,96.0,83.0,82.0,39.0,48.0,29.0,27.0,75.0,85.0,55.0,Leroy SANE
+Germany,18,Nathaniel BROWN,DF,283,Wing-Back,Full-Back,34.0,22.0,80.0,99.0,77.0,94.0,68.0,27.0,6.0,79.0,90.0,57.0,Martin EXPERIENCE
+Germany,19,Leroy SANE,MF,328,Mezzala,Box-to-Box Midfielder,67.0,25.0,96.0,53.0,51.0,23.0,30.0,41.0,9.0,83.0,85.0,70.0,Andreas SCHJELDERUP
+Germany,23,Felix NMECHA,MF,272,Mezzala,Mezzala,51.0,54.0,86.0,42.0,53.0,93.0,18.0,68.0,79.0,73.0,18.0,44.0,Malik TILLMAN
+Germany,26,Deniz UNDAV,FW,149,Pressing Forward,Poacher,37.0,26.0,11.0,2.0,31.0,48.0,23.0,2.0,14.0,87.0,80.0,10.0,Marko ARNAUTOVIC
+Ghana,3,Caleb YIRENKYI,MF,264,Ball-Winning Midfielder,Pressing Forward,13.0,7.0,16.0,11.0,71.0,37.0,84.0,46.0,2.0,87.0,51.0,51.0,Ngalayel MUKAU
+Ghana,4,Jonas ADJETEY,DF,225,Stopper,Pivote,49.0,19.0,25.0,42.0,57.0,38.0,30.0,79.0,33.0,61.0,21.0,31.0,Ali NEMATI
+Ghana,5,Thomas PARTEY,MF,270,Libero,Pivote,65.0,67.0,66.0,2.0,7.0,39.0,14.0,50.0,30.0,9.0,20.0,11.0,Manu KONE
+Ghana,7,Abdul FATAWU,FW,129,Winger,Pressing Forward,24.0,71.0,99.0,31.0,95.0,54.0,63.0,87.0,4.0,28.0,,,Jeremy DOKU
+Ghana,8,Kwasi SIBO,MF,249,Ball-Winning Midfielder,Ball-Winning Midfielder,27.0,20.0,13.0,4.0,50.0,41.0,66.0,37.0,50.0,4.0,51.0,73.0,ABDULLAH ALKHAIBARI
+Ghana,9,Jordan AYEW,FW,304,Pressing Forward,Target Man,18.0,12.0,18.0,15.0,53.0,70.0,97.0,36.0,78.0,45.0,80.0,23.0,Patrik SCHICK
+Ghana,11,Antoine SEMENYO,MF,360,Ball-Winning Midfielder,Box-to-Box Midfielder,2.0,4.0,83.0,13.0,9.0,36.0,60.0,3.0,81.0,91.0,96.0,84.0,Jose Luis RODRIGUEZ
+Ghana,14,Gideon MENSAH,DF,360,Full-Back,Wing-Back,41.0,64.0,47.0,50.0,45.0,71.0,70.0,50.0,55.0,21.0,69.0,78.0,HUSAM ABUDAHAB
+Ghana,15,Elisha OWUSU,MF,151,Ball-Winning Midfielder,Pivote,33.0,13.0,46.0,11.0,60.0,56.0,39.0,76.0,26.0,48.0,23.0,28.0,Damian BOBADILLA
+Ghana,18,Jerome OPOKU,DF,270,Stopper,Libero,27.0,16.0,31.0,7.0,13.0,14.0,2.0,22.0,42.0,39.0,21.0,30.0,Odilon KOSSOUNOU
+Ghana,19,Inaki WILLIAMS,FW,128,Winger,Poacher,28.0,40.0,28.0,17.0,11.0,25.0,46.0,11.0,4.0,96.0,26.0,98.0,Ben GANNON-DOAK
+Ghana,22,Kamaldeen SULEMANA,FW,129,Winger,False Nine,46.0,74.0,86.0,62.0,59.0,83.0,92.0,39.0,17.0,8.0,26.0,73.0,Jeremy DOKU
+Ghana,23,Derrick LUCKASSEN,DF,180,Libero,Stopper,79.0,60.0,4.0,2.0,2.0,18.0,4.0,22.0,81.0,14.0,21.0,40.0,Jhon LUCUMI
+Ghana,26,Marvin SENAYA,DF,280,Wing-Back,Ball-Winning Midfielder,11.0,20.0,78.0,57.0,64.0,98.0,92.0,73.0,50.0,62.0,69.0,96.0,Juan Jose CACERES
+Haiti,2,Carlens ARCUS,DF,145,Full-Back,Wing-Back,26.0,12.0,40.0,72.0,94.0,91.0,78.0,10.0,5.0,91.0,69.0,88.0,Jorge SANCHEZ
+Haiti,4,Ricardo ADE,DF,270,Stopper,Libero,40.0,61.0,41.0,5.0,35.0,27.0,37.0,71.0,64.0,45.0,21.0,10.0,Hannes DELCROIX
+Haiti,5,Hannes DELCROIX,DF,270,Stopper,Libero,58.0,71.0,10.0,2.0,38.0,39.0,18.0,87.0,63.0,24.0,21.0,23.0,Ricardo ADE
+Haiti,8,Martin EXPERIENCE,DF,270,Wing-Back,Full-Back,23.0,21.0,85.0,91.0,96.0,100.0,92.0,53.0,28.0,88.0,69.0,81.0,Silvan WIDMER
+Haiti,10,Jean-Ricner BELLEGARDE,MF,261,Mezzala,Trequartista,55.0,67.0,62.0,43.0,45.0,53.0,35.0,42.0,24.0,42.0,51.0,43.0,Erik LIRA
+Haiti,15,Ruben PROVIDENCE,FW,223,Winger,Pressing Forward,39.0,26.0,75.0,50.0,36.0,74.0,88.0,70.0,39.0,32.0,5.0,85.0,Josue CASIMIR
+Haiti,17,Danley JEAN JACQUES,MF,260,Pivote,Ball-Winning Midfielder,44.0,53.0,40.0,16.0,73.0,90.0,23.0,87.0,55.0,19.0,51.0,45.0,Andres CUBAS
+Haiti,18,Wilson ISIDOR,FW,188,Pressing Forward,Target Man,6.0,48.0,19.0,16.0,75.0,10.0,74.0,72.0,77.0,53.0,80.0,61.0,Ismaila SARR
+Haiti,20,Frantzdy PIERROT,FW,142,Target Man,Target Man,8.0,1.0,25.0,6.0,63.0,6.0,25.0,91.0,99.0,92.0,80.0,27.0,Gabriel AVALOS
+Haiti,21,Josue CASIMIR,FW,182,Winger,Pressing Forward,58.0,59.0,48.0,39.0,67.0,89.0,76.0,66.0,60.0,58.0,5.0,98.0,Ali AHMED
+Haiti,22,Jean-Kevin DUVERNE,DF,170,Wing-Back,Full-Back,21.0,27.0,90.0,78.0,65.0,87.0,96.0,74.0,2.0,27.0,46.0,58.0,Djed SPENCE
+IR Iran,4,Shoja KHALILZADEH,DF,270,Stopper,Pivote,47.0,28.0,10.0,28.0,16.0,78.0,29.0,94.0,88.0,39.0,21.0,5.0,YASSER IBRAHIM
+IR Iran,5,Milad MOHAMMADI,DF,204,Wing-Back,Full-Back,18.0,36.0,95.0,71.0,95.0,95.0,83.0,26.0,45.0,94.0,69.0,88.0,Martin EXPERIENCE
+IR Iran,6,Saeid EZATOLAHI,MF,265,Pivote,Ball-Winning Midfielder,28.0,55.0,30.0,9.0,24.0,81.0,36.0,98.0,99.0,10.0,51.0,37.0,CASEMIRO
+IR Iran,8,Mohammad MOHEBBI,MF,246,Ball-Winning Midfielder,Box-to-Box Midfielder,14.0,9.0,26.0,36.0,85.0,42.0,94.0,61.0,99.0,90.0,88.0,87.0,Connor METCALFE
+IR Iran,9,Mehdi TAREMI,FW,260,Pressing Forward,Winger,54.0,30.0,59.0,34.0,66.0,43.0,59.0,58.0,97.0,42.0,46.0,33.0,Chris WOOD
+IR Iran,13,Hossein KANANI,DF,135,Stopper,Full-Back,2.0,9.0,38.0,2.0,12.0,37.0,50.0,95.0,37.0,69.0,21.0,44.0,Jose CANALE
+IR Iran,14,Saman GHODDOS,MF,211,Ball-Winning Midfielder,Box-to-Box Midfielder,18.0,31.0,56.0,5.0,49.0,82.0,74.0,85.0,58.0,48.0,51.0,82.0,Livano COMENENCIA
+IR Iran,19,Ali NEMATI,DF,270,Stopper,Ball-Winning Midfielder,36.0,16.0,41.0,24.0,71.0,44.0,29.0,85.0,68.0,54.0,21.0,38.0,Jonas ADJETEY
+IR Iran,23,Ramin REZAEIAN,DF,270,Wing-Back,Full-Back,14.0,65.0,56.0,99.0,98.0,51.0,90.0,1.0,42.0,27.0,92.0,94.0,Josip STANISIC
+Iraq,3,HUSSEIN ALI,DF,163,Wing-Back,Full-Back,2.0,6.0,64.0,70.0,52.0,24.0,56.0,29.0,12.0,100.0,69.0,65.0,Yan VALERY
+Iraq,4,ZAID TAHSEEN,DF,150,Stopper,,27.0,45.0,19.0,22.0,46.0,13.0,14.0,52.0,23.0,36.0,21.0,20.0,ABDULELAH ALAMRI
+Iraq,5,AKAM HASHIM,DF,270,Libero,Libero,53.0,37.0,90.0,12.0,15.0,32.0,9.0,97.0,21.0,27.0,21.0,12.0,Nathan NGOY
+Iraq,8,IBRAHIM BAYESH,MF,237,Ball-Winning Midfielder,Box-to-Box Midfielder,3.0,7.0,91.0,34.0,28.0,57.0,94.0,57.0,91.0,98.0,72.0,78.0,Nico GONZALEZ
+Iraq,9,ALI ALHAMADI,FW,181,Pressing Forward,Box-to-Box Midfielder,32.0,11.0,32.0,75.0,80.0,79.0,51.0,55.0,83.0,59.0,80.0,61.0,Ricardo PEPI
+Iraq,11,AHMED QASEM,FW,123,Winger,Pressing Forward,11.0,21.0,2.0,46.0,92.0,72.0,100.0,41.0,49.0,93.0,11.0,71.0,ODEH FAKHOURY
+Iraq,14,ZIDANE IQBAL,MF,188,Mezzala,Trequartista,79.0,76.0,81.0,84.0,52.0,53.0,40.0,16.0,20.0,17.0,74.0,20.0,Azzedine OUNAHI
+Iraq,16,AMIR ALAMMARI,MF,248,Pivote,Regista,56.0,72.0,8.0,23.0,36.0,61.0,16.0,83.0,49.0,28.0,27.0,26.0,Marko STAMENIC
+Iraq,17,ALI JASIM,FW,131,Winger,Carrilero,54.0,66.0,41.0,45.0,94.0,90.0,77.0,92.0,4.0,21.0,33.0,73.0,Pavel SULC
+Iraq,23,MERCHAS DOSKI,DF,270,Wing-Back,Full-Back,47.0,73.0,87.0,80.0,65.0,99.0,76.0,46.0,2.0,41.0,69.0,66.0,Djed SPENCE
+Japan,2,Yukinari SUGAWARA,DF,145,Wing-Back,,40.0,51.0,40.0,71.0,87.0,28.0,84.0,67.0,82.0,85.0,97.0,74.0,Aziz BEHICH
+Japan,3,Shogo TANIGUCHI,DF,231,Stopper,Libero,54.0,20.0,24.0,29.0,7.0,5.0,5.0,88.0,49.0,73.0,21.0,2.0,William SALIBA
+Japan,4,Kou ITAKURA,DF,129,Stopper,Libero,94.0,7.0,4.0,63.0,9.0,7.0,1.0,66.0,94.0,59.0,21.0,2.0,Willian PACHO
+Japan,7,Ao TANAKA,MF,192,Mezzala,Regista,95.0,79.0,55.0,86.0,27.0,98.0,59.0,59.0,43.0,4.0,51.0,62.0,LUCAS PAQUETA
+Japan,10,Ritsu DOAN,MF,281,Winger,Carrilero,29.0,23.0,35.0,28.0,27.0,40.0,73.0,75.0,37.0,91.0,74.0,97.0,Habib DIARRA
+Japan,11,Daizen MAEDA,MF,246,Ball-Winning Midfielder,Box-to-Box Midfielder,2.0,1.0,59.0,41.0,91.0,74.0,95.0,58.0,34.0,97.0,96.0,91.0,Abbosbek FAYZULLAEV
+Japan,13,Keito NAKAMURA,MF,310,Box-to-Box Midfielder,Box-to-Box Midfielder,31.0,32.0,76.0,66.0,55.0,22.0,51.0,16.0,34.0,86.0,51.0,89.0,Maxi ARAUJO
+Japan,14,Junya ITO,MF,216,Inside Forward,Inside Forward,35.0,34.0,95.0,91.0,16.0,5.0,64.0,55.0,47.0,76.0,96.0,99.0,Maxi ARAUJO
+Japan,15,Daichi KAMADA,MF,331,Regista,Regista,73.0,68.0,13.0,89.0,18.0,52.0,50.0,28.0,5.0,37.0,74.0,70.0,Rodrigo DE PAUL
+Japan,18,Ayase UEDA,FW,325,Target Man,Poacher,3.0,13.0,22.0,64.0,21.0,23.0,90.0,4.0,85.0,66.0,80.0,10.0,DAILON LIVRAMENTO
+Japan,21,Hiroki ITO,DF,360,Full-Back,Carrilero,55.0,76.0,26.0,63.0,29.0,66.0,28.0,51.0,47.0,20.0,69.0,78.0,Nathan AKE
+Japan,22,Takehiro TOMIYASU,DF,184,Full-Back,Libero,78.0,94.0,60.0,58.0,39.0,61.0,51.0,73.0,90.0,1.0,69.0,99.0,Gustaf LAGERBIELKE
+Japan,24,Kaishu SANO,MF,270,Carrilero,Box-to-Box Midfielder,52.0,38.0,37.0,55.0,44.0,33.0,64.0,58.0,68.0,29.0,51.0,68.0,ABDULLAH ALKHAIBARI
+Jordan,3,ABDALLAH NASIB,DF,261,Full-Back,Stopper,16.0,80.0,12.0,25.0,20.0,40.0,55.0,95.0,61.0,1.0,69.0,81.0,Rustam ASHURMATOV
+Jordan,4,HUSAM ABUDAHAB,DF,180,Stopper,Carrilero,10.0,69.0,4.0,30.0,50.0,95.0,68.0,63.0,49.0,31.0,69.0,99.0,Sherel FLORANUS
+Jordan,5,YAZAN ALARAB,DF,270,Stopper,Ball-Winning Midfielder,19.0,25.0,82.0,9.0,14.0,78.0,18.0,88.0,92.0,72.0,44.0,14.0,Noussair MAZRAOUI
+Jordan,8,NOOR ALRAWABDEH,MF,270,Pivote,Pivote,38.0,62.0,72.0,22.0,96.0,78.0,99.0,45.0,7.0,27.0,51.0,68.0,Ngalayel MUKAU
+Jordan,9,ALI OLWAN,FW,270,Pressing Forward,Box-to-Box Midfielder,27.0,39.0,72.0,11.0,73.0,17.0,96.0,22.0,51.0,37.0,53.0,67.0,Julio ENCISO
+Jordan,10,MOUSA ALTAMARI,FW,218,Pressing Forward,Pressing Forward,22.0,41.0,66.0,35.0,23.0,32.0,74.0,14.0,53.0,74.0,56.0,51.0,Darwin NUNEZ
+Jordan,11,ODEH FAKHOURY,FW,147,Winger,Pressing Forward,14.0,27.0,45.0,80.0,96.0,55.0,97.0,26.0,32.0,52.0,56.0,50.0,Jonathan DAVID
+Jordan,13,MAHMOUD ALMARDI,FW,130,Winger,Inside Forward,60.0,77.0,71.0,88.0,99.0,92.0,99.0,31.0,4.0,50.0,46.0,98.0,RAPHINHA
+Jordan,20,MOHANNAD ABUTAHA,MF,265,Ball-Winning Midfielder,Winger,22.0,34.0,77.0,17.0,64.0,84.0,78.0,96.0,60.0,88.0,51.0,95.0,Saman GHODDOS
+Jordan,21,NIZAR ALRASHDAN,MF,256,Ball-Winning Midfielder,Box-to-Box Midfielder,19.0,24.0,79.0,12.0,39.0,86.0,91.0,82.0,73.0,52.0,51.0,57.0,Saman GHODDOS
+Jordan,23,EHSAN HADDAD,DF,262,Wing-Back,Ball-Winning Midfielder,5.0,15.0,61.0,60.0,80.0,84.0,89.0,70.0,6.0,55.0,97.0,81.0,Aziz BEHICH
+Korea Republic,2,LEE Hanbeom,DF,270,Full-Back,Carrilero,84.0,58.0,30.0,56.0,68.0,85.0,46.0,59.0,95.0,12.0,69.0,94.0,Alessandro CIRCATI
+Korea Republic,3,LEE Gihyuk,MF,270,Regista,Pivote,96.0,87.0,20.0,14.0,25.0,7.0,1.0,91.0,99.0,40.0,2.0,91.0,Alan FRANCO
+Korea Republic,4,KIM Minjae,DF,245,Libero,Stopper,97.0,39.0,46.0,38.0,39.0,8.0,18.0,43.0,80.0,61.0,21.0,2.0,Kou ITAKURA
+Korea Republic,6,HWANG Inbeom,MF,264,Regista,Mezzala,94.0,83.0,32.0,91.0,27.0,17.0,26.0,34.0,55.0,12.0,51.0,60.0,Fabian RUIZ
+Korea Republic,7,SON Heungmin,FW,171,Inside Forward,Poacher,74.0,51.0,50.0,79.0,24.0,3.0,36.0,28.0,4.0,46.0,80.0,10.0,OMAR MARMOUSH
+Korea Republic,8,PAIK Seungho,MF,206,Regista,Mezzala,85.0,72.0,6.0,89.0,10.0,3.0,3.0,71.0,70.0,5.0,51.0,64.0,HWANG Inbeom
+Korea Republic,18,OH Hyeongyu,FW,128,Target Man,Poacher,25.0,7.0,57.0,66.0,41.0,44.0,43.0,11.0,87.0,74.0,80.0,10.0,Ayase UEDA
+Korea Republic,19,LEE Kangin,MF,270,Mezzala,Trequartista,70.0,70.0,93.0,82.0,0.0,7.0,44.0,2.0,45.0,36.0,96.0,95.0,Junya ITO
+Korea Republic,22,SEOL Youngwoo,DF,251,Wing-Back,Full-Back,38.0,13.0,45.0,83.0,85.0,24.0,60.0,3.0,7.0,98.0,97.0,81.0,Aziz BEHICH
+Mexico,2,Jorge SANCHEZ,DF,349,Wing-Back,Full-Back,16.0,28.0,79.0,87.0,91.0,80.0,80.0,42.0,7.0,90.0,69.0,78.0,Liberato CACACE
+Mexico,3,Cesar MONTES,DF,315,Stopper,Libero,51.0,47.0,9.0,16.0,4.0,6.0,3.0,73.0,78.0,71.0,21.0,37.0,Issa DIOP
+Mexico,4,Edson ALVAREZ,DF,239,Full-Back,Regista,70.0,74.0,36.0,92.0,78.0,89.0,54.0,20.0,56.0,7.0,21.0,36.0,KARIM HAFEZ
+Mexico,5,Johan VASQUEZ,DF,360,Stopper,Stopper,72.0,34.0,44.0,39.0,61.0,12.0,4.0,51.0,83.0,26.0,21.0,44.0,RUBEN DIAS
+Mexico,6,Erik LIRA,MF,346,Pivote,Pivote,67.0,68.0,26.0,38.0,33.0,62.0,24.0,36.0,16.0,22.0,10.0,2.0,Frenkie DE JONG
+Mexico,7,Luis ROMO,MF,268,Carrilero,Box-to-Box Midfielder,35.0,50.0,2.0,77.0,65.0,35.0,20.0,44.0,67.0,68.0,51.0,65.0,Tijjani REIJNDERS
+Mexico,9,Raul JIMENEZ,FW,320,Target Man,Target Man,37.0,47.0,12.0,55.0,8.0,34.0,19.0,34.0,95.0,60.0,80.0,10.0,Romelu LUKAKU
+Mexico,15,Israel REYES,DF,200,Full-Back,Carrilero,41.0,52.0,4.0,66.0,73.0,7.0,30.0,72.0,70.0,37.0,90.0,32.0,Grant HANLEY
+Mexico,16,Julian QUINONES,FW,414,Winger,Carrilero,69.0,67.0,37.0,84.0,66.0,29.0,69.0,44.0,48.0,30.0,46.0,95.0,Ferran TORRES
+Mexico,19,Gilberto MORA,MF,215,Trequartista,Wing-Back,37.0,39.0,88.0,94.0,62.0,11.0,64.0,3.0,19.0,65.0,51.0,60.0,Ibrahim MAZA
+Mexico,23,Jesus GALLARDO,DF,372,Wing-Back,Full-Back,31.0,43.0,83.0,84.0,50.0,49.0,70.0,77.0,61.0,59.0,69.0,99.0,Aaron WAN-BISSAKA
+Mexico,25,Roberto ALVARADO,FW,430,Winger,False Nine,91.0,92.0,44.0,54.0,33.0,47.0,3.0,92.0,26.0,12.0,46.0,82.0,Thiago ALMADA
+Mexico,26,Brian GUTIERREZ,MF,198,Box-to-Box Midfielder,Carrilero,17.0,28.0,54.0,88.0,64.0,27.0,45.0,18.0,42.0,72.0,51.0,62.0,Tijjani REIJNDERS
+Morocco,2,Achraf HAKIMI,DF,570,Wing-Back,Full-Back,90.0,67.0,98.0,94.0,62.0,76.0,59.0,5.0,29.0,60.0,69.0,56.0,Rayan AIT-NOURI
+Morocco,3,Noussair MAZRAOUI,DF,477,Full-Back,Stopper,61.0,49.0,81.0,13.0,5.0,56.0,41.0,86.0,84.0,67.0,49.0,45.0,YAZAN ALARAB
+Morocco,4,Sofyan AMRABAT,MF,145,Pivote,Regista,84.0,84.0,15.0,45.0,80.0,93.0,27.0,62.0,55.0,8.0,10.0,22.0,Nicolas RASKIN
+Morocco,6,Ayyoub BOUADDI,MF,384,Pivote,Regista,80.0,37.0,77.0,53.0,37.0,82.0,30.0,46.0,27.0,30.0,10.0,19.0,Neil EL AYNAOUI
+Morocco,7,Chemsdine TALBI,MF,176,Trequartista,Box-to-Box Midfielder,18.0,5.0,82.0,60.0,89.0,9.0,53.0,55.0,24.0,93.0,78.0,38.0,Martin BATURINA
+Morocco,8,Azzedine OUNAHI,MF,438,Mezzala,Trequartista,83.0,84.0,92.0,95.0,57.0,8.0,89.0,4.0,18.0,42.0,82.0,7.0,Ibrahim MAZA
+Morocco,9,Soufiane RAHIMI,FW,157,Inside Forward,Winger,44.0,48.0,60.0,92.0,100.0,87.0,77.0,80.0,79.0,86.0,,,Ricardo PEPI
+Morocco,10,Brahim DIAZ,FW,462,Trequartista,False Nine,78.0,70.0,79.0,48.0,19.0,56.0,41.0,30.0,8.0,17.0,17.0,47.0,Kerim ALAJBEGOVIC
+Morocco,11,Ismael SAIBARI,MF,385,False Nine,Wing-Back,9.0,3.0,69.0,97.0,76.0,25.0,83.0,9.0,70.0,94.0,96.0,4.0,Jude BELLINGHAM
+Morocco,14,Issa DIOP,DF,477,Libero,Stopper,77.0,50.0,13.0,11.0,4.0,1.0,11.0,85.0,58.0,37.0,21.0,19.0,Cesar MONTES
+Morocco,18,Chadi RIAD,DF,346,Stopper,Full-Back,71.0,11.0,65.0,62.0,35.0,33.0,27.0,45.0,51.0,64.0,21.0,7.0,William SALIBA
+Morocco,23,Bilal EL KHANNOUSS,MF,466,Trequartista,Mezzala,58.0,59.0,81.0,27.0,14.0,30.0,42.0,12.0,48.0,82.0,86.0,30.0,Antoine SEMENYO
+Morocco,24,Neil EL AYNAOUI,MF,563,Pivote,False Nine,90.0,63.0,40.0,82.0,48.0,88.0,8.0,76.0,33.0,34.0,10.0,17.0,Manuel UGARTE
+Morocco,25,Redouane HALHAL,DF,180,Libero,Stopper,73.0,62.0,44.0,11.0,19.0,49.0,1.0,4.0,93.0,55.0,21.0,12.0,Sebastian CACERES
+Morocco,26,Anass SALAH EDDINE,DF,211,Full-Back,Libero,90.0,56.0,14.0,58.0,25.0,68.0,59.0,10.0,34.0,13.0,69.0,49.0,Ezri KONSA
+Netherlands,4,Virgil VAN DIJK,DF,390,Libero,Regista,95.0,66.0,28.0,19.0,2.0,3.0,2.0,33.0,85.0,52.0,21.0,24.0,Marc GUEHI
+Netherlands,5,Nathan AKE,DF,170,Full-Back,Full-Back,82.0,79.0,18.0,48.0,12.0,34.0,46.0,84.0,11.0,2.0,69.0,88.0,Tim REAM
+Netherlands,6,Jan Paul VAN HECKE,DF,390,Libero,Regista,97.0,95.0,28.0,24.0,22.0,63.0,50.0,49.0,94.0,30.0,42.0,51.0,Nico SCHLOTTERBECK
+Netherlands,8,Ryan GRAVENBERCH,MF,347,Mezzala,Mezzala,27.0,43.0,76.0,33.0,4.0,22.0,2.0,39.0,41.0,57.0,51.0,71.0,Yasin AYARI
+Netherlands,11,Cody GAKPO,FW,371,Winger,Inside Forward,52.0,63.0,57.0,13.0,17.0,15.0,46.0,46.0,71.0,62.0,46.0,94.0,Inaki WILLIAMS
+Netherlands,14,Tijjani REIJNDERS,MF,202,Carrilero,Box-to-Box Midfielder,23.0,29.0,15.0,99.0,26.0,3.0,9.0,9.0,8.0,70.0,51.0,74.0,Brian GUTIERREZ
+Netherlands,15,Micky VAN DE VEN,DF,266,Full-Back,Full-Back,30.0,23.0,68.0,10.0,14.0,66.0,97.0,15.0,37.0,74.0,90.0,99.0,STEVEN MOREIRA
+Netherlands,18,Donyell MALEN,FW,187,Inside Forward,Winger,28.0,31.0,83.0,49.0,10.0,17.0,11.0,6.0,52.0,68.0,53.0,67.0,Enner VALENCIA
+Netherlands,19,Brian BROBBEY,FW,226,Poacher,Target Man,2.0,9.0,9.0,42.0,3.0,7.0,20.0,14.0,70.0,94.0,80.0,10.0,Romelu LUKAKU
+Netherlands,21,Frenkie DE JONG,MF,331,Regista,Libero,85.0,79.0,32.0,46.0,12.0,72.0,22.0,45.0,18.0,6.0,23.0,14.0,Manuel UGARTE
+Netherlands,22,Denzel DUMFRIES,DF,390,Wing-Back,Full-Back,33.0,17.0,70.0,59.0,61.0,22.0,69.0,27.0,77.0,98.0,89.0,78.0,Yan VALERY
+Netherlands,24,Crysencio SUMMERVILLE,FW,253,Winger,Inside Forward,50.0,82.0,65.0,23.0,28.0,73.0,30.0,54.0,41.0,35.0,46.0,80.0,John YEBOAH
+New Zealand,2,Tim PAYNE,DF,227,Full-Back,Wing-Back,17.0,55.0,37.0,38.0,67.0,64.0,79.0,61.0,13.0,78.0,69.0,69.0,HOMAM AHMED
+New Zealand,5,Michael BOXALL,DF,206,Stopper,Libero,57.0,34.0,60.0,34.0,22.0,68.0,24.0,99.0,68.0,41.0,21.0,18.0,ALI LAJAMI
+New Zealand,6,Joe BELL,MF,244,Pivote,Carrilero,70.0,50.0,18.0,36.0,77.0,63.0,43.0,70.0,74.0,9.0,27.0,32.0,Aurelien TCHOUAMENI
+New Zealand,8,Marko STAMENIC,MF,270,Pivote,Pivote,74.0,80.0,37.0,31.0,43.0,79.0,18.0,92.0,45.0,27.0,27.0,27.0,AMIR ALAMMARI
+New Zealand,9,Chris WOOD,FW,270,Target Man,Pressing Forward,26.0,24.0,12.0,41.0,46.0,12.0,39.0,16.0,97.0,71.0,80.0,35.0,Raul JIMENEZ
+New Zealand,10,Sarpreet SINGH,MF,211,Carrilero,Carrilero,26.0,15.0,52.0,90.0,79.0,6.0,92.0,67.0,76.0,75.0,72.0,80.0,Connor METCALFE
+New Zealand,11,Elijah JUST,MF,265,Winger,Mezzala,28.0,61.0,89.0,85.0,82.0,55.0,87.0,47.0,23.0,73.0,72.0,79.0,Agustin CANOBBIO
+New Zealand,13,Liberato CACACE,DF,223,Wing-Back,Full-Back,19.0,37.0,86.0,81.0,85.0,45.0,82.0,44.0,20.0,92.0,69.0,67.0,Jorge SANCHEZ
+New Zealand,16,Finn SURMAN,DF,270,Stopper,Full-Back,50.0,63.0,47.0,62.0,53.0,43.0,26.0,98.0,48.0,69.0,21.0,20.0,ALI LAJAMI
+New Zealand,20,Callum McCOWATT,MF,160,Pressing Forward,Box-to-Box Midfielder,69.0,37.0,36.0,93.0,93.0,73.0,58.0,5.0,89.0,71.0,96.0,62.0,Benjamin NYGREN
+Norway,3,Kristoffer AJER,DF,480,Libero,Libero,60.0,39.0,73.0,43.0,34.0,28.0,11.0,87.0,95.0,39.0,21.0,41.0,Derek CORNELIUS
+Norway,4,Leo OSTIGARD,DF,144,Libero,Stopper,78.0,81.0,20.0,33.0,68.0,30.0,5.0,20.0,91.0,49.0,21.0,44.0,GABRIEL MAGALHAES
+Norway,5,David MOLLER WOLFE,DF,433,Wing-Back,Full-Back,28.0,54.0,73.0,86.0,63.0,52.0,61.0,16.0,48.0,65.0,69.0,84.0,Marc CUCURELLA
+Norway,6,Patrick BERG,MF,444,Pivote,Pivote,34.0,18.0,52.0,37.0,83.0,50.0,59.0,63.0,17.0,54.0,23.0,43.0,Elisha OWUSU
+Norway,7,Alexander SORLOTH,FW,341,Winger,Carrilero,67.0,46.0,58.0,40.0,54.0,39.0,8.0,37.0,90.0,68.0,46.0,92.0,Cody GAKPO
+Norway,8,Sander BERGE,MF,480,Regista,Pivote,96.0,88.0,7.0,29.0,53.0,14.0,16.0,73.0,51.0,11.0,10.0,11.0,Nabil BENTALEB
+Norway,9,Erling HAALAND,FW,465,Poacher,Target Man,2.0,6.0,28.0,2.0,5.0,2.0,14.0,74.0,90.0,94.0,80.0,10.0,Juergen LOCADIA
+Norway,10,Martin ODEGAARD,MF,471,Mezzala,Carrilero,91.0,75.0,60.0,94.0,89.0,25.0,70.0,8.0,10.0,37.0,51.0,46.0,Enzo FERNANDEZ
+Norway,14,Fredrik AURSNES,MF,302,Pivote,Pivote,71.0,86.0,24.0,81.0,86.0,85.0,15.0,64.0,88.0,69.0,16.0,74.0,Sebastian BERHALTER
+Norway,16,Marcus HOLMGREN PEDERSEN,DF,235,Wing-Back,Full-Back,33.0,29.0,66.0,68.0,91.0,49.0,76.0,3.0,20.0,78.0,69.0,99.0,Vladimir COUFAL
+Norway,17,Torbjorn HEGGEM,DF,444,Full-Back,Full-Back,76.0,44.0,58.0,61.0,44.0,24.0,20.0,32.0,35.0,34.0,21.0,39.0,Jack HENDRY
+Norway,20,Antonio NUSA,FW,319,Winger,Inside Forward,50.0,69.0,94.0,57.0,46.0,63.0,30.0,70.0,28.0,14.0,46.0,83.0,Amad DIALLO
+Norway,21,Andreas SCHJELDERUP,MF,251,Box-to-Box Midfielder,Ball-Winning Midfielder,39.0,26.0,89.0,44.0,59.0,60.0,27.0,23.0,32.0,82.0,96.0,99.0,Jose Luis RODRIGUEZ
+Norway,22,Oscar BOBB,MF,222,Mezzala,Mezzala,55.0,18.0,90.0,80.0,75.0,71.0,87.0,32.0,17.0,78.0,96.0,87.0,Agustin CANOBBIO
+Norway,26,Julian RYERSON,FW,226,Full-Back,False Nine,99.0,99.0,39.0,2.0,27.0,93.0,13.0,86.0,23.0,19.0,5.0,89.0,Roberto ALVARADO
+Panama,2,Cesar BLACKMAN,DF,180,Wing-Back,Full-Back,30.0,3.0,88.0,86.0,18.0,82.0,79.0,9.0,76.0,82.0,97.0,88.0,Amir MURILLO
+Panama,3,Jose CORDOBA,DF,270,Stopper,Stopper,75.0,53.0,31.0,36.0,57.0,60.0,12.0,38.0,26.0,42.0,21.0,2.0,Jack HENDRY
+Panama,6,Cristian MARTINEZ,MF,243,Ball-Winning Midfielder,Box-to-Box Midfielder,20.0,14.0,48.0,20.0,46.0,80.0,51.0,23.0,65.0,90.0,96.0,91.0,Jose Luis RODRIGUEZ
+Panama,7,Jose Luis RODRIGUEZ,MF,235,Ball-Winning Midfielder,Box-to-Box Midfielder,4.0,6.0,85.0,24.0,18.0,69.0,54.0,1.0,35.0,92.0,96.0,95.0,Antoine SEMENYO
+Panama,11,Edgar Yoel BARCENAS,MF,251,Winger,Winger,42.0,49.0,68.0,60.0,41.0,8.0,32.0,17.0,91.0,36.0,51.0,64.0,Jefferson LERMA
+Panama,13,Jiovany RAMOS,DF,167,Full-Back,Libero,82.0,92.0,88.0,41.0,51.0,98.0,52.0,8.0,46.0,30.0,69.0,88.0,MERCHAS DOSKI
+Panama,14,Carlos HARVEY,DF,268,Wing-Back,Full-Back,20.0,29.0,89.0,83.0,90.0,90.0,54.0,15.0,72.0,5.0,97.0,38.0,Niko SIGUR
+Panama,16,Andres ANDRADE,DF,270,Full-Back,Carrilero,73.0,99.0,4.0,82.0,59.0,88.0,48.0,82.0,93.0,19.0,69.0,94.0,Takehiro TOMIYASU
+Panama,17,Jose FAJARDO,FW,155,Pressing Forward,,7.0,15.0,2.0,33.0,92.0,100.0,86.0,24.0,31.0,95.0,80.0,10.0,Ante BUDIMIR
+Panama,23,Amir MURILLO,DF,270,Wing-Back,Full-Back,24.0,47.0,97.0,85.0,80.0,79.0,84.0,21.0,66.0,88.0,97.0,81.0,Sergino DEST
+Paraguay,2,Gustavo VELAZQUEZ,DF,243,Stopper,Full-Back,11.0,26.0,12.0,16.0,6.0,12.0,47.0,63.0,73.0,50.0,21.0,36.0,Omar ALDERETE
+Paraguay,3,Omar ALDERETE,DF,322,Stopper,Pivote,7.0,20.0,20.0,7.0,7.0,1.0,1.0,88.0,74.0,67.0,21.0,25.0,Gustavo VELAZQUEZ
+Paraguay,4,Juan Jose CACERES,DF,440,Full-Back,Ball-Winning Midfielder,6.0,36.0,85.0,33.0,55.0,100.0,93.0,93.0,77.0,74.0,69.0,71.0,Marvin SENAYA
+Paraguay,6,Junior ALONSO,DF,391,Full-Back,Ball-Winning Midfielder,7.0,35.0,23.0,6.0,39.0,63.0,98.0,83.0,24.0,18.0,69.0,68.0,AYOUB ALOUI
+Paraguay,8,Diego GOMEZ,MF,308,Ball-Winning Midfielder,Pivote,22.0,27.0,53.0,15.0,57.0,98.0,77.0,95.0,95.0,46.0,30.0,44.0,MOHANAD LASHIN
+Paraguay,10,Miguel ALMIRON,MF,288,Ball-Winning Midfielder,Box-to-Box Midfielder,7.0,10.0,92.0,17.0,19.0,86.0,73.0,65.0,56.0,63.0,71.0,83.0,Juninho BACUNA
+Paraguay,11,MAURICIO,MF,172,Box-to-Box Midfielder,Ball-Winning Midfielder,36.0,22.0,31.0,44.0,84.0,34.0,82.0,17.0,59.0,62.0,,,Michal SADILEK
+Paraguay,13,Jose CANALE,DF,159,Stopper,,2.0,7.0,4.0,17.0,7.0,43.0,35.0,94.0,32.0,82.0,21.0,15.0,Hossein KANANI
+Paraguay,14,Andres CUBAS,MF,480,Ball-Winning Midfielder,Ball-Winning Midfielder,8.0,16.0,4.0,2.0,47.0,99.0,72.0,100.0,47.0,15.0,32.0,52.0,Damian BOBADILLA
+Paraguay,15,Gustavo GOMEZ,DF,480,Stopper,Pivote,2.0,1.0,4.0,2.0,3.0,9.0,10.0,91.0,56.0,90.0,21.0,6.0,Jose CANALE
+Paraguay,16,Damian BOBADILLA,MF,190,Ball-Winning Midfielder,Pressing Forward,2.0,1.0,2.0,2.0,81.0,94.0,75.0,98.0,2.0,38.0,51.0,36.0,Andres CUBAS
+Paraguay,19,Julio ENCISO,FW,388,Pressing Forward,Box-to-Box Midfielder,26.0,28.0,83.0,10.0,72.0,69.0,90.0,38.0,54.0,16.0,58.0,34.0,ALI OLWAN
+Paraguay,21,Gabriel AVALOS,FW,142,Pressing Forward,Poacher,21.0,38.0,2.0,4.0,70.0,48.0,27.0,85.0,99.0,100.0,80.0,56.0,Frantzdy PIERROT
+Paraguay,23,Matias GALARZA,MF,390,Ball-Winning Midfielder,Box-to-Box Midfielder,16.0,14.0,53.0,8.0,58.0,100.0,56.0,79.0,42.0,80.0,71.0,80.0,Saman GHODDOS
+Portugal,2,NELSON SEMEDO,DF,125,Full-Back,Wing-Back,83.0,99.0,95.0,90.0,97.0,10.0,78.0,6.0,17.0,53.0,,,Ferdi KADIOGLU
+Portugal,3,RUBEN DIAS,DF,360,Libero,Pivote,79.0,71.0,26.0,17.0,58.0,15.0,31.0,60.0,93.0,29.0,21.0,15.0,Derek CORNELIUS
+Portugal,7,CRISTIANO RONALDO,FW,441,Poacher,Target Man,41.0,33.0,8.0,47.0,1.0,12.0,2.0,18.0,25.0,43.0,80.0,10.0,Romelu LUKAKU
+Portugal,8,BRUNO FERNANDES,MF,422,Trequartista,Mezzala,75.0,82.0,47.0,82.0,33.0,45.0,95.0,35.0,66.0,63.0,82.0,5.0,Kevin DE BRUYNE
+Portugal,11,JOAO FELIX,FW,205,False Nine,Winger,59.0,72.0,81.0,94.0,38.0,97.0,73.0,82.0,55.0,32.0,17.0,37.0,Anthony GORDON
+Portugal,13,RENATO VEIGA,DF,450,Libero,Regista,87.0,82.0,56.0,22.0,37.0,19.0,40.0,52.0,71.0,68.0,21.0,9.0,Nico ELVEDI
+Portugal,15,JOAO NEVES,MF,391,Pivote,Regista,76.0,59.0,43.0,71.0,67.0,65.0,85.0,25.0,37.0,51.0,10.0,21.0,Martin ODEGAARD
+Portugal,17,RAFAEL LEAO,FW,154,Inside Forward,Inside Forward,95.0,96.0,99.0,61.0,45.0,16.0,12.0,61.0,4.0,17.0,17.0,39.0,HAISSEM HASSAN
+Portugal,18,PEDRO NETO,FW,352,Winger,Winger,88.0,68.0,66.0,70.0,28.0,30.0,16.0,15.0,39.0,51.0,17.0,44.0,Kenan YILDIZ
+Portugal,20,JOAO CANCELO,DF,314,Full-Back,Full-Back,63.0,57.0,92.0,85.0,73.0,64.0,74.0,58.0,22.0,68.0,69.0,55.0,Rayan AIT-NOURI
+Portugal,23,VITINHA,MF,381,Regista,False Nine,99.0,97.0,67.0,67.0,34.0,20.0,35.0,7.0,9.0,19.0,10.0,15.0,Enzo FERNANDEZ
+Portugal,25,NUNO MENDES,DF,398,Wing-Back,Libero,80.0,78.0,99.0,74.0,16.0,77.0,64.0,19.0,24.0,76.0,69.0,50.0,Achraf HAKIMI
+Portugal,26,FRANCISCO CONCEICAO,FW,125,Winger,Winger,97.0,61.0,92.0,85.0,97.0,50.0,12.0,77.0,4.0,69.0,,,TREZEGUET
+Qatar,2,PEDRO MIGUEL,DF,270,Stopper,Ball-Winning Midfielder,5.0,32.0,52.0,20.0,5.0,47.0,58.0,82.0,28.0,84.0,44.0,47.0,Hossein KANANI
+Qatar,4,ISSA LAYE,DF,270,Ball-Winning Midfielder,Full-Back,12.0,4.0,43.0,28.0,41.0,21.0,43.0,55.0,64.0,4.0,92.0,45.0,Gabriel GUDMUNDSSON
+Qatar,5,JASSEM GABER,DF,150,Wing-Back,Full-Back,2.0,1.0,4.0,89.0,72.0,99.0,99.0,17.0,62.0,26.0,93.0,46.0,MOHAMMED ABU ALSHAMAT
+Qatar,8,EDMILSON JUNIOR,FW,213,Winger,Pressing Forward,31.0,57.0,42.0,23.0,32.0,66.0,21.0,84.0,33.0,79.0,36.0,76.0,Dan NDOYE
+Qatar,11,AKRAM AFIF,FW,239,Trequartista,Trequartista,81.0,94.0,55.0,30.0,4.0,14.0,10.0,29.0,20.0,18.0,39.0,45.0,Lionel MESSI
+Qatar,13,AYOUB ALOUI,DF,150,Full-Back,Wing-Back,2.0,9.0,19.0,44.0,34.0,67.0,86.0,97.0,33.0,59.0,69.0,65.0,Junior ALONSO
+Qatar,14,HOMAM AHMED,DF,121,Stopper,Ball-Winning Midfielder,4.0,30.0,46.0,49.0,69.0,75.0,98.0,90.0,18.0,99.0,69.0,61.0,SULTAN ALBRAKE
+Qatar,16,BOUALEM KHOUKHI,DF,270,Stopper,Libero,29.0,44.0,21.0,22.0,2.0,48.0,17.0,100.0,52.0,15.0,21.0,27.0,Michael BOXALL
+Qatar,18,SULTAN ALBRAKE,DF,140,Full-Back,Wing-Back,7.0,11.0,4.0,70.0,90.0,36.0,93.0,92.0,2.0,85.0,69.0,74.0,HOMAM AHMED
+Qatar,20,AHMED FATHY,MF,151,Pivote,Pivote,40.0,15.0,2.0,25.0,74.0,56.0,77.0,94.0,11.0,20.0,10.0,2.0,Elisha OWUSU
+Qatar,23,ASSIM MADIBO,MF,130,Ball-Winning Midfielder,Stopper,10.0,9.0,44.0,2.0,15.0,43.0,74.0,100.0,13.0,1.0,74.0,4.0,AHMED FATHY
+Saudi Arabia,3,ALI LAJAMI,DF,148,Stopper,,34.0,27.0,35.0,13.0,36.0,53.0,10.0,100.0,69.0,50.0,21.0,2.0,Michael BOXALL
+Saudi Arabia,4,ABDULELAH ALAMRI,DF,240,Stopper,Libero,23.0,39.0,12.0,33.0,28.0,15.0,38.0,70.0,32.0,64.0,21.0,25.0,ZAID TAHSEEN
+Saudi Arabia,5,HASSAN ALTAMBAKTI,DF,213,Stopper,Pivote,22.0,27.0,51.0,18.0,32.0,59.0,43.0,66.0,30.0,20.0,21.0,25.0,Jurien GAARI
+Saudi Arabia,6,NASSER ALDAWSARI,MF,207,Carrilero,Winger,60.0,48.0,84.0,47.0,97.0,94.0,75.0,93.0,69.0,14.0,51.0,47.0,Richard RIOS
+Saudi Arabia,7,MUSAB ALJUWAYR,MF,153,Trequartista,Box-to-Box Midfielder,59.0,47.0,60.0,67.0,91.0,36.0,100.0,1.0,10.0,76.0,90.0,78.0,Fabian RIEDER
+Saudi Arabia,9,FERAS ALBRIKAN,FW,240,Pressing Forward,Target Man,39.0,32.0,14.0,9.0,52.0,59.0,98.0,86.0,84.0,70.0,80.0,35.0,Michael GREGORITSCH
+Saudi Arabia,10,SALEM ALDAWSARI,FW,246,Winger,False Nine,70.0,81.0,54.0,46.0,87.0,95.0,80.0,26.0,4.0,73.0,5.0,85.0,Josue CASIMIR
+Saudi Arabia,12,SAUD ABDULHAMID,DF,270,Wing-Back,Full-Back,25.0,50.0,72.0,47.0,70.0,94.0,83.0,28.0,48.0,96.0,69.0,94.0,Ali ABDI
+Saudi Arabia,15,ABDULLAH ALKHAIBARI,MF,180,Pivote,Pressing Forward,21.0,21.0,17.0,13.0,71.0,12.0,69.0,64.0,44.0,7.0,51.0,45.0,Kwasi SIBO
+Saudi Arabia,23,MOHAMED KANNO,MF,225,Pivote,Trequartista,48.0,58.0,41.0,2.0,13.0,65.0,58.0,60.0,97.0,43.0,90.0,50.0,Saeid EZATOLAHI
+Saudi Arabia,24,MOTEB ALHARBI,DF,188,Wing-Back,Full-Back,22.0,41.0,75.0,67.0,83.0,2.0,99.0,39.0,25.0,51.0,69.0,88.0,Jaroslav ZELENY
+Saudi Arabia,26,MOHAMMED ABU ALSHAMAT,DF,135,Wing-Back,,36.0,22.0,21.0,91.0,95.0,93.0,99.0,91.0,26.0,43.0,97.0,74.0,EHSAN HADDAD
+Scotland,3,Andy ROBERTSON,DF,225,Full-Back,Carrilero,76.0,83.0,37.0,68.0,58.0,14.0,77.0,4.0,7.0,58.0,69.0,67.0,Marc CUCURELLA
+Scotland,4,Scott McTOMINAY,MF,270,Box-to-Box Midfielder,Ball-Winning Midfielder,25.0,35.0,62.0,46.0,79.0,5.0,57.0,19.0,68.0,61.0,88.0,31.0,NUNO DA COSTA
+Scotland,5,Grant HANLEY,DF,180,Stopper,Libero,59.0,56.0,4.0,64.0,17.0,2.0,22.0,57.0,72.0,56.0,21.0,21.0,John STONES
+Scotland,7,John McGINN,MF,262,Box-to-Box Midfielder,Box-to-Box Midfielder,4.0,16.0,80.0,6.0,5.0,2.0,53.0,9.0,39.0,74.0,27.0,76.0,Eberechi EZE
+Scotland,10,Che ADAMS,FW,147,Pressing Forward,Target Man,10.0,39.0,2.0,48.0,49.0,39.0,83.0,2.0,86.0,70.0,80.0,56.0,Cyle LARIN
+Scotland,13,Jack HENDRY,DF,270,Libero,Full-Back,74.0,54.0,69.0,52.0,67.0,5.0,19.0,28.0,16.0,28.0,21.0,13.0,Torbjorn HEGGEM
+Scotland,17,Ben GANNON-DOAK,FW,187,Winger,False Nine,56.0,23.0,69.0,39.0,26.0,37.0,53.0,51.0,4.0,65.0,11.0,70.0,Inaki WILLIAMS
+Scotland,19,Lewis FERGUSON,MF,270,Regista,Pivote,87.0,91.0,20.0,99.0,68.0,92.0,26.0,80.0,86.0,11.0,27.0,31.0,Pedro VITE
+Scotland,20,Lawrence SHANKLAND,FW,173,Target Man,Target Man,34.0,16.0,2.0,77.0,51.0,65.0,31.0,52.0,94.0,61.0,80.0,30.0,Federico VINAS
+Scotland,22,Nathan PATTERSON,DF,186,Full-Back,Wing-Back,63.0,59.0,76.0,76.0,56.0,79.0,71.0,5.0,9.0,16.0,69.0,64.0,Marcos LLORENTE
+Senegal,3,Kalidou KOULIBALY,DF,162,Stopper,Libero,43.0,52.0,33.0,40.0,9.0,84.0,39.0,2.0,2.0,22.0,21.0,44.0,Anass SALAH EDDINE
+Senegal,5,Idrissa Gana GUEYE,MF,364,Regista,Libero,86.0,92.0,14.0,36.0,6.0,46.0,22.0,27.0,64.0,21.0,30.0,2.0,Nabil BENTALEB
+Senegal,6,Pathe CISS,MF,181,Regista,Libero,89.0,88.0,28.0,3.0,9.0,2.0,1.0,99.0,46.0,33.0,2.0,68.0,Ellyes SKHIRI
+Senegal,8,Lamine CAMARA,MF,250,Carrilero,Box-to-Box Midfielder,61.0,19.0,58.0,74.0,84.0,55.0,78.0,78.0,64.0,56.0,51.0,82.0,Sarpreet SINGH
+Senegal,10,Sadio MANE,FW,364,Winger,False Nine,77.0,85.0,86.0,51.0,48.0,60.0,45.0,50.0,50.0,54.0,46.0,83.0,Lamine YAMAL
+Senegal,11,Nicolas JACKSON,FW,232,Pressing Forward,Target Man,32.0,44.0,31.0,74.0,77.0,75.0,72.0,63.0,89.0,57.0,80.0,10.0,Ante BUDIMIR
+Senegal,14,Ismail JAKOBS,DF,219,Wing-Back,Full-Back,49.0,31.0,53.0,90.0,99.0,76.0,74.0,46.0,65.0,86.0,69.0,88.0,Daniel MUNOZ
+Senegal,15,Krepin DIATTA,DF,390,Wing-Back,Wing-Back,83.0,78.0,91.0,51.0,63.0,51.0,45.0,6.0,42.0,47.0,69.0,96.0,Achraf HAKIMI
+Senegal,18,Ismaila SARR,FW,367,Pressing Forward,Box-to-Box Midfielder,34.0,32.0,50.0,30.0,82.0,24.0,70.0,48.0,72.0,41.0,56.0,51.0,Wilson ISIDOR
+Senegal,19,Moussa NIAKHATE,DF,390,Libero,Regista,86.0,90.0,40.0,43.0,24.0,3.0,13.0,59.0,78.0,24.0,21.0,37.0,Aymeric LAPORTE
+Senegal,20,Ibrahim MBAYE,FW,154,Winger,Inside Forward,88.0,43.0,85.0,90.0,74.0,40.0,7.0,56.0,83.0,7.0,46.0,80.0,Christian PULISIC
+Senegal,21,Habib DIARRA,MF,144,Box-to-Box Midfielder,Carrilero,31.0,36.0,49.0,59.0,70.0,76.0,76.0,61.0,28.0,87.0,51.0,77.0,Daizen MAEDA
+Senegal,25,El Hadji Malick DIOUF,DF,171,Full-Back,Carrilero,46.0,68.0,17.0,78.0,93.0,69.0,80.0,81.0,53.0,44.0,69.0,74.0,Timothy CASTAGNE
+Senegal,26,Pape GUEYE,MF,236,Box-to-Box Midfielder,Carrilero,80.0,91.0,48.0,54.0,48.0,42.0,17.0,56.0,53.0,35.0,51.0,87.0,Moises CAICEDO
+South Africa,4,Teboho MOKOENA,MF,270,Regista,Mezzala,83.0,93.0,10.0,69.0,29.0,71.0,42.0,51.0,75.0,21.0,27.0,39.0,Pedro VITE
+South Africa,5,Thalente MBATHA,MF,259,Pivote,Carrilero,30.0,51.0,10.0,26.0,66.0,48.0,43.0,84.0,76.0,44.0,23.0,69.0,Tomas SOUCEK
+South Africa,6,Aubrey MODIBA,DF,347,Wing-Back,Full-Back,21.0,31.0,76.0,71.0,59.0,68.0,65.0,29.0,4.0,56.0,69.0,61.0,Jorge SANCHEZ
+South Africa,7,Oswin APPOLLIS,FW,255,Winger,Winger,81.0,80.0,51.0,99.0,91.0,57.0,78.0,52.0,19.0,33.0,29.0,63.0,GABRIEL MARTINELLI
+South Africa,10,Relebohile MOFOKENG,FW,170,Carrilero,Box-to-Box Midfielder,65.0,93.0,5.0,27.0,97.0,97.0,93.0,88.0,28.0,31.0,26.0,20.0,ALI JASIM
+South Africa,12,Thapelo MASEKO,FW,245,Winger,False Nine,35.0,34.0,84.0,29.0,54.0,98.0,33.0,57.0,12.0,63.0,29.0,65.0,Tajon BUCHANAN
+South Africa,13,Sphephelo SITHOLE,MF,229,Pivote,Regista,65.0,60.0,6.0,66.0,74.0,41.0,33.0,89.0,95.0,18.0,20.0,15.0,Aurelien TCHOUAMENI
+South Africa,14,Mbekezeli MBOKAZI,DF,360,Libero,Stopper,66.0,56.0,83.0,15.0,13.0,77.0,49.0,40.0,50.0,47.0,21.0,23.0,Cristian ROMERO
+South Africa,15,Iqraam RAYNERS,FW,161,Pressing Forward,Target Man,15.0,20.0,6.0,56.0,72.0,6.0,91.0,66.0,63.0,99.0,80.0,27.0,Ange-Yoan BONNY
+South Africa,17,Evidence MAKGOPA,FW,214,Pressing Forward,Target Man,12.0,6.0,24.0,7.0,61.0,79.0,42.0,97.0,99.0,88.0,80.0,10.0,Charles DE KETELAERE
+South Africa,20,Khuliso MUDAU,DF,360,Full-Back,Full-Back,46.0,49.0,88.0,51.0,56.0,60.0,77.0,55.0,4.0,95.0,69.0,65.0,Joshua BRENET
+South Africa,21,Ime OKON,DF,360,Libero,Regista,89.0,72.0,30.0,41.0,66.0,5.0,24.0,37.0,72.0,46.0,21.0,26.0,Marc GUEHI
+Spain,5,Marcos LLORENTE,DF,186,Full-Back,Carrilero,92.0,67.0,59.0,77.0,75.0,90.0,66.0,1.0,2.0,63.0,69.0,88.0,Nathan PATTERSON
+Spain,6,Mikel MERINO,MF,193,Carrilero,Mezzala,61.0,65.0,45.0,97.0,100.0,62.0,93.0,66.0,99.0,89.0,51.0,68.0,Morgan ROGERS
+Spain,7,Ferran TORRES,FW,283,Winger,False Nine,61.0,50.0,52.0,99.0,81.0,34.0,56.0,68.0,73.0,57.0,46.0,80.0,Julian QUINONES
+Spain,8,Fabian RUIZ,MF,322,Regista,Regista,97.0,93.0,33.0,99.0,44.0,21.0,31.0,34.0,25.0,38.0,30.0,49.0,Enzo FERNANDEZ
+Spain,10,Dani OLMO,FW,495,Trequartista,Winger,90.0,98.0,70.0,91.0,74.0,67.0,95.0,49.0,37.0,10.0,10.0,46.0,Michael OLISE
+Spain,12,Pedro PORRO,DF,564,Wing-Back,Carrilero,86.0,93.0,55.0,87.0,60.0,73.0,56.0,27.0,39.0,43.0,69.0,72.0,DANILO
+Spain,14,Aymeric LAPORTE,DF,729,Libero,Regista,95.0,98.0,57.0,37.0,20.0,1.0,8.0,18.0,83.0,11.0,21.0,34.0,Moussa NIAKHATE
+Spain,15,Alex BAENA,MF,488,Mezzala,Inside Forward,44.0,41.0,68.0,92.0,26.0,49.0,48.0,29.0,21.0,93.0,92.0,85.0,Maxi ARAUJO
+Spain,16,RODRI,MF,726,Regista,Pivote,99.0,99.0,25.0,76.0,69.0,48.0,1.0,62.0,82.0,6.0,10.0,6.0,Hakan CALHANOGLU
+Spain,19,Lamine YAMAL,FW,615,Inside Forward,False Nine,87.0,76.0,97.0,69.0,10.0,71.0,10.0,42.0,10.0,39.0,38.0,78.0,Sadio MANE
+Spain,20,PEDRI,MF,500,Regista,False Nine,97.0,98.0,66.0,96.0,90.0,68.0,80.0,90.0,38.0,35.0,51.0,59.0,MARAWAN ATTIA
+Spain,21,Mikel OYARZABAL,FW,606,Target Man,Pressing Forward,47.0,42.0,17.0,59.0,30.0,32.0,87.0,60.0,47.0,64.0,80.0,10.0,Ange-Yoan BONNY
+Spain,22,Pau CUBARSI,DF,750,Libero,Regista,96.0,98.0,48.0,54.0,48.0,12.0,2.0,30.0,67.0,45.0,21.0,35.0,Aymeric LAPORTE
+Spain,24,Marc CUCURELLA,DF,750,Full-Back,Carrilero,69.0,57.0,34.0,99.0,72.0,37.0,61.0,7.0,14.0,83.0,69.0,72.0,Nahuel MOLINA
+Sweden,2,Gustaf LAGERBIELKE,DF,360,Full-Back,Libero,61.0,85.0,26.0,35.0,52.0,57.0,57.0,76.0,76.0,2.0,49.0,62.0,Takehiro TOMIYASU
+Sweden,3,Victor LINDELOF,DF,357,Libero,Full-Back,58.0,78.0,45.0,22.0,10.0,22.0,23.0,12.0,44.0,9.0,88.0,53.0,Lisandro MARTINEZ
+Sweden,4,Isak HIEN,DF,217,Stopper,Libero,65.0,13.0,4.0,29.0,8.0,39.0,25.0,41.0,96.0,41.0,21.0,2.0,Willian PACHO
+Sweden,5,Gabriel GUDMUNDSSON,DF,333,Wing-Back,Wing-Back,31.0,33.0,49.0,44.0,42.0,52.0,66.0,68.0,51.0,9.0,91.0,78.0,ISSA LAYE
+Sweden,7,Lucas BERGVALL,MF,179,Pivote,Carrilero,54.0,73.0,47.0,18.0,68.0,61.0,41.0,30.0,66.0,49.0,51.0,40.0,Nathan SALIBA
+Sweden,9,Alexander ISAK,FW,359,Winger,Target Man,42.0,65.0,35.0,36.0,8.0,45.0,39.0,21.0,32.0,56.0,58.0,66.0,Enner VALENCIA
+Sweden,10,Benjamin NYGREN,MF,130,Box-to-Box Midfielder,Carrilero,34.0,30.0,44.0,86.0,99.0,64.0,92.0,10.0,63.0,74.0,77.0,28.0,Morgan ROGERS
+Sweden,11,Anthony ELANGA,FW,216,Inside Forward,Inside Forward,77.0,88.0,62.0,68.0,26.0,1.0,1.0,19.0,13.0,38.0,26.0,98.0,Luis DIAZ
+Sweden,16,Jesper KARLSTROM,MF,140,Pivote,Carrilero,12.0,20.0,27.0,52.0,22.0,45.0,28.0,77.0,88.0,7.0,51.0,26.0,Yasin AYARI
+Sweden,17,Viktor GYOKERES,FW,360,Pressing Forward,Pressing Forward,33.0,41.0,20.0,17.0,39.0,9.0,3.0,59.0,68.0,81.0,80.0,42.0,Erling HAALAND
+Sweden,18,Yasin AYARI,MF,341,Box-to-Box Midfielder,Ball-Winning Midfielder,20.0,32.0,75.0,47.0,10.0,50.0,29.0,51.0,77.0,44.0,51.0,52.0,Ryan GRAVENBERCH
+Sweden,21,Alexander BERNHARDSSON,DF,220,Wing-Back,Ball-Winning Midfielder,8.0,12.0,96.0,53.0,59.0,67.0,95.0,68.0,34.0,95.0,97.0,94.0,Khojiakbar ALIJONOV
+Sweden,24,Elliot STROUD,DF,167,Wing-Back,,6.0,10.0,90.0,61.0,90.0,36.0,97.0,8.0,11.0,68.0,97.0,74.0,Aziz BEHICH
+Switzerland,3,Silvan WIDMER,DF,172,Wing-Back,Full-Back,26.0,22.0,72.0,80.0,96.0,93.0,93.0,79.0,20.0,88.0,69.0,74.0,Martin EXPERIENCE
+Switzerland,4,Nico ELVEDI,DF,600,Libero,Regista,84.0,85.0,82.0,17.0,23.0,13.0,35.0,76.0,73.0,46.0,21.0,27.0,RENATO VEIGA
+Switzerland,5,Manuel AKANJI,DF,600,Libero,Regista,91.0,90.0,66.0,52.0,21.0,34.0,23.0,36.0,57.0,21.0,21.0,24.0,David ALABA
+Switzerland,6,Denis ZAKARIA,MF,360,Pivote,Winger,58.0,45.0,74.0,2.0,9.0,43.0,7.0,50.0,57.0,95.0,2.0,83.0,Alan FRANCO
+Switzerland,7,Breel EMBOLO,FW,503,Target Man,Poacher,14.0,29.0,17.0,21.0,9.0,51.0,37.0,77.0,50.0,89.0,80.0,21.0,Juergen LOCADIA
+Switzerland,8,Remo FREULER,MF,594,Pivote,Regista,64.0,54.0,12.0,72.0,37.0,35.0,38.0,65.0,61.0,30.0,27.0,42.0,PAIK Seungho
+Switzerland,9,Johan MANZAMBI,MF,199,Box-to-Box Midfielder,Wing-Back,13.0,11.0,97.0,79.0,66.0,44.0,85.0,15.0,30.0,84.0,96.0,29.0,Ibrahim MAZA
+Switzerland,10,Granit XHAKA,MF,600,Regista,Mezzala,91.0,99.0,50.0,71.0,36.0,10.0,13.0,36.0,61.0,8.0,23.0,25.0,Hakan CALHANOGLU
+Switzerland,11,Dan NDOYE,FW,410,Pressing Forward,False Nine,40.0,28.0,70.0,25.0,43.0,74.0,48.0,90.0,66.0,86.0,35.0,72.0,EDMILSON JUNIOR
+Switzerland,13,Ricardo RODRIGUEZ,DF,520,Full-Back,Carrilero,59.0,84.0,33.0,59.0,32.0,40.0,51.0,19.0,62.0,81.0,69.0,67.0,Lucas DIGNE
+Switzerland,15,Djibril SOW,MF,254,Carrilero,Box-to-Box Midfielder,32.0,21.0,2.0,50.0,63.0,1.0,18.0,6.0,31.0,66.0,73.0,76.0,Tijjani REIJNDERS
+Switzerland,17,Ruben VARGAS,FW,284,Winger,False Nine,63.0,58.0,78.0,26.0,52.0,86.0,44.0,53.0,42.0,83.0,23.0,75.0,Tajon BUCHANAN
+Switzerland,20,Michel AEBISCHER,MF,156,Carrilero,Box-to-Box Midfielder,53.0,41.0,46.0,88.0,96.0,31.0,62.0,49.0,9.0,70.0,51.0,94.0,Lamine CAMARA
+Switzerland,22,Fabian RIEDER,MF,303,Box-to-Box Midfielder,Ball-Winning Midfielder,15.0,12.0,64.0,75.0,82.0,85.0,97.0,22.0,26.0,81.0,91.0,71.0,Petar SUCIC
+Tunisia,2,Ali ABDI,DF,270,Wing-Back,Full-Back,5.0,2.0,77.0,86.0,73.0,98.0,96.0,14.0,37.0,93.0,69.0,94.0,Martin EXPERIENCE
+Tunisia,3,Montassar TALBI,DF,270,Stopper,Pivote,25.0,2.0,4.0,25.0,27.0,25.0,19.0,57.0,52.0,29.0,21.0,5.0,Axel TUANZEBE
+Tunisia,4,Omar REKIK,DF,180,Stopper,Libero,44.0,76.0,44.0,39.0,49.0,35.0,42.0,78.0,59.0,16.0,21.0,44.0,PICO LOPES
+Tunisia,10,Hannibal MEJBRI,MF,270,Trequartista,Trequartista,46.0,82.0,79.0,73.0,18.0,70.0,80.0,1.0,46.0,65.0,51.0,91.0,Tahith CHONG
+Tunisia,11,Ismael GHARBI,MF,127,Box-to-Box Midfielder,Ball-Winning Midfielder,14.0,1.0,83.0,59.0,47.0,66.0,84.0,56.0,14.0,64.0,51.0,57.0,LAROS DUARTE
+Tunisia,13,Rani KHEDIRA,MF,151,Ball-Winning Midfielder,Pivote,2.0,2.0,2.0,10.0,24.0,40.0,34.0,44.0,26.0,68.0,51.0,78.0,Caleb YIRENKYI
+Tunisia,17,Ellyes SKHIRI,MF,252,Pivote,Regista,41.0,62.0,12.0,12.0,3.0,21.0,5.0,91.0,33.0,26.0,10.0,33.0,Pathe CISS
+Tunisia,20,Yan VALERY,DF,252,Wing-Back,Full-Back,10.0,5.0,76.0,78.0,71.0,57.0,85.0,23.0,63.0,99.0,69.0,81.0,Nicolas TAGLIAFICO
+Tunisia,21,Mohamed Amine BEN HMIDA,DF,203,Stopper,Libero,37.0,85.0,50.0,54.0,18.0,92.0,44.0,96.0,15.0,15.0,21.0,40.0,BOUALEM KHOUKHI
+Tunisia,25,Anis SLIMANE,MF,242,Box-to-Box Midfielder,Carrilero,18.0,24.0,43.0,96.0,63.0,6.0,57.0,73.0,94.0,77.0,82.0,54.0,Sarpreet SINGH
+Türkiye,2,Zeki CELIK,DF,165,Wing-Back,Full-Back,37.0,48.0,63.0,95.0,78.0,83.0,67.0,50.0,76.0,40.0,69.0,65.0,Ismail JAKOBS
+Türkiye,3,Merih DEMIRAL,DF,180,Stopper,Libero,78.0,21.0,62.0,57.0,32.0,20.0,10.0,75.0,99.0,100.0,21.0,18.0,Chris RICHARDS
+Türkiye,6,Orkun KOKCU,MF,154,Regista,Mezzala,64.0,82.0,74.0,93.0,32.0,75.0,7.0,54.0,2.0,55.0,74.0,29.0,ZIDANE IQBAL
+Türkiye,7,Kerem AKTURKOGLU,FW,130,Poacher,Target Man,6.0,3.0,26.0,73.0,48.0,8.0,38.0,2.0,65.0,98.0,80.0,10.0,Folarin BALOGUN
+Türkiye,8,Arda GULER,FW,270,False Nine,Mezzala,99.0,99.0,77.0,99.0,68.0,64.0,9.0,43.0,46.0,1.0,31.0,52.0,Michael OLISE
+Türkiye,10,Hakan CALHANOGLU,MF,180,Regista,False Nine,99.0,99.0,38.0,49.0,67.0,28.0,4.0,22.0,83.0,20.0,10.0,18.0,RODRI
+Türkiye,11,Kenan YILDIZ,FW,219,Trequartista,False Nine,96.0,86.0,88.0,38.0,14.0,28.0,1.0,48.0,22.0,41.0,32.0,69.0,RAFAEL LEAO
+Türkiye,14,Abdulkerim BARDAKCI,DF,266,Libero,Regista,95.0,97.0,66.0,20.0,38.0,81.0,27.0,49.0,82.0,57.0,44.0,31.0,Nico SCHLOTTERBECK
+Türkiye,16,Ismail YUKSEK,MF,141,Pivote,Regista,92.0,78.0,73.0,27.0,7.0,96.0,9.0,93.0,87.0,45.0,10.0,17.0,Xaver SCHLAGER
+Türkiye,20,Ferdi KADIOGLU,DF,160,Full-Back,Regista,99.0,99.0,85.0,99.0,89.0,45.0,27.0,7.0,21.0,58.0,69.0,49.0,Pedro PORRO
+Türkiye,21,Baris Alper YILMAZ,FW,180,Winger,Winger,38.0,61.0,72.0,81.0,60.0,31.0,6.0,7.0,44.0,78.0,39.0,25.0,Kerem AKTURKOGLU
+USA,2,Sergino DEST,DF,299,Wing-Back,Full-Back,12.0,5.0,99.0,96.0,95.0,23.0,94.0,8.0,8.0,95.0,97.0,63.0,Elliot STROUD
+USA,3,Chris RICHARDS,DF,360,Stopper,Pivote,92.0,32.0,16.0,18.0,60.0,29.0,7.0,89.0,97.0,71.0,21.0,4.0,RAMY RABIA
+USA,4,Tyler ADAMS,MF,342,Regista,Pivote,77.0,86.0,19.0,80.0,54.0,59.0,5.0,86.0,82.0,1.0,30.0,9.0,Aurelien TCHOUAMENI
+USA,5,Antonee ROBINSON,DF,350,Wing-Back,Full-Back,68.0,77.0,98.0,96.0,93.0,88.0,63.0,35.0,45.0,65.0,93.0,69.0,Amir MURILLO
+USA,7,Giovanni REYNA,MF,131,Mezzala,Box-to-Box Midfielder,82.0,85.0,59.0,87.0,97.0,13.0,46.0,70.0,62.0,34.0,51.0,57.0,Stephen EUSTAQUIO
+USA,8,Weston McKENNIE,MF,446,Mezzala,Trequartista,55.0,69.0,63.0,79.0,72.0,23.0,21.0,31.0,41.0,86.0,70.0,33.0,Kevin DE BRUYNE
+USA,9,Ricardo PEPI,FW,202,Pressing Forward,Carrilero,30.0,14.0,36.0,92.0,98.0,80.0,63.0,30.0,80.0,72.0,80.0,30.0,ALI ALHAMADI
+USA,10,Christian PULISIC,FW,224,Winger,Winger,80.0,74.0,94.0,97.0,93.0,54.0,32.0,54.0,30.0,13.0,52.0,49.0,HAISSEM HASSAN
+USA,13,Tim REAM,DF,360,Libero,Regista,93.0,97.0,54.0,6.0,30.0,10.0,7.0,80.0,28.0,12.0,49.0,59.0,Stjepan RADELJIC
+USA,14,Sebastian BERHALTER,MF,184,Carrilero,Mezzala,86.0,99.0,29.0,85.0,98.0,82.0,31.0,84.0,96.0,23.0,51.0,68.0,Lewis FERGUSON
+USA,16,Alex FREEMAN,DF,373,Wing-Back,Full-Back,88.0,96.0,98.0,75.0,87.0,80.0,62.0,80.0,92.0,15.0,69.0,70.0,Mathias OLIVERA
+USA,17,Malik TILLMAN,MF,356,Box-to-Box Midfielder,Ball-Winning Midfielder,47.0,55.0,93.0,35.0,72.0,67.0,45.0,69.0,62.0,58.0,30.0,49.0,Liam MILLAR
+USA,20,Folarin BALOGUN,FW,313,Poacher,Target Man,13.0,21.0,43.0,76.0,34.0,20.0,40.0,23.0,36.0,80.0,80.0,42.0,Kerem AKTURKOGLU
+Uruguay,3,Sebastian CACERES,DF,270,Libero,Stopper,69.0,65.0,71.0,26.0,47.0,46.0,42.0,54.0,88.0,54.0,21.0,31.0,RUBEN DIAS
+Uruguay,5,Manuel UGARTE,MF,187,Regista,Libero,84.0,80.0,16.0,64.0,12.0,83.0,12.0,74.0,22.0,24.0,20.0,11.0,Frenkie DE JONG
+Uruguay,6,Rodrigo BENTANCUR,MF,270,Mezzala,Trequartista,74.0,70.0,72.0,68.0,41.0,57.0,36.0,97.0,92.0,50.0,51.0,51.0,Elliot ANDERSON
+Uruguay,8,Federico VALVERDE,MF,237,Box-to-Box Midfielder,Libero,57.0,73.0,55.0,28.0,4.0,19.0,54.0,35.0,16.0,79.0,51.0,75.0,John McGINN
+Uruguay,9,Darwin NUNEZ,FW,155,Pressing Forward,Poacher,21.0,43.0,34.0,10.0,68.0,21.0,94.0,2.0,76.0,100.0,80.0,27.0,Patrik SCHICK
+Uruguay,13,Guillermo VARELA,DF,270,Full-Back,Wing-Back,38.0,62.0,43.0,91.0,84.0,11.0,32.0,58.0,89.0,70.0,69.0,81.0,Alistair JOHNSTON
+Uruguay,14,Agustin CANOBBIO,MF,225,Wing-Back,Box-to-Box Midfielder,17.0,19.0,90.0,87.0,78.0,72.0,89.0,38.0,36.0,95.0,96.0,87.0,Oscar BOBB
+Uruguay,16,Mathias OLIVERA,DF,270,Libero,Full-Back,93.0,81.0,89.0,37.0,92.0,86.0,51.0,34.0,88.0,54.0,21.0,30.0,Alex FREEMAN
+Uruguay,20,Maxi ARAUJO,MF,253,Box-to-Box Midfielder,Inside Forward,6.0,17.0,91.0,70.0,17.0,15.0,50.0,10.0,15.0,99.0,88.0,95.0,Jose Luis RODRIGUEZ
+Uruguay,21,Federico VINAS,FW,193,Target Man,Poacher,16.0,10.0,10.0,74.0,17.0,33.0,41.0,83.0,88.0,55.0,80.0,30.0,Lawrence SHANKLAND
+Uruguay,25,Juan Manuel SANABRIA,MF,205,Carrilero,Pivote,56.0,58.0,9.0,65.0,64.0,69.0,28.0,73.0,29.0,97.0,2.0,99.0,Habib DIARRA
+Uzbekistan,2,Abdukodir KHUSANOV,DF,270,Stopper,Full-Back,14.0,37.0,4.0,7.0,10.0,47.0,28.0,51.0,16.0,66.0,69.0,94.0,PEDRO MIGUEL
+Uzbekistan,3,Khojiakbar ALIJONOV,DF,135,Wing-Back,Ball-Winning Midfielder,8.0,8.0,97.0,28.0,93.0,97.0,99.0,67.0,2.0,97.0,97.0,99.0,Alexander BERNHARDSSON
+Uzbekistan,5,Rustam ASHURMATOV,DF,257,Stopper,Full-Back,37.0,88.0,4.0,15.0,26.0,33.0,49.0,99.0,85.0,0.0,48.0,51.0,PICO LOPES
+Uzbekistan,6,Akmal MOZGOVOY,MF,217,Carrilero,Mezzala,27.0,55.0,42.0,69.0,52.0,12.0,46.0,55.0,2.0,51.0,51.0,62.0,Tijjani REIJNDERS
+Uzbekistan,7,Otabek SHUKUROV,MF,239,Trequartista,Pivote,54.0,77.0,71.0,61.0,34.0,54.0,60.0,78.0,68.0,14.0,51.0,60.0,Tyler ADAMS
+Uzbekistan,13,Sherzod NASRULLAEV,DF,180,Wing-Back,Ball-Winning Midfielder,3.0,2.0,81.0,46.0,82.0,66.0,85.0,17.0,44.0,89.0,97.0,81.0,Elliot STROUD
+Uzbekistan,14,Eldor SHOMURODOV,FW,270,Target Man,Target Man,51.0,45.0,52.0,32.0,30.0,63.0,49.0,61.0,91.0,43.0,80.0,10.0,Raul JIMENEZ
+Uzbekistan,18,Abdulla ABDULLAEV,DF,180,Stopper,Pivote,20.0,46.0,46.0,11.0,31.0,62.0,40.0,95.0,2.0,4.0,21.0,2.0,HASSAN ALTAMBAKTI
+Uzbekistan,19,Azizjon GANIEV,MF,121,Ball-Winning Midfielder,Mezzala,53.0,44.0,34.0,18.0,92.0,95.0,96.0,11.0,15.0,73.0,96.0,99.0,Petar SUCIC
+Uzbekistan,22,Abbosbek FAYZULLAEV,MF,223,Box-to-Box Midfielder,Ball-Winning Midfielder,2.0,4.0,41.0,56.0,46.0,96.0,93.0,74.0,8.0,91.0,96.0,91.0,Daizen MAEDA
+Uzbekistan,24,Behruzjon KARIMOV,DF,180,Wing-Back,Ball-Winning Midfielder,9.0,1.0,95.0,81.0,81.0,83.0,91.0,35.0,2.0,38.0,97.0,88.0,Elliot STROUD

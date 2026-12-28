@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path[:0] = [str(ROOT / folder) for folder in ("extract", "analysis")]
+sys.path[:0] = [str(ROOT / folder) for folder in ("extract", "analysis", "atlas")]
 
 from ball_by_team import more_than_average  # noqa: E402
 from spain import presses_per_90, usual_eleven, usual_passes, usual_presses  # noqa: E402
@@ -16,6 +16,8 @@ from how_spain_won import against, how_teams_played  # noqa: E402
 from pitch import pass_links, time_on_pitch, when_pressed  # noqa: E402
 from passing_change import before_and_after, opponents_of, subtract, triangles_against, with_keeper  # noqa: E402
 from who_bends_whom import head_to_head, moved_from_usual, styles  # noqa: E402
+import players as atlas_players  # noqa: E402
+import teams as atlas_teams  # noqa: E402
 from bracket import LATER_ROUNDS, place_thirds  # noqa: E402
 from replays import (  # noqa: E402
     load_matches, replay, summarise,
@@ -205,3 +207,17 @@ def test_spain_against_players_in_similar_spots():
         pair = frozenset((number[one], number[two]))
         assert links[pair] > 2 * passes[pair]
     assert presses_per_90(players)[number["Olmo"]] > 1.5 * presses[number["Olmo"]]
+
+
+def test_atlas_covers_everyone():
+    who, style = atlas_players.style_of_everyone()
+    roles = pd.read_csv(ROOT / "atlas" / "roles.csv").set_index(atlas_players.PLAYER)
+    assert len(who) == 597 and set(who.index) == set(roles.index) and roles["role"].nunique() == 17
+    # everyone is measured against his position, so each position averages zero
+    np.testing.assert_allclose(style["passing"].groupby(who["position"]).mean(), 0, atol=1e-9)
+
+
+def test_atlas_puts_spain_top():
+    teams = atlas_teams.match_scores().groupby("team").mean()
+    assert len(teams) == 48
+    assert (teams[["control", "access", "threat"]].idxmax() == "Spain").all()
