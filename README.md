@@ -54,42 +54,33 @@ It really felt like anyone could beat anyone. So I played the whole tournament 1
 
 ## How I did it
 
-- **Against others:** every match a team played at this World Cup except the one against Spain. On the passing chart, the dots are the eleven who started against Spain, in that match's formation. Everything is per 90 minutes, so extra time doesn't count double. Passes are per 90 minutes that both players were on the pitch.
-- **Triangles:** three starters who all pass to each other at least 6 times per 90 minutes. The drop is there at 5 and 8 passes too. Saudi Arabia are the only ones who made more against Spain. Some of it is just having the ball less.
-- **Where they had the ball:** FIFA doesn't publish it, but it does publish every pressure. So I turned those around: where a team was pressed is where it had the ball.
-- **Could it be luck?** I picked one random match for each of Spain's opponents, 20,000 times. Their xG fell as far as it really did against Spain just once. In none of the 20,000 did they have the ball as far back as they did against Spain.
-- **Is it only possession?** Partly. A team without the ball creates less against anyone. Take that away and Spain still cut their opponents' xG more than any other team did.
-- **Style:** twelve traits, from pressing height to runs in behind, compared with a team's usual self.
-- **Spain's players:** each player, and each pair, is compared with other teams' starters who line up in similar spots.
-- **Replays:** every team gets an attack and a defence rating, adjusted for who it played. Each rating is a quarter goals, a quarter chances (xG, shots on target, close shots), a quarter territory (passes received in the final third, lines broken) and a quarter possession. I hid each real match and predicted it from the others. These four together did better than goals and xG alone. Adding pressing and off-ball runs didn't help, so they're out. The ratings also move a little in every replay, because a few matches can't pin a team down.
+1. **Built the data.** FIFA publishes a PDF report for every match. I read all 104 into tables, including where shots and pressures happened, and checked them against the reports.
+2. **Compared each team with itself.** Every opponent's match against Spain, next to all its other matches, per 90 minutes.
+3. **Checked it wasn't luck.** I picked a random match for each opponent, 20,000 times. Their xG fell as far as it did against Spain just once.
+4. **Checked it wasn't only possession.** Partly it is. But even allowing for that, Spain cut their opponents' xG more than any other team did.
+5. **Played it again.** Teams are rated on goals, chances, territory and possession, in attack and defence, adjusted for who they played. I tested the ratings on matches they hadn't seen.
 
-## What it can't tell you
+What a few things mean:
 
-- **Most teams played few matches.** Two thirds played three or four, so trust the big dark areas on the 48-team chart, not the small faint ones.
-- **It's eight matches.** The drop in chances is far too big to be luck. Who changed more is a much closer call.
-- **Changing isn't the same as being forced to.** I can see that a team played differently, not what its coach wanted.
-- **Having the ball explains most of the change in style.** Teams go long and drop deep against anyone who keeps it. What was special about Spain is how little danger was left.
-- **The ball maps only count moments under pressure.** Time on the ball with nobody near isn't in the reports.
-- **Players are drawn by formation.** The reports don't say where each one really stood.
-- **The replays flatter Spain.** They're judged on the tournament they won.
+- **Triangle:** three starters who all pass to each other at least 6 times per 90 minutes.
+- **Where a team had the ball:** FIFA only publishes where players were pressed, so that's what the maps show.
+- **How much a team changed:** twelve traits, from pressing height to runs in behind, against its other matches.
+- **Average, on the Spain chart:** other teams' starters in similar spots.
 
-## How the repo works
+## Limitations
 
-| Folder | What's in it |
-|---|---|
-| `extract/` | Reads FIFA's match report PDFs and checks the tables against them |
-| `data/` | The tables, ready to use |
-| `analysis/` | One script per question, each drawing its chart or printing its numbers |
-| `figures/` | The charts |
-| `tests/` | Checks on the data and on the numbers behind the charts |
+- **Few matches.** Two thirds of the teams played only three or four, so trust the dark areas on the 48-team chart, not the faint ones.
+- **Possession explains a lot.** Teams drop deep and go long against anyone who keeps the ball. What was special about Spain is how little danger was left.
+- **I can see that a team changed, not why.**
+- **Players are drawn by formation**, not where they really stood.
+- **The simulations only know this World Cup.** That flatters Spain and is harsh on teams who went out early.
 
-The data is already here, so there's nothing to download. Run any script from the main folder:
+## Run it
+
+The data is already here.
 
 ```bash
 pip install -r requirements.txt
-```
-
-```bash
 python analysis/passing_change.py
 ```
 
@@ -97,15 +88,13 @@ python analysis/passing_change.py
 |---|---|
 | `analysis/passing_change.py` | How did each team's passing change against Spain? |
 | `analysis/ball_by_team.py` | Where did each of the 48 teams have the ball? |
-| `analysis/pushed_back.py` | Where did they have the ball, and where did they press? |
+| `analysis/pushed_back.py` | Where did Spain's opponents have the ball and press? |
 | `analysis/spain.py` | What did Spain do? |
 | `analysis/who_bends_whom.py` | Who had to change? |
-| `analysis/how_spain_won.py` | Is it real, or luck? |
+| `analysis/how_spain_won.py` | Is it luck, or only possession? |
 | `analysis/replays.py` | Would Spain win it again? |
 
-`python -m pytest` runs the tests.
-
-The data comes out of FIFA's 104 match report PDFs. The shot, pressing and passing positions are read off the pitch drawings by `extract/extract_locations.py`, and `extract/check_against_reports.py` compares the tables with the reports. The flags come from the reports too (`extract/extract_flags.py`).
+`extract/` reads FIFA's reports and `python -m pytest` runs the tests.
 
 ## Data
 
@@ -113,14 +102,13 @@ The data comes out of FIFA's 104 match report PDFs. The shot, pressing and passi
 |---|---|---|
 | `team_matches_clean.csv` | team per match | 208 |
 | `player_matches_clean.csv` | player per match | 5,392 |
-| `attempts_at_goal.csv` | shot, with location | 2,571 |
-| `pressures.csv` | defensive pressure, with location and direction | 54,437 |
-| `ball_wins.csv` | forced turnover or regain, with location | 20,169 |
-| `crosses.csv` | open-play cross, start and end | 2,622 |
-| `goalkeeper_passes.csv` | goalkeeper pass, start and end | 6,936 |
+| `attempts_at_goal.csv` | shot | 2,571 |
+| `pressures.csv` | pressure | 54,437 |
+| `ball_wins.csv` | time the ball was won back | 20,169 |
+| `crosses.csv` | open-play cross | 2,622 |
+| `goalkeeper_passes.csv` | goalkeeper pass | 6,936 |
 | `final_third_by_minute.csv` | team per minute | 21,720 |
-| `passing_network.csv` | passer and receiver pair per match | see [dictionary](data/COLUMNS.md) |
-| `match_events.csv` | goal, card or substitution | 2,591 |
-| `flags/` | team | 48 |
+| `passing_network.csv` | passer and receiver per match | 48,814 |
+| `match_events.csv` | goal, card or sub | 2,591 |
 
-Match-level columns are defined in [`data/COLUMNS.md`](data/COLUMNS.md). Source: FIFA post-match reports.
+[What the columns mean](data/COLUMNS.md). Source: FIFA post-match reports.
