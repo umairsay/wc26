@@ -127,8 +127,9 @@ def main():
     spain = scored.loc[scored["scored_for"] == "Spain", "place"]
     ax.scatter(spain, np.interp(spain, spots, curve), s=105, color=RED, edgecolor="white", linewidth=1.3, zorder=5)
 
-    # a small tick for every minute, and a long one with a label for the start, the end and each high and low
-    marks = {0: "0'", place(120) - 0.5: "120'"}
+    # a small tick for every minute, and a long one with a label for the start, half-time, the end
+    # and each high and low
+    marks = {0: "0'", place(45) - 0.5: "45'", place(120) - 0.5: "120'"}
     for turn in highs_and_lows(curve):
         minute = minute_at(spots[turn])
         # the dip in first-half added time is only because there is so little of it
