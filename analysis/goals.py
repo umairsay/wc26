@@ -19,7 +19,7 @@ from common import FIGURES, INK, KEYS, MUTED, RED, load, title
 
 FIRST_ADDED, SECOND_ADDED = 9, 13  # minutes of space for added time
 SMOOTHING = 4                      # minutes each goal is spread over, to either side
-CLEAR = 0.08                       # a high or low has to stand out by this much of the tallest to get a label
+CLEAR = 0.08                       # a high or low has to stand out by this much of the tallest to be marked
 
 
 def place(minute, added=0):
@@ -100,7 +100,7 @@ def main():
     tallest = curve.max()
 
     fig, ax = plt.subplots(figsize=(14.5, 7.4))
-    fig.subplots_adjust(left=0.03, right=0.975, top=0.8, bottom=0.11)
+    fig.subplots_adjust(left=0.03, right=0.975, top=0.8, bottom=0.135)
     ax.fill_between(spots, curve, color="#dddcd6", linewidth=0, zorder=2)
     ax.plot(spots, curve, color=INK, linewidth=2.5, zorder=4)
     ax.axhline(0, color=INK, linewidth=1.5, zorder=4)
@@ -126,20 +126,21 @@ def main():
     spain = scored.loc[scored["scored_for"] == "Spain", "place"]
     ax.scatter(spain, np.interp(spain, spots, curve), s=105, color=RED, edgecolor="white", linewidth=1.3, zorder=5)
 
-    turns = highs_and_lows(curve)
-    for turn in turns:
-        minute, high = minute_at(spots[turn]), curve[turn] > curve[turn - 20]
+    # only the start, the end and the exact minute of each high and low
+    marks = {place(minute): f"{minute}'" for minute in (0, 90, 120)}
+    for turn in highs_and_lows(curve):
+        minute = minute_at(spots[turn])
         # the dip in first-half added time is only because there is so little of it
-        if minute.startswith("45+") or spots[turn] > FULL_TIME:
-            continue
-        print(f"{'high' if high else 'low':4s} {minute}'")
-        ax.annotate(f"{minute}'", (spots[turn], curve[turn]), xytext=(0, 15 if high else -15), zorder=6,
-                    textcoords="offset points", ha="center", va="bottom" if high else "top", fontsize=19,
-                    fontweight="bold", color=INK)
-
-    minutes = (0, 15, 30, 45, 60, 75, 90, 105, 120)
-    ax.set_xticks([place(minute) for minute in minutes], [f"{minute}'" for minute in minutes])
-    ax.tick_params(length=0, labelsize=14, labelcolor=MUTED)
+        if not minute.startswith("45+") and spots[turn] < FULL_TIME:
+            marks[spots[turn]] = f"{minute}'".removeprefix("90")
+    print("On the axis:", " ".join(marks[spot] for spot in sorted(marks)))
+    ax.set_xticks(list(marks), list(marks.values()))
+    for label in ax.get_xticklabels():  # 90' and +2' are too close to both be centred
+        if label.get_text() == "90'":
+            label.set_horizontalalignment("right")
+        elif label.get_text().startswith("+"):
+            label.set_horizontalalignment("left")
+    ax.tick_params(length=6, width=1.5, color=INK, labelsize=17, labelcolor=INK)
     ax.set(yticks=[], xlim=(-1, END + 1), ylim=(0, tallest * 1.3))
     ax.spines[:].set_visible(False)
     title(fig, f"When all {len(scored)} goals were scored",
