@@ -38,7 +38,7 @@ All eight had the ball and pressed deeper against Spain, by about 12 and 6 metre
 
 Spain kept the ball, played through the middle, and hunted it down high when they lost it. Patient, creative, brave.
 
-## Who had to change
+## Style and response
 
 There's style, and then there's best-response. One side sets the terms and the other has to answer, a bit like a leader and a follower in a Stackelberg game. So for every match I measured how far each team ended up from its usual game. Most of them had to answer to Spain.
 
@@ -1001,7 +1001,7 @@ python analysis/passing_change.py
 | `analysis/ball_by_team.py` | Where did each of the 48 teams have the ball? |
 | `analysis/pushed_back.py` | Where did Spain's opponents have the ball and press? |
 | `analysis/spain.py` | What did Spain do? |
-| `analysis/who_bends_whom.py` | Who had to change? |
+| `analysis/who_bends_whom.py` | Who moved further from their usual game? |
 | `analysis/how_spain_won.py` | Is it luck, or only possession? |
 | `analysis/replays.py` | Would Spain win it again? |
 | `analysis/goals.py` | When was every goal scored? |
