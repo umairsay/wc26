@@ -9,7 +9,7 @@
 5. **Would Spain win it again?** Yes. More often than anyone else.
 
 It wasn't flashy. Fourteenth for goals per match, about average for take-ons. But one goal conceded in eight matches. 
-Their suffocating control over a match was often something spectators could feel.
+Their suffocating control over a match was often something spectators could feel, like a boa constrictor.
 
 | Stage | Opponent | Result | xG | |
 |---|---|---|---|---|
