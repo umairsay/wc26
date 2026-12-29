@@ -231,7 +231,7 @@ def test_goals_on_the_timeline_match_the_scores():
 
 
 def test_goals_curve_holds_every_goal():
-    """The area under the curve is the number of goals, and so are the counts along the bottom."""
+    """The area under the curve is the number of goals, and so are the counts inside it."""
     places = goals()["place"]
     spots = np.linspace(0, END, 20 * END + 1)
     curve = goals_per_minute(places, spots)

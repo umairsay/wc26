@@ -2,8 +2,8 @@
 
 The curve is goals per minute over all 104 matches, smoothed, so the area under it is
 the number of goals. Added time gets its own space after 45 and 90, so a goal in 45+2
-does not land on top of one in the 47th minute. The numbers along the bottom are real
-counts, not read off the curve.
+does not land on top of one in the 47th minute. The numbers inside it are real counts,
+not read off the curve.
 
 The hydration breaks are found in the data: they are the minutes in the middle of each half
 when teams almost stop passing into the final third.
@@ -117,8 +117,10 @@ def main():
     name_part(FULL_TIME, END, "extra\ntime")
 
     for start, end, count in count_parts(scored["place"], breaks):
-        ax.text((start + end) / 2, tallest * (0.14 if start == FULL_TIME else 0.07),
-                f"{count} goals" if start == 0 else count, ha="center", va="center", fontsize=16,
+        middle = (start + end) / 2
+        # halfway up, so each count sits inside its own area; extra time is too thin for that
+        height = tallest * 0.14 if start == FULL_TIME else np.interp(middle, spots, curve) / 2
+        ax.text(middle, height, f"{count} goals" if start == 0 else count, ha="center", va="center", fontsize=20,
                 style="italic", color=MUTED, zorder=6)
 
     spain = scored.loc[scored["scored_for"] == "Spain", "place"]
