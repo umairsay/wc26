@@ -955,7 +955,7 @@ It really felt like anyone could beat anyone. So I played the whole tournament 1
 
 </details>
 
-Looking for someone? [Search all 597 players](atlas/players.csv). Or [see how the roles were chosen](atlas).
+Looking for someone? [Search all 597 players](atlas/players.csv).
 
 ## How I did it
 
@@ -999,7 +999,7 @@ python analysis/passing_change.py
 | `analysis/how_spain_won.py` | Is it luck, or only possession? |
 | `analysis/replays.py` | Would Spain win it again? |
 
-`extract/` reads FIFA's reports and `python -m pytest` runs the tests.
+[`atlas/`](atlas) makes the team map, the player roles and the lookup. `extract/` reads FIFA's reports and `python -m pytest` runs the tests.
 
 ## Data
 
