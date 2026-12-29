@@ -142,7 +142,7 @@ def describe(name, who, style, roles):
     alike, ranks = likeness(style), rank_out_of_100(who, style)
     for player, row in found.iterrows():
         print(f"\n{row['player_name']} ({player[0]}), {row['minutes']} minutes\n"
-              f"{' or '.join(roles.loc[player, ['role', 'second_role']].dropna())}\n\nOut of 100, against his position")
+              f"{' or '.join(roles.loc[player, ['role', 'second_role']].dropna().unique())}\n\nOut of 100, against his position")
         for trait, rank in ranks.loc[player].dropna().sort_values(ascending=False).items():
             print(f"  {trait.replace('_', ' '):22s}{rank:4.0f}  {'#' * round(rank / 5)}")
         for heading, same_position, how_many in (("Plays like", True, 5),
