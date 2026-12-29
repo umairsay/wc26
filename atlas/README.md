@@ -18,7 +18,11 @@ python atlas/teams.py
 
 ## Players
 
+![The 17 roles, what each one does more or less of, and the most typical players](roles.png)
+
 597 outfield players, each with a role, twelve style ratings against others in his position, and the players most like him.
+
+An algorithm placed 284 players in a role, 56 went with the players they were most like, and I placed the other 257 myself.
 
 ```console
 $ python atlas/players.py pedri
@@ -37,7 +41,5 @@ Plays like
   LUCAS PAQUETA (Brazil), 0.75
   ...
 ```
-
-There are 17 roles, from Libero to Poacher. An algorithm placed 284 players, 56 went with the players they were most like, and I placed the other 257 myself.
 
 "Plays like" is about style, not how good they are.
