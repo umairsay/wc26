@@ -127,16 +127,18 @@ def main():
     spain = scored.loc[scored["scored_for"] == "Spain", "place"]
     ax.scatter(spain, np.interp(spain, spots, curve), s=105, color=RED, edgecolor="white", linewidth=1.3, zorder=5)
 
-    # only the start, the end and the exact minute of each high and low
-    marks = {place(minute): f"{minute}'" for minute in (0, 120)}
+    # a small tick for every minute, and a long one with a label for the start, the end and each high and low
+    marks = {0: "0'", place(120) - 0.5: "120'"}
     for turn in highs_and_lows(curve):
         minute = minute_at(spots[turn])
         # the dip in first-half added time is only because there is so little of it
         if not minute.startswith("45+") and spots[turn] < FULL_TIME:
-            marks[spots[turn]] = f"{minute}'"
+            marks[int(spots[turn]) + 0.5] = f"{minute}'"
     print("On the axis:", " ".join(marks[spot] for spot in sorted(marks)))
     ax.set_xticks(list(marks), list(marks.values()))
-    ax.tick_params(length=6, width=1.5, color=INK, labelsize=17, labelcolor=INK)
+    ax.set_xticks(np.arange(END) + 0.5, minor=True)
+    ax.tick_params(which="minor", length=4, width=0.8, color="#a9a8a1")
+    ax.tick_params(length=9, width=1.8, color=INK, labelsize=17, labelcolor=INK)
     ax.set(yticks=[], xlim=(-1, END + 1), ylim=(0, tallest * 1.3))
     ax.spines[:].set_visible(False)
     title(fig, f"When all {len(scored)} goals were scored",
