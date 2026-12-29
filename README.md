@@ -955,7 +955,7 @@ It really felt like anyone could beat anyone. So I played the whole tournament 1
 
 </details>
 
-[See the full atlas](atlas), including how to look up any player.
+Looking for someone? [Search all 597 players](atlas/players.csv). Or [see the full atlas](atlas).
 
 ## How I did it
 
