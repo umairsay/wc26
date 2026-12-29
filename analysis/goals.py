@@ -20,6 +20,7 @@ from common import FIGURES, INK, KEYS, MUTED, RED, load, title
 FIRST_ADDED, SECOND_ADDED = 9, 13  # minutes of space for added time
 SMOOTHING = 4                      # minutes each goal is spread over, to either side
 CLEAR = 0.08                       # a high or low has to stand out by this much of the tallest to be marked
+GOLD = "#96690c"
 
 
 def place(minute, added=0):
@@ -121,7 +122,7 @@ def main():
         # halfway up, so each count sits inside its own area; extra time is too thin for that
         height = tallest * 0.14 if start == FULL_TIME else np.interp(middle, spots, curve) / 2
         ax.text(middle, height, f"{count} goals" if start == 0 else count, ha="center", va="center", fontsize=20,
-                style="italic", color=MUTED, zorder=6)
+                style="italic", fontweight="bold", color=GOLD, zorder=6)
 
     spain = scored.loc[scored["scored_for"] == "Spain", "place"]
     ax.scatter(spain, np.interp(spain, spots, curve), s=105, color=RED, edgecolor="white", linewidth=1.3, zorder=5)
