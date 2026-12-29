@@ -56,7 +56,7 @@ It really felt like anyone could beat anyone. So I played the whole tournament 1
 
 ![Every goal of the World Cup by the minute it was scored, with Spain's in red](figures/goals.png)
 
-*"If I speak, I am in big trouble."* 🤐
+*"If I speak, I am in big trouble."*
 
 <br>
 
