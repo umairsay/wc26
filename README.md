@@ -971,6 +971,7 @@ What a few things mean:
 - **Where a team had the ball:** FIFA only publishes where players were pressed, so that's what the maps show.
 - **How much a team changed:** twelve traits, from pressing height to runs in behind, against its other matches.
 - **Average, on the Spain chart:** other teams' starters in similar spots.
+- **Players in the lookup:** outfield players with at least 120 minutes. Any less is too little to judge how someone plays.
 
 ## Limitations
 
