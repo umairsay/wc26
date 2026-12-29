@@ -12,6 +12,7 @@ sys.path[:0] = [str(ROOT / folder) for folder in ("extract", "analysis", "atlas"
 from ball_by_team import more_than_average  # noqa: E402
 from spain import presses_per_90, usual_eleven, usual_passes, usual_presses  # noqa: E402
 from common import load, usual_self  # noqa: E402
+from goals import goals  # noqa: E402
 from how_spain_won import against, how_teams_played  # noqa: E402
 from pitch import pass_links, time_on_pitch, when_pressed  # noqa: E402
 from passing_change import before_and_after, opponents_of, subtract, triangles_against, with_keeper  # noqa: E402
@@ -221,3 +222,9 @@ def test_atlas_puts_spain_top():
     teams = atlas_teams.match_scores().groupby("team").mean()
     assert len(teams) == 48
     assert (teams[["control", "access", "threat"]].idxmax() == "Spain").all()
+
+
+def test_goals_on_the_timeline_match_the_scores():
+    counted = goals().groupby(["match_id", "scored_for"]).size()
+    real = load("team_matches_clean").set_index(["match_id", "team"])["goals"]
+    assert (counted.reindex(real.index, fill_value=0) == real).all()

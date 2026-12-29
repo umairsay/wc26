@@ -54,6 +54,10 @@ It really felt like anyone could beat anyone. So I played the whole tournament 1
 
 ## More from this World Cup
 
+![Every goal of the World Cup by the minute it was scored, with Spain's in red](figures/goals.png)
+
+<br>
+
 ![Map of all 48 teams, from counter-attacks to keeping the ball and from sitting deep to pressing high](atlas/teams.png)
 
 <br>
@@ -998,6 +1002,7 @@ python analysis/passing_change.py
 | `analysis/who_bends_whom.py` | Who had to change? |
 | `analysis/how_spain_won.py` | Is it luck, or only possession? |
 | `analysis/replays.py` | Would Spain win it again? |
+| `analysis/goals.py` | When was every goal scored? |
 
 [`atlas/`](atlas) makes the team map, the player roles and the lookup. `extract/` reads FIFA's reports and `python -m pytest` runs the tests.
 
