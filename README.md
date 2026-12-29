@@ -56,6 +56,8 @@ It really felt like anyone could beat anyone. So I played the whole tournament 1
 
 ![Every goal of the World Cup by the minute it was scored, with Spain's in red](figures/goals.png)
 
+*"If I speak, I am in big trouble."* 🤐
+
 <br>
 
 ![Map of all 48 teams, from counter-attacks to keeping the ball and from sitting deep to pressing high](atlas/teams.png)
