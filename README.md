@@ -52,7 +52,15 @@ France were brave and creative: they kept the ball and ran at Spain, who had 46%
 
 It really felt like anyone could beat anyone. So I played the whole tournament 10,000 times, with the real groups, bracket, extra time and penalties. 44 of the 48 teams win at least one. Uzbekistan win two. Iraq, Curaçao, Qatar and Tunisia win none ( 💔 I know. crazy 😕 )
 
-**More from this World Cup:** [an atlas of all 48 teams and 17 player roles](atlas)
+## More from this World Cup
+
+![Map of all 48 teams, from counter-attacks to keeping the ball and from sitting deep to pressing high](atlas/teams.png)
+
+<br>
+
+![The 17 roles, what each one does more or less of, and the players who fit it closest](atlas/roles.png)
+
+[See the full atlas](atlas), including how to look up any player.
 
 ## How I did it
 
