@@ -46,6 +46,8 @@ Cabo Verde were patient and brave: they sat deep, gave Spain the ball and surviv
 
 France were brave and creative: they kept the ball and ran at Spain, who had 46% of it instead of their usual 60% and sat back.
 
+In physics, resilience is a material's ability to absorb energy when it's deformed, and release it as it springs back to its original shape. That was Spain.
+
 ## Would Spain win it again?
 
 ![How many of 10,000 simulated World Cups each of the 48 teams wins](figures/replays.png)
