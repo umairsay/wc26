@@ -118,7 +118,8 @@ def main():
 
     for start, end, count in count_parts(scored["place"], breaks):
         ax.text((start + end) / 2, tallest * (0.14 if start == FULL_TIME else 0.07),
-                f"{count} goals", ha="center", va="center", fontsize=15, style="italic", color=MUTED, zorder=6)
+                f"{count} goals" if start == 0 else count, ha="center", va="center", fontsize=16,
+                style="italic", color=MUTED, zorder=6)
 
     spain = scored.loc[scored["scored_for"] == "Spain", "place"]
     ax.scatter(spain, np.interp(spain, spots, curve), s=105, color=RED, edgecolor="white", linewidth=1.3, zorder=5)
