@@ -977,7 +977,6 @@ What a few things mean:
 
 - **Few matches.** Two thirds of the teams played only three or four, so trust the dark areas on the 48-team chart, not the faint ones.
 - **Possession explains a lot.** Teams drop deep and go long against anyone who keeps the ball. What was special about Spain is how little danger was left.
-- **I can see that a team changed, not why.**
 - **Players are drawn by formation**, not where they really stood.
 - **The simulations only know this World Cup.** That flatters Spain and is harsh on teams who went out early.
 
