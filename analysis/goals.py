@@ -1,7 +1,12 @@
 """When every goal of the World Cup was scored.
 
-One dot per goal, stacked on the minute it went in. Added time gets its own space after
-45 and 90, so a goal in 45+2 does not land on top of one in the 47th minute.
+The curve is goals per minute over all 104 matches, smoothed, so the area under it is
+the number of goals. Added time gets its own space after 45 and 90, so a goal in 45+2
+does not land on top of one in the 47th minute. The numbers along the bottom are real
+counts, not read off the curve.
+
+The water breaks are found in the data: they are the minutes in the middle of each half
+when teams almost stop passing into the final third.
 
 Usage:  python analysis/goals.py
 Output: figures/goals.png
@@ -12,7 +17,30 @@ import numpy as np
 
 from common import FIGURES, INK, KEYS, MUTED, RED, load, title
 
-ADDED = 12  # minutes of space for added time, the most there was before a goal
+FIRST_ADDED, SECOND_ADDED = 9, 13  # minutes of space for added time
+SMOOTHING = 4                      # minutes each goal is spread over, to either side
+CLEAR = 0.08                       # a high or low has to stand out by this much of the tallest to get a label
+
+
+def place(minute, added=0):
+    """Where a minute ends on the line, leaving room for added time."""
+    return minute + added + FIRST_ADDED * (minute > 45) + SECOND_ADDED * (minute > 90)
+
+
+FULL_TIME = place(90) + SECOND_ADDED
+END = place(120, added=6)
+
+
+def minute_at(spot):
+    """The minute at a spot on the line, the way it is said: 58 or 90+2."""
+    minute = int(spot) + 1
+    for last, space in ((45, FIRST_ADDED), (90, SECOND_ADDED)):
+        if minute <= last:
+            break
+        if minute <= last + space:
+            return f"{last}+{minute - last}"
+        minute -= space
+    return str(minute)
 
 
 def goals():
@@ -22,34 +50,98 @@ def goals():
     opponent = load("team_matches_clean").set_index(KEYS)["opponent"]
     scored["scored_for"] = [opponent[match, team] if event == "own_goal" else team
                             for match, team, event in zip(scored["match_id"], scored["team"], scored["event"])]
-    minute = scored["minute"]
-    scored["place"] = minute + scored["added_time"] + ADDED * (minute > 45) + ADDED * (minute > 90)
+    scored["place"] = place(scored["minute"], scored["added_time"]) - 0.5  # the middle of the minute
     return scored
 
 
-def main():
-    scored = goals()
-    scored["others"] = scored["scored_for"] != "Spain"  # Spain at the bottom of each stack
-    scored = scored.sort_values(["place", "others"], kind="stable")
-    height = scored.groupby("place").cumcount()
-    end = 120 + 2 * ADDED
+def goals_per_minute(places, spots, smoothing=SMOOTHING):
+    """The curve. Nothing happens before kick-off, so what would spill over the start is folded back."""
+    def spread(centres):
+        away = (spots[:, None] - np.asarray(centres)) / smoothing
+        return np.exp(-away**2 / 2).sum(axis=1) / (smoothing * np.sqrt(2 * np.pi))
 
-    fig, ax = plt.subplots(figsize=(14.5, 5.2))
-    fig.subplots_adjust(left=0.03, right=0.975, top=0.74, bottom=0.13)
-    for start in (45.5, 90.5 + ADDED):
-        ax.axvspan(start, start + ADDED, color="#efeee8", linewidth=0, zorder=0)
-    ax.plot([0, end + 1], [0, 0], color=INK, linewidth=2, zorder=2)
-    ax.scatter(scored["place"], height + 0.75, s=62, linewidth=0, zorder=3,
-               color=np.where(scored["others"], "#a9a8a1", RED))
-    ticks = {1: "1", 15: "15", 30: "30", 45: "45", 45.5 + ADDED / 2: "added", 60 + ADDED: "60", 75 + ADDED: "75",
-             90 + ADDED: "90", 90.5 + ADDED * 1.5: "added", 105 + 2 * ADDED: "105", end: "120"}
-    ax.set_xticks(list(ticks), list(ticks.values()))
-    ax.set(xlim=(-1, end + 2), ylim=(-0.35, height.max() + 1.4), yticks=[])
+    return spread(places) + spread(-np.asarray(places))
+
+
+def highs_and_lows(curve):
+    """Positions where the curve turns, without the small wobbles."""
+    rising = np.diff(curve) > 0
+    turns = list(np.flatnonzero(rising[1:] != rising[:-1]) + 1)
+    while True:
+        gaps = np.abs(np.diff(curve[turns]))
+        smallest = gaps.argmin()
+        if gaps[smallest] > CLEAR * curve.max():
+            return turns
+        del turns[smallest:smallest + 2]
+
+
+def water_breaks():
+    """The first and last minute of the break in each half."""
+    passes = load("final_third_by_minute").groupby(["period", "minute"])["distributions"].mean()
+    breaks = []
+    for period, middle in ((1, slice(15, 40)), (2, slice(60, 85))):
+        half = passes[period].loc[middle]
+        quiet = half.index[half < half.median() / 2]
+        breaks.append((quiet[0], quiet[-1]))
+    return breaks
+
+
+def count_parts(places, breaks):
+    """[(start, end, goals)] for each part of the match."""
+    first, second = (place(start) - 1 for start, _ in breaks)
+    edges = [0, first, 45, 45 + FIRST_ADDED, second, place(90), FULL_TIME, END]
+    return [(start, end, int(((places > start) & (places < end)).sum())) for start, end in zip(edges, edges[1:])]
+
+
+def main():
+    scored, breaks = goals(), water_breaks()
+    spots = np.linspace(0, END, 20 * END + 1)
+    curve = goals_per_minute(scored["place"], spots)
+    tallest = curve.max()
+
+    fig, ax = plt.subplots(figsize=(14.5, 7.4))
+    fig.subplots_adjust(left=0.03, right=0.975, top=0.8, bottom=0.11)
+    ax.fill_between(spots, curve, color="#dddcd6", linewidth=0, zorder=2)
+    ax.plot(spots, curve, color=INK, linewidth=2.5, zorder=4)
+    ax.axhline(0, color=INK, linewidth=1.5, zorder=4)
+
+    def name_part(start, end, words, shade=None):
+        if shade:
+            ax.axvspan(start, end, color=shade, alpha=0.17, linewidth=0, zorder=3)
+        ax.text((start + end) / 2, tallest * 1.28, words, ha="center", va="top", fontsize=12.5, color=MUTED)
+
+    for start, end in breaks:
+        name_part(place(start) - 1, place(end), "water\nbreak", "#2f6db5")
+    name_part(45, 45 + FIRST_ADDED, "added\ntime", "#8a8981")
+    name_part(place(90), FULL_TIME, "added\ntime", "#8a8981")
+    name_part(FULL_TIME, END, "extra\ntime")
+
+    for start, end, count in count_parts(scored["place"], breaks):
+        ax.text((start + end) / 2, tallest * (0.14 if start == FULL_TIME else 0.07),
+                f"{count} goals" if start == 0 else count, ha="center", va="center", fontsize=17, color=MUTED, zorder=6)
+
+    spain = scored.loc[scored["scored_for"] == "Spain", "place"]
+    ax.scatter(spain, np.interp(spain, spots, curve), s=105, color=RED, edgecolor="white", linewidth=1.3, zorder=5)
+
+    turns = highs_and_lows(curve)
+    for turn in turns:
+        minute, high = minute_at(spots[turn]), curve[turn] > curve[turn - 20]
+        # the dip in first-half added time is only because there is so little of it
+        if minute.startswith("45+") or spots[turn] > FULL_TIME:
+            continue
+        print(f"{'high' if high else 'low':4s} {minute}'")
+        ax.annotate(f"{minute}'", (spots[turn], curve[turn]), xytext=(0, 15 if high else -15), zorder=6,
+                    textcoords="offset points", ha="center", va="bottom" if high else "top", fontsize=19,
+                    fontweight="bold", color=INK)
+
+    minutes = (0, 15, 30, 45, 60, 75, 90, 105, 120)
+    ax.set_xticks([place(minute) for minute in minutes], [f"{minute}'" for minute in minutes])
     ax.tick_params(length=0, labelsize=14, labelcolor=MUTED)
+    ax.set(yticks=[], xlim=(-1, END + 1), ylim=(0, tallest * 1.3))
     ax.spines[:].set_visible(False)
-    title(fig, f"When all {len(scored)} goals were scored", "Red: Spain's goals. Grey: everyone else's.")
+    title(fig, f"When all {len(scored)} goals were scored",
+          "The higher the curve, the more goals. Red dots: Spain's goals. Bottom row: goals in each part.")
     fig.savefig(FIGURES / "goals.png")
-    print(f"{len(scored)} goals, {(~scored['others']).sum()} of them Spain's")
 
 
 if __name__ == "__main__":

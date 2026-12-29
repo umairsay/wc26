@@ -12,7 +12,7 @@ sys.path[:0] = [str(ROOT / folder) for folder in ("extract", "analysis", "atlas"
 from ball_by_team import more_than_average  # noqa: E402
 from spain import presses_per_90, usual_eleven, usual_passes, usual_presses  # noqa: E402
 from common import load, usual_self  # noqa: E402
-from goals import goals  # noqa: E402
+from goals import END, count_parts, goals, goals_per_minute, water_breaks  # noqa: E402
 from how_spain_won import against, how_teams_played  # noqa: E402
 from pitch import pass_links, time_on_pitch, when_pressed  # noqa: E402
 from passing_change import before_and_after, opponents_of, subtract, triangles_against, with_keeper  # noqa: E402
@@ -228,3 +228,18 @@ def test_goals_on_the_timeline_match_the_scores():
     counted = goals().groupby(["match_id", "scored_for"]).size()
     real = load("team_matches_clean").set_index(["match_id", "team"])["goals"]
     assert (counted.reindex(real.index, fill_value=0) == real).all()
+
+
+def test_goals_curve_holds_every_goal():
+    """The area under the curve is the number of goals, and so are the counts along the bottom."""
+    places = goals()["place"]
+    spots = np.linspace(0, END, 20 * END + 1)
+    curve = goals_per_minute(places, spots)
+    area = ((curve[1:] + curve[:-1]) / 2 * np.diff(spots)).sum()
+    assert abs(area - len(places)) < 1.5
+    assert sum(count for *_, count in count_parts(places, water_breaks())) == len(places) == 308
+
+
+def test_water_breaks_are_where_fifa_puts_them():
+    """Three minutes, starting 22 minutes into each half."""
+    assert water_breaks() == [(23, 25), (68, 70)]
