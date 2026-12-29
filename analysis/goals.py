@@ -128,19 +128,14 @@ def main():
     ax.scatter(spain, np.interp(spain, spots, curve), s=105, color=RED, edgecolor="white", linewidth=1.3, zorder=5)
 
     # only the start, the end and the exact minute of each high and low
-    marks = {place(minute): f"{minute}'" for minute in (0, 90, 120)}
+    marks = {place(minute): f"{minute}'" for minute in (0, 120)}
     for turn in highs_and_lows(curve):
         minute = minute_at(spots[turn])
         # the dip in first-half added time is only because there is so little of it
         if not minute.startswith("45+") and spots[turn] < FULL_TIME:
-            marks[spots[turn]] = f"{minute}'".removeprefix("90")
+            marks[spots[turn]] = f"{minute}'"
     print("On the axis:", " ".join(marks[spot] for spot in sorted(marks)))
     ax.set_xticks(list(marks), list(marks.values()))
-    for label in ax.get_xticklabels():  # 90' and +2' are too close to both be centred
-        if label.get_text() == "90'":
-            label.set_horizontalalignment("right")
-        elif label.get_text().startswith("+"):
-            label.set_horizontalalignment("left")
     ax.tick_params(length=6, width=1.5, color=INK, labelsize=17, labelcolor=INK)
     ax.set(yticks=[], xlim=(-1, END + 1), ylim=(0, tallest * 1.3))
     ax.spines[:].set_visible(False)
