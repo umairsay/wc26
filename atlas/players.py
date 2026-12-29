@@ -98,7 +98,7 @@ def rank_out_of_100(who, style):
     return style.round(10).groupby(who["position"]).rank(pct=True) * 100
 
 
-def most_typical(role, who, style, roles, how_many=3, least_minutes=270):
+def closest_fit(role, who, style, roles, how_many=3, least_minutes=270):
     """The regulars whose style has the closest shape to the average of everyone in the role."""
     style = same_scale(style)
     in_role = roles["role"].reindex(style.index) == role
@@ -123,14 +123,14 @@ def draw_roles(who, style, roles):
     ax.set_yticks(range(len(ROLES)), ROLES, fontsize=14, fontweight="bold", color=INK)
     ax.spines[:].set_visible(False)
     for row, role in enumerate(ROLES):
-        for column, player in enumerate(most_typical(role, who, style, roles)):
+        for column, player in enumerate(closest_fit(role, who, style, roles)):
             x = 1.045 + column * 0.29
             y = 1 - (row + 0.5) / len(ROLES)
             place(ax, flag(player[0], 19), (x, y), coords="axes fraction")
             name = who["player_name"][player]
             ax.text(x + 0.03, y, FULL_NAMES.get(name, name.split(" ", 1)[-1].title()), transform=ax.transAxes,
                     va="center", fontsize=13, color=INK)
-    ax.text(1.06, 1.015, "Most typical", transform=ax.transAxes, fontsize=14, fontweight="bold", color=INK)
+    ax.text(1.06, 1.015, "Closest fit", transform=ax.transAxes, fontsize=14, fontweight="bold", color=INK)
     title(fig, "The 17 roles players had", "Red: more than others in his position. Blue: less.")
     fig.savefig(HERE / "roles.png", dpi=130)
 

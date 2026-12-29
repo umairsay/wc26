@@ -18,7 +18,7 @@ python atlas/teams.py
 
 ## Players
 
-![The 17 roles, what each one does more or less of, and the most typical players](roles.png)
+![The 17 roles, what each one does more or less of, and the players who fit it closest](roles.png)
 
 597 outfield players, each with a role, twelve style ratings against others in his position, and the players most like him.
 
