@@ -19,8 +19,7 @@ from common import FIGURES, INK, KEYS, MUTED, RED, load, title
 
 FIRST_ADDED, SECOND_ADDED = 9, 13  # minutes of space for added time
 SMOOTHING = 4                      # minutes each goal is spread over, to either side
-COUNTS = "#96690c"  # the colour of the goal counts
-CLEAR = 0.08                       # a high or low has to stand out by this much of the tallest to be marked
+CLEAR = 0.08                       # a high or low has to stand out by this much of the tallest to get a label
 
 
 def place(minute, added=0):
@@ -119,25 +118,26 @@ def main():
 
     for start, end, count in count_parts(scored["place"], breaks):
         ax.text((start + end) / 2, tallest * (0.14 if start == FULL_TIME else 0.07),
-                f"{count} goals" if start == 0 else count, ha="center", va="center", fontsize=17,
-                fontweight="bold", color=COUNTS, zorder=6)
+                f"{count} goals" if start == 0 else count, ha="center", va="center", fontsize=16,
+                style="italic", color=MUTED, zorder=6)
 
     spain = scored.loc[scored["scored_for"] == "Spain", "place"]
     ax.scatter(spain, np.interp(spain, spots, curve), s=105, color=RED, edgecolor="white", linewidth=1.3, zorder=5)
 
-    # the axis shows the exact minute of each high and low, with a faint line up to the curve
-    marks = {place(minute): f"{minute}'" for minute in (0, 45, 105, 120)}
-    for turn in highs_and_lows(curve):
-        minute = minute_at(spots[turn])
+    turns = highs_and_lows(curve)
+    for turn in turns:
+        minute, high = minute_at(spots[turn]), curve[turn] > curve[turn - 20]
         # the dip in first-half added time is only because there is so little of it
         if minute.startswith("45+") or spots[turn] > FULL_TIME:
             continue
-        marks[spots[turn]] = f"{minute}'"
-        ax.vlines([spots[turn]] * 2, [0, tallest * 0.11], [tallest * 0.03, curve[turn]],  # a gap for the counts
-                  color=INK, linewidth=1, linestyle=(0, (1, 3)), zorder=3.5)
-    print("Marked on the axis:", " ".join(marks.values()))
-    ax.set_xticks(list(marks), list(marks.values()))
-    ax.tick_params(length=0, labelsize=15, labelcolor=INK)
+        print(f"{'high' if high else 'low':4s} {minute}'")
+        ax.annotate(f"{minute}'", (spots[turn], curve[turn]), xytext=(0, 15 if high else -15), zorder=6,
+                    textcoords="offset points", ha="center", va="bottom" if high else "top", fontsize=19,
+                    fontweight="bold", color=INK)
+
+    minutes = (0, 15, 30, 45, 60, 75, 90, 105, 120)
+    ax.set_xticks([place(minute) for minute in minutes], [f"{minute}'" for minute in minutes])
+    ax.tick_params(length=0, labelsize=14, labelcolor=MUTED)
     ax.set(yticks=[], xlim=(-1, END + 1), ylim=(0, tallest * 1.3))
     ax.spines[:].set_visible(False)
     title(fig, f"When all {len(scored)} goals were scored",
