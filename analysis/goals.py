@@ -118,7 +118,7 @@ def main():
 
     for start, end, count in count_parts(scored["place"], breaks):
         ax.text((start + end) / 2, tallest * (0.14 if start == FULL_TIME else 0.07),
-                f"{count} goals" if start == 0 else count, ha="center", va="center", fontsize=17, color=MUTED, zorder=6)
+                f"{count} goals", ha="center", va="center", fontsize=15, style="italic", color=MUTED, zorder=6)
 
     spain = scored.loc[scored["scored_for"] == "Spain", "place"]
     ax.scatter(spain, np.interp(spain, spots, curve), s=105, color=RED, edgecolor="white", linewidth=1.3, zorder=5)
@@ -140,7 +140,7 @@ def main():
     ax.set(yticks=[], xlim=(-1, END + 1), ylim=(0, tallest * 1.3))
     ax.spines[:].set_visible(False)
     title(fig, f"When all {len(scored)} goals were scored",
-          "The higher the curve, the more goals. Red dots: Spain's goals. Bottom row: goals in each part.")
+          "The higher the curve, the more goals. Red dots: Spain's goals.")
     fig.savefig(FIGURES / "goals.png")
 
 
