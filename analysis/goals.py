@@ -5,7 +5,7 @@ the number of goals. Added time gets its own space after 45 and 90, so a goal in
 does not land on top of one in the 47th minute. The numbers along the bottom are real
 counts, not read off the curve.
 
-The water breaks are found in the data: they are the minutes in the middle of each half
+The hydration breaks are found in the data: they are the minutes in the middle of each half
 when teams almost stop passing into the final third.
 
 Usage:  python analysis/goals.py
@@ -75,7 +75,7 @@ def highs_and_lows(curve):
         del turns[smallest:smallest + 2]
 
 
-def water_breaks():
+def hydration_breaks():
     """The first and last minute of the break in each half."""
     passes = load("final_third_by_minute").groupby(["period", "minute"])["distributions"].mean()
     breaks = []
@@ -94,7 +94,7 @@ def count_parts(places, breaks):
 
 
 def main():
-    scored, breaks = goals(), water_breaks()
+    scored, breaks = goals(), hydration_breaks()
     spots = np.linspace(0, END, 20 * END + 1)
     curve = goals_per_minute(scored["place"], spots)
     tallest = curve.max()
@@ -111,7 +111,7 @@ def main():
         ax.text((start + end) / 2, tallest * 1.28, words, ha="center", va="top", fontsize=12.5, color=MUTED)
 
     for start, end in breaks:
-        name_part(place(start) - 1, place(end), "water\nbreak", "#2f6db5")
+        name_part(place(start) - 1, place(end), "hydration\nbreak", "#2f6db5")
     name_part(45, 45 + FIRST_ADDED, "added\ntime", "#8a8981")
     name_part(place(90), FULL_TIME, "added\ntime", "#8a8981")
     name_part(FULL_TIME, END, "extra\ntime")
